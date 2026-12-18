@@ -1,0 +1,30 @@
+1: curriculum, compulsory, tertiary, literacy, assess, acquire, discipline, vocational, enrol, attainment
+2: innovation, automation, obsolete, rely on, digital divide, surveillance, efficiency, breakthrough, device, access
+3: emissions, renewable, deforestation, biodiversity, sustainable, contaminate, conserve, habitat, carbon footprint, depletion
+4: sedentary, obesity, preventive, life expectancy, epidemic, nutrition, well-being, chronic, treatment, lifestyle
+5: workforce, unemployment, flexible, remote, productivity, incentive, promotion, skilled, job security, workload
+6: inequality, poverty, welfare, community, urbanisation, crime rate, generation gap, migration, diversity, integration
+7: undergraduate, postgraduate, scholarship, tuition fees, assignment, deadline, dissertation, academic performance, internship, qualification
+8: furthermore, consequently, whereas, in contrast, nevertheless, as a result, to illustrate, admittedly, on balance, it follows that
+9: rise, decline, fluctuate, peak, plateau, surge, plunge, steady, gradual, sharp
+10: congestion, infrastructure, commute, fuel-efficient, pedestrian, exhaust fumes, subsidise, rush hour, public funding, accessible
+11: twice as many as, the majority of, a minority, slightly higher, considerably lower, proportion, respectively, account for, compared with, by contrast
+12: stem from, lead to, contribute to, tackle, address, implement, raise awareness, regulate, incentivise, mitigate
+13: initially, subsequently, finally, is transported, is converted, relocated, replaced by, expanded, demolished, adjacent to
+14: significant, considerable, substantial, evident, relevant, beneficial, detrimental, fundamental, controversial, inevitable
+15: legislation, authorities, regulation, expenditure, taxation, allocate, enforce, impose, prohibit, public services
+16: inflation, recession, economic growth, investment, revenue, profit, consumer, demand, purchasing power, financial burden
+17: hypothesis, experiment, evidence, findings, methodology, conduct research, analyse, investigate, reliable, valid
+18: advertising, broadcast, misleading, influence, coverage, audience, censorship, freedom of speech, credibility, misinformation
+19: heritage, tradition, preserve, cultural identity, accommodation, destination, sightseeing, local residents, tourist attraction, cultural exchange
+20: upbringing, parenting, independence, responsibility, supervision, peer pressure, behaviour, childhood development, role model, household
+21: reservation, availability, deposit, refund, cancellation, confirmation, registration, membership, complimentary, additional charge
+22: affordable, residential, suburb, overcrowding, housing shortage, facilities, neighbourhood, skyscraper, renovation, urban planning
+23: algorithm, artificial intelligence, machine learning, data privacy, ethical concerns, bias, accuracy, human interaction, technological advancement, decision-making
+24: international trade, global economy, multinational, outsourcing, competitiveness, cultural diversity, cooperation, interdependence, export, import
+25: offender, punishment, rehabilitation, imprisonment, deterrent, victim, commit a crime, criminal justice, law enforcement, reoffending
+26: fossil fuels, solar power, wind energy, consumption, shortage, alternative, recycling, waste management, natural resources, energy-efficient
+27: opposite, intersection, entrance, reception, corridor, staircase, roundabout, pedestrian crossing, beyond, approximately
+28: challenging, rewarding, demanding, memorable, fascinated by, passionate about, tend to, make an effort, get used to, overcome
+29: assumption, implication, interpretation, perspective, phenomenon, underlying, contradict, indicate, distinguish, demonstrate
+30: feasible, crucial, enhance, facilitate, maintain, establish, acknowledge, justify, outweigh, long-term consequences

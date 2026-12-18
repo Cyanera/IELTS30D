@@ -93,7 +93,7 @@ struct BackupImporter: ViewModifier {
 
     private var previewText: String {
         guard let v = preview else { return "" }
-        return "النسخة فيها \(ar(v.tasksDone)) مهمة مكتملة، \(ar(v.attempts)) محاولة، \(ar(v.errors)) خطأ، \(ar(v.notes)) ملاحظة، \(ar(v.phrases)) عبارة، \(ar(v.sessionsClosed)) جلسة منتهية. تاريخ النسخة: \(dateText(v.exportedAt, time: true)). سنحفظ نسخة من بياناتك الحالية قبل الاستبدال. الصوت محلي ولا يدخل في النسخة النصية."
+        return "النسخة فيها \(ar(v.tasksDone)) مهمة مكتملة، \(ar(v.attempts)) محاولة، \(ar(v.errors)) خطأ، \(ar(v.notes)) ملاحظة، \(ar(v.phrases)) عبارة، \(ar(v.vocabWordsStudied)) كلمة مفردات مدروسة، \(ar(v.sessionsClosed)) جلسة منتهية. تاريخ النسخة: \(dateText(v.exportedAt, time: true)). سنحفظ نسخة من بياناتك الحالية قبل الاستبدال. الصوت محلي ولا يدخل في النسخة النصية."
     }
 
     private func handle(_ result: Result<URL, Error>) {

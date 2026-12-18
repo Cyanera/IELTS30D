@@ -1,0 +1,7775 @@
+{
+ "version": 1,
+ "days": [
+  {
+   "day": 1,
+   "theme": "Education",
+   "themeAr": "التعليم",
+   "words": [
+    {
+     "en": "curriculum",
+     "ar": "المنهج الدراسي",
+     "pos": "noun",
+     "example": "The government plans to revise the national curriculum to include more practical skills.",
+     "exampleAr": "تخطط الحكومة لمراجعة المنهج الوطني ليشمل مهارات عملية أكثر.",
+     "collocations": [
+      "national curriculum",
+      "school curriculum",
+      "revise the curriculum"
+     ],
+     "id": "v01-01",
+     "day": 1
+    },
+    {
+     "en": "compulsory",
+     "ar": "إلزامي",
+     "pos": "adjective",
+     "example": "Education is compulsory for all children between the ages of six and sixteen.",
+     "exampleAr": "التعليم إلزامي لجميع الأطفال بين السادسة والسادسة عشرة.",
+     "collocations": [
+      "compulsory education",
+      "compulsory subject",
+      "compulsory attendance"
+     ],
+     "id": "v01-02",
+     "day": 1
+    },
+    {
+     "en": "tertiary",
+     "ar": "جامعي (ما بعد الثانوي)",
+     "pos": "adjective",
+     "example": "Tertiary education should be affordable for students from low-income families.",
+     "exampleAr": "ينبغي أن يكون التعليم الجامعي في متناول الطلاب من الأسر ذات الدخل المنخفض.",
+     "collocations": [
+      "tertiary education",
+      "tertiary institution",
+      "tertiary level"
+     ],
+     "id": "v01-03",
+     "day": 1
+    },
+    {
+     "en": "literacy",
+     "ar": "الإلمام بالقراءة والكتابة",
+     "pos": "noun",
+     "example": "Adult literacy programmes have helped millions of people find better jobs.",
+     "exampleAr": "ساعدت برامج محو أمية البالغين ملايين الأشخاص على إيجاد وظائف أفضل.",
+     "collocations": [
+      "literacy rate",
+      "digital literacy",
+      "adult literacy"
+     ],
+     "id": "v01-04",
+     "day": 1
+    },
+    {
+     "en": "assess",
+     "ar": "يقيّم",
+     "pos": "verb",
+     "example": "Teachers use regular quizzes to assess how well students understand each topic.",
+     "exampleAr": "يستخدم المعلمون اختبارات قصيرة منتظمة لتقييم مدى فهم الطلاب لكل موضوع.",
+     "collocations": [
+      "assess performance",
+      "assess the impact",
+      "assess needs"
+     ],
+     "id": "v01-05",
+     "day": 1
+    },
+    {
+     "en": "acquire",
+     "ar": "يكتسب",
+     "pos": "verb",
+     "example": "Children acquire language skills much faster than adults.",
+     "exampleAr": "يكتسب الأطفال المهارات اللغوية أسرع بكثير من البالغين.",
+     "collocations": [
+      "acquire knowledge",
+      "acquire skills",
+      "acquire a language"
+     ],
+     "id": "v01-06",
+     "day": 1
+    },
+    {
+     "en": "discipline",
+     "ar": "الانضباط",
+     "pos": "noun",
+     "example": "Good discipline in the classroom allows teachers to focus on learning.",
+     "exampleAr": "يتيح الانضباط الجيد في الصف للمعلمين التركيز على التعلّم.",
+     "collocations": [
+      "strict discipline",
+      "self-discipline",
+      "academic discipline"
+     ],
+     "id": "v01-07",
+     "day": 1
+    },
+    {
+     "en": "vocational",
+     "ar": "مهني",
+     "pos": "adjective",
+     "example": "Vocational courses prepare young people directly for skilled jobs such as plumbing.",
+     "exampleAr": "تُعدّ الدورات المهنية الشباب مباشرة لوظائف ماهرة مثل السباكة.",
+     "collocations": [
+      "vocational training",
+      "vocational course",
+      "vocational school"
+     ],
+     "id": "v01-08",
+     "day": 1
+    },
+    {
+     "en": "enrol",
+     "ar": "يسجّل (في دورة أو جامعة)",
+     "pos": "verb",
+     "example": "Students must enrol in at least four modules before the term begins.",
+     "exampleAr": "يجب على الطلاب التسجيل في أربع وحدات دراسية على الأقل قبل بدء الفصل.",
+     "collocations": [
+      "enrol in a course",
+      "enrol at university",
+      "enrol on a programme"
+     ],
+     "id": "v01-09",
+     "day": 1
+    },
+    {
+     "en": "attainment",
+     "ar": "التحصيل الدراسي",
+     "pos": "noun",
+     "example": "Smaller class sizes are linked to higher educational attainment.",
+     "exampleAr": "ترتبط الفصول الأصغر حجمًا بتحصيل تعليمي أعلى.",
+     "collocations": [
+      "educational attainment",
+      "level of attainment",
+      "academic attainment"
+     ],
+     "id": "v01-10",
+     "day": 1
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q01-01",
+     "wordID": "v01-01",
+     "kind": "cloze",
+     "options": [
+      "v01-01",
+      "v01-06",
+      "v01-05",
+      "v19-03"
+     ]
+    },
+    {
+     "id": "q01-02",
+     "wordID": "v01-02",
+     "kind": "meaning",
+     "options": [
+      "v01-02",
+      "v01-01",
+      "v01-10",
+      "v01-06"
+     ]
+    },
+    {
+     "id": "q01-03",
+     "wordID": "v01-03",
+     "kind": "cloze",
+     "options": [
+      "v01-03",
+      "v03-07",
+      "v01-05",
+      "v30-06"
+     ]
+    },
+    {
+     "id": "q01-04",
+     "wordID": "v01-04",
+     "kind": "meaning",
+     "options": [
+      "v01-04",
+      "v01-02",
+      "v01-08",
+      "v01-06"
+     ]
+    },
+    {
+     "id": "q01-05",
+     "wordID": "v01-05",
+     "kind": "cloze",
+     "options": [
+      "v01-05",
+      "v03-04",
+      "v02-02",
+      "v14-03"
+     ]
+    },
+    {
+     "id": "q01-06",
+     "wordID": "v01-06",
+     "kind": "meaning",
+     "options": [
+      "v01-06",
+      "v01-03",
+      "v01-05",
+      "v01-07"
+     ]
+    },
+    {
+     "id": "q01-07",
+     "wordID": "v01-07",
+     "kind": "cloze",
+     "options": [
+      "v01-07",
+      "v01-06",
+      "v01-05",
+      "v12-09"
+     ]
+    },
+    {
+     "id": "q01-08",
+     "wordID": "v01-08",
+     "kind": "meaning",
+     "options": [
+      "v01-08",
+      "v01-04",
+      "v01-02",
+      "v01-06"
+     ]
+    },
+    {
+     "id": "q01-09",
+     "wordID": "v01-09",
+     "kind": "cloze",
+     "options": [
+      "v01-09",
+      "v01-08",
+      "v03-09",
+      "v16-07"
+     ]
+    },
+    {
+     "id": "q01-10",
+     "wordID": "v01-10",
+     "kind": "meaning",
+     "options": [
+      "v01-10",
+      "v01-05",
+      "v01-09",
+      "v01-04"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "theme": "Technology",
+   "themeAr": "التقنية",
+   "words": [
+    {
+     "en": "innovation",
+     "ar": "الابتكار",
+     "pos": "noun",
+     "example": "Technological innovation has changed the way people communicate and work.",
+     "exampleAr": "غيّر الابتكار التقني طريقة تواصل الناس وعملهم.",
+     "collocations": [
+      "technological innovation",
+      "drive innovation",
+      "encourage innovation"
+     ],
+     "id": "v02-01",
+     "day": 2
+    },
+    {
+     "en": "automation",
+     "ar": "الأتمتة",
+     "pos": "noun",
+     "example": "Automation in factories has reduced the need for unskilled workers.",
+     "exampleAr": "قلّصت الأتمتة في المصانع الحاجة إلى العمال غير المهرة.",
+     "collocations": [
+      "factory automation",
+      "increased automation",
+      "automation of tasks"
+     ],
+     "id": "v02-02",
+     "day": 2
+    },
+    {
+     "en": "obsolete",
+     "ar": "متقادم (عفا عليه الزمن)",
+     "pos": "adjective",
+     "example": "Many office skills become obsolete as software develops.",
+     "exampleAr": "تصبح كثير من مهارات المكاتب متقادمة مع تطور البرمجيات.",
+     "collocations": [
+      "become obsolete",
+      "render obsolete",
+      "obsolete technology"
+     ],
+     "id": "v02-03",
+     "day": 2
+    },
+    {
+     "en": "rely on",
+     "ar": "يعتمد على",
+     "pos": "phrasal verb",
+     "example": "Most students now rely on online resources rather than printed books.",
+     "exampleAr": "يعتمد معظم الطلاب الآن على المصادر الإلكترونية بدل الكتب المطبوعة.",
+     "collocations": [
+      "rely heavily on",
+      "rely on technology",
+      "increasingly rely on"
+     ],
+     "id": "v02-04",
+     "day": 2
+    },
+    {
+     "en": "digital divide",
+     "ar": "الفجوة الرقمية",
+     "pos": "noun",
+     "example": "The digital divide leaves rural communities without reliable internet access.",
+     "exampleAr": "تترك الفجوة الرقمية المجتمعات الريفية بلا وصول موثوق إلى الإنترنت.",
+     "collocations": [
+      "bridge the digital divide",
+      "widen the digital divide",
+      "close the digital divide"
+     ],
+     "id": "v02-05",
+     "day": 2
+    },
+    {
+     "en": "surveillance",
+     "ar": "المراقبة",
+     "pos": "noun",
+     "example": "Constant surveillance in public places raises concerns about privacy.",
+     "exampleAr": "تثير المراقبة المستمرة في الأماكن العامة مخاوف بشأن الخصوصية.",
+     "collocations": [
+      "CCTV surveillance",
+      "mass surveillance",
+      "under surveillance"
+     ],
+     "id": "v02-06",
+     "day": 2
+    },
+    {
+     "en": "efficiency",
+     "ar": "الكفاءة في الأداء",
+     "pos": "noun",
+     "example": "New software has improved the efficiency of the hospital's booking system.",
+     "exampleAr": "حسّن البرنامج الجديد كفاءة نظام الحجز في المستشفى.",
+     "collocations": [
+      "improve efficiency",
+      "energy efficiency",
+      "increase efficiency"
+     ],
+     "id": "v02-07",
+     "day": 2
+    },
+    {
+     "en": "breakthrough",
+     "ar": "إنجاز مفصلي",
+     "pos": "noun",
+     "example": "Scientists announced a major breakthrough in cancer treatment last year.",
+     "exampleAr": "أعلن العلماء العام الماضي إنجازًا كبيرًا في علاج السرطان.",
+     "collocations": [
+      "major breakthrough",
+      "scientific breakthrough",
+      "medical breakthrough"
+     ],
+     "id": "v02-08",
+     "day": 2
+    },
+    {
+     "en": "device",
+     "ar": "جهاز",
+     "pos": "noun",
+     "example": "Using a mobile device during lessons can distract students.",
+     "exampleAr": "قد يشتّت استخدام جهاز محمول أثناء الدروس انتباه الطلاب.",
+     "collocations": [
+      "mobile device",
+      "electronic device",
+      "handheld device"
+     ],
+     "id": "v02-09",
+     "day": 2
+    },
+    {
+     "en": "access",
+     "ar": "إمكانية الوصول",
+     "pos": "noun / verb",
+     "example": "Students without access to a computer at home may fall behind.",
+     "exampleAr": "قد يتأخر الطلاب الذين لا يتوفر لهم حاسوب في المنزل.",
+     "collocations": [
+      "access to information",
+      "internet access",
+      "gain access"
+     ],
+     "id": "v02-10",
+     "day": 2
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q02-01",
+     "wordID": "v02-01",
+     "kind": "meaning",
+     "options": [
+      "v02-01",
+      "v02-10",
+      "v02-07",
+      "v02-05"
+     ]
+    },
+    {
+     "id": "q02-02",
+     "wordID": "v02-02",
+     "kind": "cloze",
+     "options": [
+      "v02-02",
+      "v01-06",
+      "v02-04",
+      "v13-05"
+     ]
+    },
+    {
+     "id": "q02-03",
+     "wordID": "v02-03",
+     "kind": "meaning",
+     "options": [
+      "v02-03",
+      "v02-01",
+      "v02-06",
+      "v02-07"
+     ]
+    },
+    {
+     "id": "q02-04",
+     "wordID": "v02-04",
+     "kind": "cloze",
+     "options": [
+      "v02-04",
+      "v05-02",
+      "v05-07",
+      "v18-08"
+     ]
+    },
+    {
+     "id": "q02-05",
+     "wordID": "v02-05",
+     "kind": "meaning",
+     "options": [
+      "v02-05",
+      "v02-02",
+      "v02-03",
+      "v02-07"
+     ]
+    },
+    {
+     "id": "q02-06",
+     "wordID": "v02-06",
+     "kind": "cloze",
+     "options": [
+      "v02-06",
+      "v02-04",
+      "v01-09",
+      "v30-06"
+     ]
+    },
+    {
+     "id": "q02-07",
+     "wordID": "v02-07",
+     "kind": "meaning",
+     "options": [
+      "v02-07",
+      "v02-03",
+      "v02-10",
+      "v02-05"
+     ]
+    },
+    {
+     "id": "q02-08",
+     "wordID": "v02-08",
+     "kind": "cloze",
+     "options": [
+      "v02-08",
+      "v01-06",
+      "v02-04",
+      "v10-07"
+     ]
+    },
+    {
+     "id": "q02-09",
+     "wordID": "v02-09",
+     "kind": "meaning",
+     "options": [
+      "v02-09",
+      "v02-04",
+      "v02-07",
+      "v02-05"
+     ]
+    },
+    {
+     "id": "q02-10",
+     "wordID": "v02-10",
+     "kind": "cloze",
+     "options": [
+      "v02-10",
+      "v03-07",
+      "v01-09",
+      "v12-09"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "theme": "Environment",
+   "themeAr": "البيئة",
+   "words": [
+    {
+     "en": "emissions",
+     "ar": "الانبعاثات",
+     "pos": "noun",
+     "example": "Governments must cut carbon emissions to slow down global warming.",
+     "exampleAr": "يجب على الحكومات خفض انبعاثات الكربون لإبطاء الاحتباس الحراري.",
+     "collocations": [
+      "reduce emissions",
+      "greenhouse gas emissions",
+      "vehicle emissions"
+     ],
+     "id": "v03-01",
+     "day": 3
+    },
+    {
+     "en": "renewable",
+     "ar": "متجدد",
+     "pos": "adjective",
+     "example": "Renewable sources such as wind and solar are becoming cheaper every year.",
+     "exampleAr": "تصبح المصادر المتجددة مثل الرياح والشمس أرخص كل عام.",
+     "collocations": [
+      "renewable energy",
+      "renewable resources",
+      "renewable sources"
+     ],
+     "id": "v03-02",
+     "day": 3
+    },
+    {
+     "en": "deforestation",
+     "ar": "إزالة الغابات",
+     "pos": "noun",
+     "example": "Deforestation destroys the homes of thousands of animal species.",
+     "exampleAr": "تدمّر إزالة الغابات موائل آلاف الأنواع الحيوانية.",
+     "collocations": [
+      "widespread deforestation",
+      "combat deforestation",
+      "tropical deforestation"
+     ],
+     "id": "v03-03",
+     "day": 3
+    },
+    {
+     "en": "biodiversity",
+     "ar": "التنوع الحيوي",
+     "pos": "noun",
+     "example": "Protecting wetlands is essential for preserving biodiversity.",
+     "exampleAr": "حماية الأراضي الرطبة ضرورية للحفاظ على التنوع الحيوي.",
+     "collocations": [
+      "loss of biodiversity",
+      "protect biodiversity",
+      "marine biodiversity"
+     ],
+     "id": "v03-04",
+     "day": 3
+    },
+    {
+     "en": "sustainable",
+     "ar": "مستدام",
+     "pos": "adjective",
+     "example": "Sustainable farming methods allow soil to recover between harvests.",
+     "exampleAr": "تتيح أساليب الزراعة المستدامة للتربة أن تتعافى بين المواسم.",
+     "collocations": [
+      "sustainable development",
+      "sustainable energy",
+      "sustainable practices"
+     ],
+     "id": "v03-05",
+     "day": 3
+    },
+    {
+     "en": "contaminate",
+     "ar": "يلوّث بمادة ضارة",
+     "pos": "verb",
+     "example": "Chemicals from factories can contaminate rivers and drinking water.",
+     "exampleAr": "قد تلوّث المواد الكيميائية الصادرة من المصانع الأنهار ومياه الشرب.",
+     "collocations": [
+      "contaminate water",
+      "contaminate the soil",
+      "contaminate food"
+     ],
+     "id": "v03-06",
+     "day": 3
+    },
+    {
+     "en": "conserve",
+     "ar": "يحافظ على (يرشّد)",
+     "pos": "verb",
+     "example": "Households should conserve water during long periods of drought.",
+     "exampleAr": "ينبغي للأسر ترشيد استهلاك الماء خلال فترات الجفاف الطويلة.",
+     "collocations": [
+      "conserve energy",
+      "conserve water",
+      "conserve resources"
+     ],
+     "id": "v03-07",
+     "day": 3
+    },
+    {
+     "en": "habitat",
+     "ar": "الموطن الطبيعي",
+     "pos": "noun",
+     "example": "Urban expansion is destroying the natural habitat of many birds.",
+     "exampleAr": "يدمّر التوسع العمراني الموطن الطبيعي لكثير من الطيور.",
+     "collocations": [
+      "natural habitat",
+      "destroy habitats",
+      "wildlife habitat"
+     ],
+     "id": "v03-08",
+     "day": 3
+    },
+    {
+     "en": "carbon footprint",
+     "ar": "البصمة الكربونية",
+     "pos": "noun",
+     "example": "Eating less meat is one way to reduce your carbon footprint.",
+     "exampleAr": "تناول لحوم أقل إحدى الطرق لتقليل بصمتك الكربونية.",
+     "collocations": [
+      "reduce your carbon footprint",
+      "personal carbon footprint",
+      "large carbon footprint"
+     ],
+     "id": "v03-09",
+     "day": 3
+    },
+    {
+     "en": "depletion",
+     "ar": "الاستنزاف",
+     "pos": "noun",
+     "example": "The depletion of fish stocks threatens coastal communities.",
+     "exampleAr": "يهدد استنزاف المخزون السمكي المجتمعات الساحلية.",
+     "collocations": [
+      "resource depletion",
+      "ozone depletion",
+      "depletion of natural resources"
+     ],
+     "id": "v03-10",
+     "day": 3
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q03-01",
+     "wordID": "v03-01",
+     "kind": "cloze",
+     "options": [
+      "v03-01",
+      "v02-04",
+      "v03-07",
+      "v08-05"
+     ]
+    },
+    {
+     "id": "q03-02",
+     "wordID": "v03-02",
+     "kind": "meaning",
+     "options": [
+      "v03-02",
+      "v03-10",
+      "v03-03",
+      "v03-06"
+     ]
+    },
+    {
+     "id": "q03-03",
+     "wordID": "v03-03",
+     "kind": "cloze",
+     "options": [
+      "v03-03",
+      "v01-06",
+      "v03-07",
+      "v12-04"
+     ]
+    },
+    {
+     "id": "q03-04",
+     "wordID": "v03-04",
+     "kind": "meaning",
+     "options": [
+      "v03-04",
+      "v03-01",
+      "v03-10",
+      "v03-06"
+     ]
+    },
+    {
+     "id": "q03-05",
+     "wordID": "v03-05",
+     "kind": "cloze",
+     "options": [
+      "v03-05",
+      "v03-07",
+      "v03-06",
+      "v13-05"
+     ]
+    },
+    {
+     "id": "q03-06",
+     "wordID": "v03-06",
+     "kind": "meaning",
+     "options": [
+      "v03-06",
+      "v03-02",
+      "v03-08",
+      "v03-05"
+     ]
+    },
+    {
+     "id": "q03-07",
+     "wordID": "v03-07",
+     "kind": "cloze",
+     "options": [
+      "v03-07",
+      "v03-03",
+      "v05-01",
+      "v24-06"
+     ]
+    },
+    {
+     "id": "q03-08",
+     "wordID": "v03-08",
+     "kind": "meaning",
+     "options": [
+      "v03-08",
+      "v03-03",
+      "v03-05",
+      "v03-06"
+     ]
+    },
+    {
+     "id": "q03-09",
+     "wordID": "v03-09",
+     "kind": "cloze",
+     "options": [
+      "v03-09",
+      "v01-06",
+      "v03-07",
+      "v30-06"
+     ]
+    },
+    {
+     "id": "q03-10",
+     "wordID": "v03-10",
+     "kind": "meaning",
+     "options": [
+      "v03-10",
+      "v03-04",
+      "v03-02",
+      "v03-06"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "theme": "Health",
+   "themeAr": "الصحة",
+   "words": [
+    {
+     "en": "sedentary",
+     "ar": "قليل الحركة",
+     "pos": "adjective",
+     "example": "A sedentary lifestyle increases the risk of heart disease.",
+     "exampleAr": "يزيد نمط الحياة قليل الحركة من خطر أمراض القلب.",
+     "collocations": [
+      "sedentary lifestyle",
+      "sedentary job",
+      "sedentary habits"
+     ],
+     "id": "v04-01",
+     "day": 4
+    },
+    {
+     "en": "obesity",
+     "ar": "السمنة",
+     "pos": "noun",
+     "example": "Childhood obesity has become a serious problem in many countries.",
+     "exampleAr": "أصبحت السمنة لدى الأطفال مشكلة خطيرة في بلدان كثيرة.",
+     "collocations": [
+      "childhood obesity",
+      "combat obesity",
+      "rising obesity"
+     ],
+     "id": "v04-02",
+     "day": 4
+    },
+    {
+     "en": "preventive",
+     "ar": "وقائي",
+     "pos": "adjective",
+     "example": "Preventive care, such as regular check-ups, can save governments money.",
+     "exampleAr": "قد توفّر الرعاية الوقائية، كالفحوص الدورية، المال على الحكومات.",
+     "collocations": [
+      "preventive medicine",
+      "preventive measures",
+      "preventive care"
+     ],
+     "id": "v04-03",
+     "day": 4
+    },
+    {
+     "en": "life expectancy",
+     "ar": "متوسط العمر المتوقع",
+     "pos": "noun",
+     "example": "Life expectancy has risen steadily thanks to better medical care.",
+     "exampleAr": "ارتفع متوسط العمر المتوقع باطّراد بفضل الرعاية الطبية الأفضل.",
+     "collocations": [
+      "average life expectancy",
+      "increase life expectancy",
+      "low life expectancy"
+     ],
+     "id": "v04-04",
+     "day": 4
+    },
+    {
+     "en": "epidemic",
+     "ar": "وباء منتشر",
+     "pos": "noun",
+     "example": "The government acted quickly to stop the flu epidemic from spreading.",
+     "exampleAr": "تحركت الحكومة بسرعة لمنع وباء الإنفلونزا من الانتشار.",
+     "collocations": [
+      "flu epidemic",
+      "obesity epidemic",
+      "prevent an epidemic"
+     ],
+     "id": "v04-05",
+     "day": 4
+    },
+    {
+     "en": "nutrition",
+     "ar": "التغذية",
+     "pos": "noun",
+     "example": "Schools should teach pupils about nutrition and healthy eating.",
+     "exampleAr": "ينبغي للمدارس أن تعلّم التلاميذ عن التغذية والأكل الصحي.",
+     "collocations": [
+      "poor nutrition",
+      "balanced nutrition",
+      "nutrition education"
+     ],
+     "id": "v04-06",
+     "day": 4
+    },
+    {
+     "en": "well-being",
+     "ar": "الصحة والرفاه",
+     "pos": "noun",
+     "example": "Regular exercise improves both physical and mental well-being.",
+     "exampleAr": "تحسّن التمارين المنتظمة الصحة الجسدية والنفسية معًا.",
+     "collocations": [
+      "mental well-being",
+      "emotional well-being",
+      "promote well-being"
+     ],
+     "id": "v04-07",
+     "day": 4
+    },
+    {
+     "en": "chronic",
+     "ar": "مزمن",
+     "pos": "adjective",
+     "example": "Chronic illnesses such as diabetes place a heavy burden on hospitals.",
+     "exampleAr": "تضع الأمراض المزمنة مثل السكري عبئًا ثقيلًا على المستشفيات.",
+     "collocations": [
+      "chronic disease",
+      "chronic illness",
+      "chronic pain"
+     ],
+     "id": "v04-08",
+     "day": 4
+    },
+    {
+     "en": "treatment",
+     "ar": "العلاج",
+     "pos": "noun",
+     "example": "Patients in remote areas often struggle to receive timely treatment.",
+     "exampleAr": "يجد المرضى في المناطق النائية صعوبة في الحصول على علاج في الوقت المناسب.",
+     "collocations": [
+      "medical treatment",
+      "receive treatment",
+      "effective treatment"
+     ],
+     "id": "v04-09",
+     "day": 4
+    },
+    {
+     "en": "lifestyle",
+     "ar": "نمط الحياة",
+     "pos": "noun",
+     "example": "Many people have adopted a healthier lifestyle after the campaign.",
+     "exampleAr": "تبنّى كثير من الناس نمط حياة أكثر صحة بعد الحملة.",
+     "collocations": [
+      "healthy lifestyle",
+      "adopt a lifestyle",
+      "lifestyle changes"
+     ],
+     "id": "v04-10",
+     "day": 4
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q04-01",
+     "wordID": "v04-01",
+     "kind": "meaning",
+     "options": [
+      "v04-01",
+      "v04-09",
+      "v04-10",
+      "v04-05"
+     ]
+    },
+    {
+     "id": "q04-02",
+     "wordID": "v04-02",
+     "kind": "cloze",
+     "options": [
+      "v04-02",
+      "v02-04",
+      "v01-06",
+      "v29-10"
+     ]
+    },
+    {
+     "id": "q04-03",
+     "wordID": "v04-03",
+     "kind": "meaning",
+     "options": [
+      "v04-03",
+      "v04-10",
+      "v04-07",
+      "v04-05"
+     ]
+    },
+    {
+     "id": "q04-04",
+     "wordID": "v04-04",
+     "kind": "cloze",
+     "options": [
+      "v04-04",
+      "v01-06",
+      "v01-09",
+      "v08-05"
+     ]
+    },
+    {
+     "id": "q04-05",
+     "wordID": "v04-05",
+     "kind": "meaning",
+     "options": [
+      "v04-05",
+      "v04-01",
+      "v04-06",
+      "v04-07"
+     ]
+    },
+    {
+     "id": "q04-06",
+     "wordID": "v04-06",
+     "kind": "cloze",
+     "options": [
+      "v04-06",
+      "v03-07",
+      "v01-06",
+      "v12-04"
+     ]
+    },
+    {
+     "id": "q04-07",
+     "wordID": "v04-07",
+     "kind": "meaning",
+     "options": [
+      "v04-07",
+      "v04-02",
+      "v04-03",
+      "v04-06"
+     ]
+    },
+    {
+     "id": "q04-08",
+     "wordID": "v04-08",
+     "kind": "cloze",
+     "options": [
+      "v04-08",
+      "v02-04",
+      "v01-06",
+      "v13-05"
+     ]
+    },
+    {
+     "id": "q04-09",
+     "wordID": "v04-09",
+     "kind": "meaning",
+     "options": [
+      "v04-09",
+      "v04-03",
+      "v04-10",
+      "v04-05"
+     ]
+    },
+    {
+     "id": "q04-10",
+     "wordID": "v04-10",
+     "kind": "cloze",
+     "options": [
+      "v04-10",
+      "v01-06",
+      "v01-09",
+      "v19-03"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "theme": "Employment",
+   "themeAr": "العمل والوظائف",
+   "words": [
+    {
+     "en": "workforce",
+     "ar": "القوى العاملة",
+     "pos": "noun",
+     "example": "Women now make up nearly half of the workforce in many countries.",
+     "exampleAr": "تشكّل النساء الآن قرابة نصف القوى العاملة في بلدان كثيرة.",
+     "collocations": [
+      "skilled workforce",
+      "join the workforce",
+      "ageing workforce"
+     ],
+     "id": "v05-01",
+     "day": 5
+    },
+    {
+     "en": "unemployment",
+     "ar": "البطالة",
+     "pos": "noun",
+     "example": "High unemployment among young people is a major concern for policymakers.",
+     "exampleAr": "ارتفاع البطالة بين الشباب مصدر قلق كبير لصانعي السياسات.",
+     "collocations": [
+      "youth unemployment",
+      "unemployment rate",
+      "reduce unemployment"
+     ],
+     "id": "v05-02",
+     "day": 5
+    },
+    {
+     "en": "flexible",
+     "ar": "مرن",
+     "pos": "adjective",
+     "example": "Flexible working hours help parents balance work and family life.",
+     "exampleAr": "تساعد ساعات العمل المرنة الوالدين على الموازنة بين العمل والأسرة.",
+     "collocations": [
+      "flexible hours",
+      "flexible schedule",
+      "flexible working"
+     ],
+     "id": "v05-03",
+     "day": 5
+    },
+    {
+     "en": "remote",
+     "ar": "عن بُعد",
+     "pos": "adjective",
+     "example": "Remote jobs allow employees to live far from expensive city centres.",
+     "exampleAr": "تتيح الوظائف عن بُعد للموظفين العيش بعيدًا عن مراكز المدن الغالية.",
+     "collocations": [
+      "remote work",
+      "remote area",
+      "remote working"
+     ],
+     "id": "v05-04",
+     "day": 5
+    },
+    {
+     "en": "productivity",
+     "ar": "الإنتاجية",
+     "pos": "noun",
+     "example": "Employees often show higher productivity when they feel valued.",
+     "exampleAr": "غالبًا ما يُظهر الموظفون إنتاجية أعلى حين يشعرون بالتقدير.",
+     "collocations": [
+      "boost productivity",
+      "increase productivity",
+      "worker productivity"
+     ],
+     "id": "v05-05",
+     "day": 5
+    },
+    {
+     "en": "incentive",
+     "ar": "حافز",
+     "pos": "noun",
+     "example": "Companies offer bonuses as an incentive to encourage hard work.",
+     "exampleAr": "تقدّم الشركات مكافآت كحافز لتشجيع الاجتهاد.",
+     "collocations": [
+      "financial incentive",
+      "offer an incentive",
+      "tax incentive"
+     ],
+     "id": "v05-06",
+     "day": 5
+    },
+    {
+     "en": "promotion",
+     "ar": "ترقية وظيفية",
+     "pos": "noun",
+     "example": "She worked overtime for two years in the hope of gaining a promotion.",
+     "exampleAr": "عملت وقتًا إضافيًا سنتين أملًا في نيل ترقية.",
+     "collocations": [
+      "job promotion",
+      "gain a promotion",
+      "promotion prospects"
+     ],
+     "id": "v05-07",
+     "day": 5
+    },
+    {
+     "en": "skilled",
+     "ar": "ماهر",
+     "pos": "adjective",
+     "example": "Skilled workers are in short supply in the construction industry.",
+     "exampleAr": "العمال المهرة نادرون في قطاع البناء.",
+     "collocations": [
+      "skilled worker",
+      "highly skilled",
+      "skilled labour"
+     ],
+     "id": "v05-08",
+     "day": 5
+    },
+    {
+     "en": "job security",
+     "ar": "الأمان الوظيفي",
+     "pos": "noun",
+     "example": "Many graduates value job security more than a high starting salary.",
+     "exampleAr": "يقدّر كثير من الخريجين الأمان الوظيفي أكثر من راتب بدء مرتفع.",
+     "collocations": [
+      "lack of job security",
+      "offer job security",
+      "ensure job security"
+     ],
+     "id": "v05-09",
+     "day": 5
+    },
+    {
+     "en": "workload",
+     "ar": "عبء العمل",
+     "pos": "noun",
+     "example": "A heavy workload can lead to stress and burnout among teachers.",
+     "exampleAr": "قد يؤدي عبء العمل الثقيل إلى التوتر والإرهاق لدى المعلمين.",
+     "collocations": [
+      "heavy workload",
+      "reduce the workload",
+      "manageable workload"
+     ],
+     "id": "v05-10",
+     "day": 5
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q05-01",
+     "wordID": "v05-01",
+     "kind": "cloze",
+     "options": [
+      "v05-01",
+      "v03-06",
+      "v08-01",
+      "v13-05"
+     ]
+    },
+    {
+     "id": "q05-02",
+     "wordID": "v05-02",
+     "kind": "meaning",
+     "options": [
+      "v05-02",
+      "v05-01",
+      "v05-06",
+      "v05-08"
+     ]
+    },
+    {
+     "id": "q05-03",
+     "wordID": "v05-03",
+     "kind": "cloze",
+     "options": [
+      "v05-03",
+      "v08-02",
+      "v02-04",
+      "v19-03"
+     ]
+    },
+    {
+     "id": "q05-04",
+     "wordID": "v05-04",
+     "kind": "meaning",
+     "options": [
+      "v05-04",
+      "v05-10",
+      "v05-02",
+      "v05-06"
+     ]
+    },
+    {
+     "id": "q05-05",
+     "wordID": "v05-05",
+     "kind": "cloze",
+     "options": [
+      "v05-05",
+      "v02-04",
+      "v08-05",
+      "v30-06"
+     ]
+    },
+    {
+     "id": "q05-06",
+     "wordID": "v05-06",
+     "kind": "meaning",
+     "options": [
+      "v05-06",
+      "v05-01",
+      "v05-10",
+      "v05-05"
+     ]
+    },
+    {
+     "id": "q05-07",
+     "wordID": "v05-07",
+     "kind": "cloze",
+     "options": [
+      "v05-07",
+      "v08-01",
+      "v03-07",
+      "v11-07"
+     ]
+    },
+    {
+     "id": "q05-08",
+     "wordID": "v05-08",
+     "kind": "meaning",
+     "options": [
+      "v05-08",
+      "v05-02",
+      "v05-07",
+      "v05-05"
+     ]
+    },
+    {
+     "id": "q05-09",
+     "wordID": "v05-09",
+     "kind": "cloze",
+     "options": [
+      "v05-09",
+      "v08-08",
+      "v02-04",
+      "v12-10"
+     ]
+    },
+    {
+     "id": "q05-10",
+     "wordID": "v05-10",
+     "kind": "meaning",
+     "options": [
+      "v05-10",
+      "v05-01",
+      "v05-06",
+      "v05-05"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "theme": "Society",
+   "themeAr": "المجتمع",
+   "words": [
+    {
+     "en": "inequality",
+     "ar": "عدم المساواة",
+     "pos": "noun",
+     "example": "Income inequality has widened in most developed countries over the past decade.",
+     "exampleAr": "اتسع التفاوت في الدخل في معظم الدول المتقدمة خلال العقد الماضي.",
+     "collocations": [
+      "income inequality",
+      "social inequality",
+      "reduce inequality"
+     ],
+     "id": "v06-01",
+     "day": 6
+    },
+    {
+     "en": "poverty",
+     "ar": "الفقر",
+     "pos": "noun",
+     "example": "Education is widely seen as a way out of poverty.",
+     "exampleAr": "يُنظر إلى التعليم على نطاق واسع كطريق للخروج من الفقر.",
+     "collocations": [
+      "extreme poverty",
+      "escape poverty",
+      "poverty line"
+     ],
+     "id": "v06-02",
+     "day": 6
+    },
+    {
+     "en": "welfare",
+     "ar": "الرعاية الاجتماعية",
+     "pos": "noun",
+     "example": "The welfare system provides support for people who have lost their jobs.",
+     "exampleAr": "يوفّر نظام الرعاية الاجتماعية دعمًا لمن فقدوا وظائفهم.",
+     "collocations": [
+      "welfare system",
+      "child welfare",
+      "welfare benefits"
+     ],
+     "id": "v06-03",
+     "day": 6
+    },
+    {
+     "en": "community",
+     "ar": "المجتمع المحلي",
+     "pos": "noun",
+     "example": "Volunteering helps build a strong sense of community among neighbours.",
+     "exampleAr": "يساعد التطوع على بناء إحساس قوي بالانتماء للمجتمع المحلي بين الجيران.",
+     "collocations": [
+      "local community",
+      "community service",
+      "sense of community"
+     ],
+     "id": "v06-04",
+     "day": 6
+    },
+    {
+     "en": "urbanisation",
+     "ar": "التحضّر (النمو العمراني)",
+     "pos": "noun",
+     "example": "Rapid urbanisation has put pressure on housing and public transport.",
+     "exampleAr": "ضغط التحضّر السريع على الإسكان والنقل العام.",
+     "collocations": [
+      "rapid urbanisation",
+      "the process of urbanisation",
+      "urbanisation rate"
+     ],
+     "id": "v06-05",
+     "day": 6
+    },
+    {
+     "en": "crime rate",
+     "ar": "معدل الجريمة",
+     "pos": "noun",
+     "example": "The crime rate fell sharply after the city installed more street lighting.",
+     "exampleAr": "انخفض معدل الجريمة بشدة بعد أن ركّبت المدينة إنارة شوارع أكثر.",
+     "collocations": [
+      "reduce the crime rate",
+      "high crime rate",
+      "rising crime rate"
+     ],
+     "id": "v06-06",
+     "day": 6
+    },
+    {
+     "en": "generation gap",
+     "ar": "فجوة الأجيال",
+     "pos": "noun",
+     "example": "Using social media differently widens the generation gap in many families.",
+     "exampleAr": "يوسّع اختلاف استخدام وسائل التواصل فجوة الأجيال في أسر كثيرة.",
+     "collocations": [
+      "bridge the generation gap",
+      "widen the generation gap",
+      "generation gap between parents and children"
+     ],
+     "id": "v06-07",
+     "day": 6
+    },
+    {
+     "en": "migration",
+     "ar": "الهجرة (الانتقال بين المناطق)",
+     "pos": "noun",
+     "example": "Migration from rural areas to cities has increased dramatically.",
+     "exampleAr": "زادت الهجرة من الأرياف إلى المدن زيادة كبيرة.",
+     "collocations": [
+      "rural migration",
+      "mass migration",
+      "migration to cities"
+     ],
+     "id": "v06-08",
+     "day": 6
+    },
+    {
+     "en": "diversity",
+     "ar": "التنوع",
+     "pos": "noun",
+     "example": "Cultural diversity makes workplaces more creative and innovative.",
+     "exampleAr": "يجعل التنوع الثقافي أماكن العمل أكثر إبداعًا وابتكارًا.",
+     "collocations": [
+      "cultural diversity",
+      "promote diversity",
+      "ethnic diversity"
+     ],
+     "id": "v06-09",
+     "day": 6
+    },
+    {
+     "en": "integration",
+     "ar": "الاندماج",
+     "pos": "noun",
+     "example": "Language classes play a key role in the integration of newcomers.",
+     "exampleAr": "تؤدي دروس اللغة دورًا رئيسيًا في اندماج الوافدين الجدد.",
+     "collocations": [
+      "social integration",
+      "promote integration",
+      "successful integration"
+     ],
+     "id": "v06-10",
+     "day": 6
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q06-01",
+     "wordID": "v06-01",
+     "kind": "meaning",
+     "options": [
+      "v06-01",
+      "v06-05",
+      "v06-07",
+      "v06-03"
+     ]
+    },
+    {
+     "id": "q06-02",
+     "wordID": "v06-02",
+     "kind": "cloze",
+     "options": [
+      "v06-02",
+      "v09-07",
+      "v08-02",
+      "v13-01"
+     ]
+    },
+    {
+     "id": "q06-03",
+     "wordID": "v06-03",
+     "kind": "meaning",
+     "options": [
+      "v06-03",
+      "v06-09",
+      "v06-10",
+      "v06-05"
+     ]
+    },
+    {
+     "id": "q06-04",
+     "wordID": "v06-04",
+     "kind": "cloze",
+     "options": [
+      "v06-04",
+      "v03-07",
+      "v08-05",
+      "v15-08"
+     ]
+    },
+    {
+     "id": "q06-05",
+     "wordID": "v06-05",
+     "kind": "meaning",
+     "options": [
+      "v06-05",
+      "v06-10",
+      "v06-07",
+      "v06-04"
+     ]
+    },
+    {
+     "id": "q06-06",
+     "wordID": "v06-06",
+     "kind": "cloze",
+     "options": [
+      "v06-06",
+      "v08-02",
+      "v08-05",
+      "v29-10"
+     ]
+    },
+    {
+     "id": "q06-07",
+     "wordID": "v06-07",
+     "kind": "meaning",
+     "options": [
+      "v06-07",
+      "v06-01",
+      "v06-05",
+      "v06-06"
+     ]
+    },
+    {
+     "id": "q06-08",
+     "wordID": "v06-08",
+     "kind": "cloze",
+     "options": [
+      "v06-08",
+      "v08-08",
+      "v08-02",
+      "v01-09"
+     ]
+    },
+    {
+     "id": "q06-09",
+     "wordID": "v06-09",
+     "kind": "meaning",
+     "options": [
+      "v06-09",
+      "v06-02",
+      "v06-03",
+      "v06-06"
+     ]
+    },
+    {
+     "id": "q06-10",
+     "wordID": "v06-10",
+     "kind": "cloze",
+     "options": [
+      "v06-10",
+      "v09-07",
+      "v08-02",
+      "v12-06"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "theme": "University Life",
+   "themeAr": "الحياة الجامعية",
+   "words": [
+    {
+     "en": "undergraduate",
+     "ar": "طالب بكالوريوس",
+     "pos": "noun / adjective",
+     "example": "Most undergraduate students live on campus during their first year.",
+     "exampleAr": "يسكن معظم طلاب البكالوريوس في الحرم الجامعي في سنتهم الأولى.",
+     "collocations": [
+      "undergraduate degree",
+      "undergraduate student",
+      "undergraduate course"
+     ],
+     "id": "v07-01",
+     "day": 7
+    },
+    {
+     "en": "postgraduate",
+     "ar": "دراسات عليا",
+     "pos": "noun / adjective",
+     "example": "She plans to start a postgraduate course in data science next year.",
+     "exampleAr": "تخطط لبدء برنامج دراسات عليا في علم البيانات العام القادم.",
+     "collocations": [
+      "postgraduate degree",
+      "postgraduate study",
+      "postgraduate student"
+     ],
+     "id": "v07-02",
+     "day": 7
+    },
+    {
+     "en": "scholarship",
+     "ar": "منحة دراسية",
+     "pos": "noun",
+     "example": "He won a scholarship that covers his tuition and living costs.",
+     "exampleAr": "فاز بمنحة دراسية تغطي رسومه ونفقات معيشته.",
+     "collocations": [
+      "win a scholarship",
+      "full scholarship",
+      "apply for a scholarship"
+     ],
+     "id": "v07-03",
+     "day": 7
+    },
+    {
+     "en": "tuition fees",
+     "ar": "الرسوم الدراسية",
+     "pos": "noun",
+     "example": "Rising tuition fees discourage some students from applying to university.",
+     "exampleAr": "تثني الرسوم الدراسية المتزايدة بعض الطلاب عن التقدّم للجامعة.",
+     "collocations": [
+      "pay tuition fees",
+      "abolish tuition fees",
+      "high tuition fees"
+     ],
+     "id": "v07-04",
+     "day": 7
+    },
+    {
+     "en": "assignment",
+     "ar": "واجب دراسي",
+     "pos": "noun",
+     "example": "The final assignment must be submitted online before midnight.",
+     "exampleAr": "يجب تسليم الواجب النهائي إلكترونيًا قبل منتصف الليل.",
+     "collocations": [
+      "written assignment",
+      "submit an assignment",
+      "complete an assignment"
+     ],
+     "id": "v07-05",
+     "day": 7
+    },
+    {
+     "en": "deadline",
+     "ar": "الموعد النهائي",
+     "pos": "noun",
+     "example": "Missing a deadline can lower your final grade significantly.",
+     "exampleAr": "قد يؤدي تفويت موعد التسليم إلى خفض درجتك النهائية كثيرًا.",
+     "collocations": [
+      "meet a deadline",
+      "miss a deadline",
+      "tight deadline"
+     ],
+     "id": "v07-06",
+     "day": 7
+    },
+    {
+     "en": "dissertation",
+     "ar": "أطروحة بحثية",
+     "pos": "noun",
+     "example": "Her dissertation examines the effects of social media on teenage sleep.",
+     "exampleAr": "تبحث أطروحتها في آثار وسائل التواصل على نوم المراهقين.",
+     "collocations": [
+      "write a dissertation",
+      "dissertation topic",
+      "submit a dissertation"
+     ],
+     "id": "v07-07",
+     "day": 7
+    },
+    {
+     "en": "academic performance",
+     "ar": "الأداء الأكاديمي",
+     "pos": "noun",
+     "example": "Lack of sleep can seriously affect academic performance.",
+     "exampleAr": "قد يؤثر قلّة النوم تأثيرًا كبيرًا في الأداء الأكاديمي.",
+     "collocations": [
+      "improve academic performance",
+      "poor academic performance",
+      "affect academic performance"
+     ],
+     "id": "v07-08",
+     "day": 7
+    },
+    {
+     "en": "internship",
+     "ar": "تدريب عملي",
+     "pos": "noun",
+     "example": "An internship gives graduates valuable experience before they apply for full-time jobs.",
+     "exampleAr": "يمنح التدريب العملي الخريجين خبرة قيّمة قبل تقدمهم لوظائف بدوام كامل.",
+     "collocations": [
+      "summer internship",
+      "paid internship",
+      "complete an internship"
+     ],
+     "id": "v07-09",
+     "day": 7
+    },
+    {
+     "en": "qualification",
+     "ar": "مؤهل",
+     "pos": "noun",
+     "example": "A recognised qualification can make it easier to find work abroad.",
+     "exampleAr": "قد يسهّل المؤهل المعتمد إيجاد عمل في الخارج.",
+     "collocations": [
+      "academic qualification",
+      "professional qualification",
+      "gain a qualification"
+     ],
+     "id": "v07-10",
+     "day": 7
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q07-01",
+     "wordID": "v07-01",
+     "kind": "cloze",
+     "options": [
+      "v07-01",
+      "v08-01",
+      "v09-07",
+      "v30-03"
+     ]
+    },
+    {
+     "id": "q07-02",
+     "wordID": "v07-02",
+     "kind": "meaning",
+     "options": [
+      "v07-02",
+      "v07-08",
+      "v07-07",
+      "v07-05"
+     ]
+    },
+    {
+     "id": "q07-03",
+     "wordID": "v07-03",
+     "kind": "cloze",
+     "options": [
+      "v07-03",
+      "v08-08",
+      "v08-05",
+      "v02-04"
+     ]
+    },
+    {
+     "id": "q07-04",
+     "wordID": "v07-04",
+     "kind": "meaning",
+     "options": [
+      "v07-04",
+      "v07-01",
+      "v07-07",
+      "v07-09"
+     ]
+    },
+    {
+     "id": "q07-05",
+     "wordID": "v07-05",
+     "kind": "cloze",
+     "options": [
+      "v07-05",
+      "v10-07",
+      "v08-01",
+      "v12-06"
+     ]
+    },
+    {
+     "id": "q07-06",
+     "wordID": "v07-06",
+     "kind": "meaning",
+     "options": [
+      "v07-06",
+      "v07-10",
+      "v07-02",
+      "v07-05"
+     ]
+    },
+    {
+     "id": "q07-07",
+     "wordID": "v07-07",
+     "kind": "cloze",
+     "options": [
+      "v07-07",
+      "v08-05",
+      "v09-07",
+      "v13-08"
+     ]
+    },
+    {
+     "id": "q07-08",
+     "wordID": "v07-08",
+     "kind": "meaning",
+     "options": [
+      "v07-08",
+      "v07-01",
+      "v07-10",
+      "v07-05"
+     ]
+    },
+    {
+     "id": "q07-09",
+     "wordID": "v07-09",
+     "kind": "cloze",
+     "options": [
+      "v07-09",
+      "v09-07",
+      "v08-05",
+      "v28-10"
+     ]
+    },
+    {
+     "id": "q07-10",
+     "wordID": "v07-10",
+     "kind": "meaning",
+     "options": [
+      "v07-10",
+      "v07-02",
+      "v07-07",
+      "v07-05"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 8,
+   "theme": "Linking Expressions",
+   "themeAr": "أدوات الربط",
+   "words": [
+    {
+     "en": "furthermore",
+     "ar": "علاوة على ذلك",
+     "pos": "adverb",
+     "example": "Online courses are flexible; furthermore, they are often cheaper than classroom study.",
+     "exampleAr": "الدورات الإلكترونية مرنة؛ وعلاوة على ذلك فهي غالبًا أرخص من الدراسة في الصف.",
+     "collocations": [
+      "Furthermore, + clause",
+      "and furthermore",
+      "furthermore, there is evidence"
+     ],
+     "id": "v08-01",
+     "day": 8
+    },
+    {
+     "en": "consequently",
+     "ar": "وبالتالي",
+     "pos": "adverb",
+     "example": "The factory closed; consequently, hundreds of workers lost their jobs.",
+     "exampleAr": "أُغلق المصنع؛ وبالتالي فقد المئات من العمال وظائفهم.",
+     "collocations": [
+      "Consequently, + clause",
+      "and consequently",
+      "consequently, it is clear"
+     ],
+     "id": "v08-02",
+     "day": 8
+    },
+    {
+     "en": "whereas",
+     "ar": "بينما (للمقابلة)",
+     "pos": "conjunction",
+     "example": "Some people prefer cities, whereas others enjoy village life.",
+     "exampleAr": "يفضّل بعض الناس المدن بينما يستمتع آخرون بحياة القرية.",
+     "collocations": [
+      "…, whereas …",
+      "whereas others",
+      "whereas in the past"
+     ],
+     "id": "v08-03",
+     "day": 8
+    },
+    {
+     "en": "in contrast",
+     "ar": "على النقيض",
+     "pos": "phrase",
+     "example": "Urban areas are crowded; in contrast, rural areas have plenty of space.",
+     "exampleAr": "المناطق الحضرية مزدحمة؛ على النقيض تتوافر في الأرياف مساحات واسعة.",
+     "collocations": [
+      "in sharp contrast",
+      "in contrast to",
+      "In contrast, + clause"
+     ],
+     "id": "v08-04",
+     "day": 8
+    },
+    {
+     "en": "nevertheless",
+     "ar": "ومع ذلك",
+     "pos": "adverb",
+     "example": "The evidence is limited; nevertheless, the results are promising.",
+     "exampleAr": "الأدلة محدودة؛ ومع ذلك فالنتائج واعدة.",
+     "collocations": [
+      "Nevertheless, + clause",
+      "but nevertheless",
+      "Nevertheless, it is clear that"
+     ],
+     "id": "v08-05",
+     "day": 8
+    },
+    {
+     "en": "as a result",
+     "ar": "نتيجةً لذلك",
+     "pos": "phrase",
+     "example": "Fuel prices rose sharply; as a result, fewer people drove to work.",
+     "exampleAr": "ارتفعت أسعار الوقود بشدة؛ ونتيجةً لذلك قلّ عدد من يقودون إلى العمل.",
+     "collocations": [
+      "as a direct result",
+      "as a result of",
+      "As a result, + clause"
+     ],
+     "id": "v08-06",
+     "day": 8
+    },
+    {
+     "en": "to illustrate",
+     "ar": "للتوضيح (لضرب مثال)",
+     "pos": "phrase",
+     "example": "To illustrate, a city with free buses saw car use fall by twenty per cent.",
+     "exampleAr": "للتوضيح، شهدت مدينة تقدّم حافلات مجانية انخفاضًا في استخدام السيارات بنسبة عشرين بالمئة.",
+     "collocations": [
+      "To illustrate, + example",
+      "to illustrate this point",
+      "to illustrate the problem"
+     ],
+     "id": "v08-07",
+     "day": 8
+    },
+    {
+     "en": "admittedly",
+     "ar": "صحيح أن… (تسليمًا بأن)",
+     "pos": "adverb",
+     "example": "Admittedly, the scheme is expensive, but it brings long-term savings.",
+     "exampleAr": "صحيح أن المشروع مكلف، لكنه يحقق وفورات على المدى الطويل.",
+     "collocations": [
+      "Admittedly, + clause, but…",
+      "admittedly small",
+      "admittedly difficult"
+     ],
+     "id": "v08-08",
+     "day": 8
+    },
+    {
+     "en": "on balance",
+     "ar": "بوجه عام (بعد الموازنة)",
+     "pos": "phrase",
+     "example": "On balance, the advantages of remote work outweigh the disadvantages.",
+     "exampleAr": "بوجه عام، تفوق مزايا العمل عن بُعد عيوبه.",
+     "collocations": [
+      "On balance, + clause",
+      "on balance, I believe",
+      "weighing up on balance"
+     ],
+     "id": "v08-09",
+     "day": 8
+    },
+    {
+     "en": "it follows that",
+     "ar": "يترتب على ذلك أن",
+     "pos": "phrase",
+     "example": "If students sleep badly, it follows that their concentration will suffer.",
+     "exampleAr": "إذا نام الطلاب نومًا سيئًا، فإنه يترتب على ذلك أن تركيزهم سيتأثر.",
+     "collocations": [
+      "it follows that + clause",
+      "it therefore follows that",
+      "it logically follows that"
+     ],
+     "id": "v08-10",
+     "day": 8
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q08-01",
+     "wordID": "v08-01",
+     "kind": "meaning",
+     "options": [
+      "v08-01",
+      "v08-07",
+      "v08-05",
+      "v08-06"
+     ]
+    },
+    {
+     "id": "q08-02",
+     "wordID": "v08-02",
+     "kind": "cloze",
+     "options": [
+      "v08-02",
+      "v09-03",
+      "v06-05",
+      "v13-04"
+     ]
+    },
+    {
+     "id": "q08-03",
+     "wordID": "v08-03",
+     "kind": "meaning",
+     "options": [
+      "v08-03",
+      "v08-05",
+      "v08-07",
+      "v08-01"
+     ]
+    },
+    {
+     "id": "q08-04",
+     "wordID": "v08-04",
+     "kind": "cloze",
+     "options": [
+      "v08-04",
+      "v10-07",
+      "v10-10",
+      "v14-03"
+     ]
+    },
+    {
+     "id": "q08-05",
+     "wordID": "v08-05",
+     "kind": "meaning",
+     "options": [
+      "v08-05",
+      "v08-09",
+      "v08-10",
+      "v08-04"
+     ]
+    },
+    {
+     "id": "q08-06",
+     "wordID": "v08-06",
+     "kind": "cloze",
+     "options": [
+      "v08-06",
+      "v05-04",
+      "v07-06",
+      "v15-05"
+     ]
+    },
+    {
+     "id": "q08-07",
+     "wordID": "v08-07",
+     "kind": "meaning",
+     "options": [
+      "v08-07",
+      "v08-10",
+      "v08-06",
+      "v08-04"
+     ]
+    },
+    {
+     "id": "q08-08",
+     "wordID": "v08-08",
+     "kind": "cloze",
+     "options": [
+      "v08-08",
+      "v06-04",
+      "v05-05",
+      "v16-03"
+     ]
+    },
+    {
+     "id": "q08-09",
+     "wordID": "v08-09",
+     "kind": "meaning",
+     "options": [
+      "v08-09",
+      "v08-01",
+      "v08-05",
+      "v08-06"
+     ]
+    },
+    {
+     "id": "q08-10",
+     "wordID": "v08-10",
+     "kind": "cloze",
+     "options": [
+      "v08-10",
+      "v07-06",
+      "v09-09",
+      "v17-05"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 9,
+   "theme": "Describing Trends",
+   "themeAr": "وصف الاتجاهات",
+   "words": [
+    {
+     "en": "rise",
+     "ar": "يرتفع",
+     "pos": "verb / noun",
+     "example": "The number of cyclists is expected to rise over the next decade.",
+     "exampleAr": "يُتوقع أن يرتفع عدد راكبي الدراجات خلال العقد القادم.",
+     "collocations": [
+      "rise sharply",
+      "a steady rise",
+      "rise by 10%"
+     ],
+     "id": "v09-01",
+     "day": 9
+    },
+    {
+     "en": "decline",
+     "ar": "يتراجع",
+     "pos": "verb / noun",
+     "example": "Newspaper sales continue to decline as more people read online.",
+     "exampleAr": "تواصل مبيعات الصحف التراجع مع قراءة المزيد من الناس عبر الإنترنت.",
+     "collocations": [
+      "decline steadily",
+      "a sharp decline",
+      "in decline"
+     ],
+     "id": "v09-02",
+     "day": 9
+    },
+    {
+     "en": "fluctuate",
+     "ar": "يتقلّب",
+     "pos": "verb",
+     "example": "House prices tend to fluctuate depending on interest rates.",
+     "exampleAr": "تميل أسعار المنازل إلى التقلب بحسب أسعار الفائدة.",
+     "collocations": [
+      "fluctuate widely",
+      "fluctuate between",
+      "fluctuate around"
+     ],
+     "id": "v09-03",
+     "day": 9
+    },
+    {
+     "en": "peak",
+     "ar": "يبلغ الذروة",
+     "pos": "verb / noun",
+     "example": "Visitor numbers peak in August when the weather is warm.",
+     "exampleAr": "يبلغ عدد الزوار ذروته في أغسطس حين يكون الطقس دافئًا.",
+     "collocations": [
+      "peak at",
+      "reach a peak",
+      "peak season"
+     ],
+     "id": "v09-04",
+     "day": 9
+    },
+    {
+     "en": "plateau",
+     "ar": "يستقر بعد ارتفاع",
+     "pos": "verb / noun",
+     "example": "Sales rose quickly and then began to plateau after the product launch.",
+     "exampleAr": "ارتفعت المبيعات سريعًا ثم بدأت تستقر بعد إطلاق المنتج.",
+     "collocations": [
+      "begin to plateau",
+      "reach a plateau",
+      "plateau at"
+     ],
+     "id": "v09-05",
+     "day": 9
+    },
+    {
+     "en": "surge",
+     "ar": "يقفز فجأة",
+     "pos": "verb / noun",
+     "example": "Online shopping tends to surge during the holiday season.",
+     "exampleAr": "يميل التسوق الإلكتروني إلى القفز فجأة خلال موسم العطلات.",
+     "collocations": [
+      "surge in demand",
+      "a sudden surge",
+      "surge sharply"
+     ],
+     "id": "v09-06",
+     "day": 9
+    },
+    {
+     "en": "plunge",
+     "ar": "يهبط بحدة",
+     "pos": "verb",
+     "example": "Share prices plunge when investors lose confidence in a company.",
+     "exampleAr": "تهبط أسعار الأسهم بحدة حين يفقد المستثمرون ثقتهم بالشركة.",
+     "collocations": [
+      "plunge dramatically",
+      "plunge by",
+      "prices plunge"
+     ],
+     "id": "v09-07",
+     "day": 9
+    },
+    {
+     "en": "steady",
+     "ar": "مطّرد (ثابت)",
+     "pos": "adjective",
+     "example": "There was a steady increase in the number of graduates throughout the 1990s.",
+     "exampleAr": "كانت هناك زيادة مطّردة في عدد الخريجين طوال التسعينيات.",
+     "collocations": [
+      "steady increase",
+      "remain steady",
+      "steady growth"
+     ],
+     "id": "v09-08",
+     "day": 9
+    },
+    {
+     "en": "gradual",
+     "ar": "تدريجي",
+     "pos": "adjective",
+     "example": "The chart shows a gradual shift from paper books to e-books.",
+     "exampleAr": "يُظهر الرسم تحوّلًا تدريجيًا من الكتب الورقية إلى الكتب الإلكترونية.",
+     "collocations": [
+      "gradual increase",
+      "gradual decline",
+      "gradual change"
+     ],
+     "id": "v09-09",
+     "day": 9
+    },
+    {
+     "en": "sharp",
+     "ar": "حاد (مفاجئ)",
+     "pos": "adjective",
+     "example": "A sharp drop in temperature caused the lake to freeze overnight.",
+     "exampleAr": "تسبب انخفاض حاد في الحرارة في تجمّد البحيرة بين ليلة وضحاها.",
+     "collocations": [
+      "sharp rise",
+      "sharp fall",
+      "sharp increase"
+     ],
+     "id": "v09-10",
+     "day": 9
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q09-01",
+     "wordID": "v09-01",
+     "kind": "cloze",
+     "options": [
+      "v09-01",
+      "v10-04",
+      "v10-10",
+      "v20-01"
+     ]
+    },
+    {
+     "id": "q09-02",
+     "wordID": "v09-02",
+     "kind": "meaning",
+     "options": [
+      "v09-02",
+      "v09-06",
+      "v09-05",
+      "v09-04"
+     ]
+    },
+    {
+     "id": "q09-03",
+     "wordID": "v09-03",
+     "kind": "cloze",
+     "options": [
+      "v09-03",
+      "v06-02",
+      "v10-10",
+      "v21-01"
+     ]
+    },
+    {
+     "id": "q09-04",
+     "wordID": "v09-04",
+     "kind": "meaning",
+     "options": [
+      "v09-04",
+      "v09-08",
+      "v09-07",
+      "v09-05"
+     ]
+    },
+    {
+     "id": "q09-05",
+     "wordID": "v09-05",
+     "kind": "cloze",
+     "options": [
+      "v09-05",
+      "v07-04",
+      "v10-10",
+      "v22-01"
+     ]
+    },
+    {
+     "id": "q09-06",
+     "wordID": "v09-06",
+     "kind": "meaning",
+     "options": [
+      "v09-06",
+      "v09-02",
+      "v09-07",
+      "v09-09"
+     ]
+    },
+    {
+     "id": "q09-07",
+     "wordID": "v09-07",
+     "kind": "cloze",
+     "options": [
+      "v09-07",
+      "v08-08",
+      "v10-10",
+      "v23-01"
+     ]
+    },
+    {
+     "id": "q09-08",
+     "wordID": "v09-08",
+     "kind": "meaning",
+     "options": [
+      "v09-08",
+      "v09-03",
+      "v09-05",
+      "v09-04"
+     ]
+    },
+    {
+     "id": "q09-09",
+     "wordID": "v09-09",
+     "kind": "cloze",
+     "options": [
+      "v09-09",
+      "v12-05",
+      "v12-01",
+      "v15-06"
+     ]
+    },
+    {
+     "id": "q09-10",
+     "wordID": "v09-10",
+     "kind": "meaning",
+     "options": [
+      "v09-10",
+      "v09-01",
+      "v09-09",
+      "v09-05"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 10,
+   "theme": "Transportation",
+   "themeAr": "النقل",
+   "words": [
+    {
+     "en": "congestion",
+     "ar": "الازدحام المروري",
+     "pos": "noun",
+     "example": "Traffic congestion costs the economy billions every year.",
+     "exampleAr": "يكلّف الازدحام المروري الاقتصاد مليارات كل عام.",
+     "collocations": [
+      "traffic congestion",
+      "reduce congestion",
+      "ease congestion"
+     ],
+     "id": "v10-01",
+     "day": 10
+    },
+    {
+     "en": "infrastructure",
+     "ar": "البنية التحتية",
+     "pos": "noun",
+     "example": "Investment in infrastructure, such as railways and bridges, boosts economic growth.",
+     "exampleAr": "الاستثمار في البنية التحتية، كالسكك والجسور، يعزز النمو الاقتصادي.",
+     "collocations": [
+      "transport infrastructure",
+      "build infrastructure",
+      "public infrastructure"
+     ],
+     "id": "v10-02",
+     "day": 10
+    },
+    {
+     "en": "commute",
+     "ar": "يتنقل يوميًا إلى العمل",
+     "pos": "verb / noun",
+     "example": "Many employees commute for over an hour each day to reach the city centre.",
+     "exampleAr": "يتنقل كثير من الموظفين أكثر من ساعة يوميًا للوصول إلى وسط المدينة.",
+     "collocations": [
+      "daily commute",
+      "commute to work",
+      "long commute"
+     ],
+     "id": "v10-03",
+     "day": 10
+    },
+    {
+     "en": "fuel-efficient",
+     "ar": "موفّر للوقود",
+     "pos": "adjective",
+     "example": "Fuel-efficient cars are cheaper to run and better for the environment.",
+     "exampleAr": "السيارات الموفّرة للوقود أرخص تشغيلًا وأفضل للبيئة.",
+     "collocations": [
+      "fuel-efficient vehicle",
+      "fuel-efficient engine",
+      "fuel-efficient car"
+     ],
+     "id": "v10-04",
+     "day": 10
+    },
+    {
+     "en": "pedestrian",
+     "ar": "راجل (مشاة)",
+     "pos": "noun",
+     "example": "Wider pavements make cities safer and more pleasant for every pedestrian.",
+     "exampleAr": "تجعل الأرصفة الأوسع المدن أكثر أمانًا ولطفًا لكل راجل.",
+     "collocations": [
+      "pedestrian zone",
+      "pedestrian area",
+      "busy pedestrian"
+     ],
+     "id": "v10-05",
+     "day": 10
+    },
+    {
+     "en": "exhaust fumes",
+     "ar": "أبخرة العادم",
+     "pos": "noun",
+     "example": "Exhaust fumes from heavy traffic harm the health of people living near main roads.",
+     "exampleAr": "تضر أبخرة العادم الناتجة عن حركة السير الكثيفة بصحة من يسكنون قرب الطرق الرئيسية.",
+     "collocations": [
+      "toxic exhaust fumes",
+      "inhale exhaust fumes",
+      "exhaust fumes from vehicles"
+     ],
+     "id": "v10-06",
+     "day": 10
+    },
+    {
+     "en": "subsidise",
+     "ar": "يدعم ماليًا",
+     "pos": "verb",
+     "example": "Governments should subsidise public transport to make it more affordable.",
+     "exampleAr": "ينبغي للحكومات دعم النقل العام ماليًا ليصبح أرخص.",
+     "collocations": [
+      "subsidise public transport",
+      "heavily subsidised",
+      "subsidise the cost"
+     ],
+     "id": "v10-07",
+     "day": 10
+    },
+    {
+     "en": "rush hour",
+     "ar": "ساعة الذروة",
+     "pos": "noun",
+     "example": "Buses are packed during rush hour, so many people avoid them.",
+     "exampleAr": "تكتظ الحافلات في ساعة الذروة، فيتجنبها كثير من الناس.",
+     "collocations": [
+      "rush hour traffic",
+      "during rush hour",
+      "avoid rush hour"
+     ],
+     "id": "v10-08",
+     "day": 10
+    },
+    {
+     "en": "public funding",
+     "ar": "التمويل العام",
+     "pos": "noun",
+     "example": "Without public funding, many rural bus routes would be cancelled.",
+     "exampleAr": "من دون التمويل العام ستُلغى كثير من خطوط الحافلات الريفية.",
+     "collocations": [
+      "receive public funding",
+      "increase public funding",
+      "cut public funding"
+     ],
+     "id": "v10-09",
+     "day": 10
+    },
+    {
+     "en": "accessible",
+     "ar": "يسهل الوصول إليه",
+     "pos": "adjective",
+     "example": "Train stations should be accessible to passengers with disabilities.",
+     "exampleAr": "ينبغي أن تكون محطات القطار مهيأة لركاب ذوي الإعاقة.",
+     "collocations": [
+      "easily accessible",
+      "wheelchair accessible",
+      "accessible to all"
+     ],
+     "id": "v10-10",
+     "day": 10
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q10-01",
+     "wordID": "v10-01",
+     "kind": "meaning",
+     "options": [
+      "v10-01",
+      "v10-06",
+      "v10-08",
+      "v10-05"
+     ]
+    },
+    {
+     "id": "q10-02",
+     "wordID": "v10-02",
+     "kind": "cloze",
+     "options": [
+      "v10-02",
+      "v08-08",
+      "v12-01",
+      "v03-06"
+     ]
+    },
+    {
+     "id": "q10-03",
+     "wordID": "v10-03",
+     "kind": "meaning",
+     "options": [
+      "v10-03",
+      "v10-07",
+      "v10-05",
+      "v10-06"
+     ]
+    },
+    {
+     "id": "q10-04",
+     "wordID": "v10-04",
+     "kind": "cloze",
+     "options": [
+      "v10-04",
+      "v12-05",
+      "v08-08",
+      "v28-10"
+     ]
+    },
+    {
+     "id": "q10-05",
+     "wordID": "v10-05",
+     "kind": "meaning",
+     "options": [
+      "v10-05",
+      "v10-08",
+      "v10-02",
+      "v10-06"
+     ]
+    },
+    {
+     "id": "q10-06",
+     "wordID": "v10-06",
+     "kind": "cloze",
+     "options": [
+      "v10-06",
+      "v13-06",
+      "v13-08",
+      "v30-08"
+     ]
+    },
+    {
+     "id": "q10-07",
+     "wordID": "v10-07",
+     "kind": "meaning",
+     "options": [
+      "v10-07",
+      "v10-09",
+      "v10-10",
+      "v10-04"
+     ]
+    },
+    {
+     "id": "q10-08",
+     "wordID": "v10-08",
+     "kind": "cloze",
+     "options": [
+      "v10-08",
+      "v11-07",
+      "v13-02",
+      "v15-08"
+     ]
+    },
+    {
+     "id": "q10-09",
+     "wordID": "v10-09",
+     "kind": "meaning",
+     "options": [
+      "v10-09",
+      "v10-10",
+      "v10-06",
+      "v10-04"
+     ]
+    },
+    {
+     "id": "q10-10",
+     "wordID": "v10-10",
+     "kind": "cloze",
+     "options": [
+      "v10-10",
+      "v12-10",
+      "v12-05",
+      "v29-10"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 11,
+   "theme": "Comparisons",
+   "themeAr": "المقارنات",
+   "words": [
+    {
+     "en": "twice as many as",
+     "ar": "ضعف عدد…",
+     "pos": "phrase",
+     "example": "Part-time students now number twice as many as full-time students did in 2000.",
+     "exampleAr": "عدد الطلاب بدوام جزئي الآن ضعف عدد الطلاب بدوام كامل في عام 2000.",
+     "collocations": [
+      "twice as many … as",
+      "three times as many as",
+      "half as many as"
+     ],
+     "id": "v11-01",
+     "day": 11
+    },
+    {
+     "en": "the majority of",
+     "ar": "غالبية",
+     "pos": "phrase",
+     "example": "The majority of respondents said they preferred studying at home.",
+     "exampleAr": "قالت غالبية المشاركين إنهم يفضلون الدراسة في المنزل.",
+     "collocations": [
+      "the vast majority of",
+      "the majority of people",
+      "the majority of respondents"
+     ],
+     "id": "v11-02",
+     "day": 11
+    },
+    {
+     "en": "a minority",
+     "ar": "أقلية",
+     "pos": "noun",
+     "example": "Only a minority of commuters travel to work by bicycle.",
+     "exampleAr": "لا يذهب إلى العمل بالدراجة سوى أقلية من الموظفين.",
+     "collocations": [
+      "a small minority",
+      "a significant minority",
+      "a minority of people"
+     ],
+     "id": "v11-03",
+     "day": 11
+    },
+    {
+     "en": "slightly higher",
+     "ar": "أعلى قليلًا",
+     "pos": "phrase",
+     "example": "Male employment was slightly higher than female employment in 2010.",
+     "exampleAr": "كانت نسبة تشغيل الذكور أعلى قليلًا من الإناث في 2010.",
+     "collocations": [
+      "slightly higher than",
+      "slightly lower than",
+      "slightly higher figure"
+     ],
+     "id": "v11-04",
+     "day": 11
+    },
+    {
+     "en": "considerably lower",
+     "ar": "أقل بكثير",
+     "pos": "phrase",
+     "example": "Fuel costs in Japan were considerably lower than in Italy.",
+     "exampleAr": "كانت تكاليف الوقود في اليابان أقل بكثير منها في إيطاليا.",
+     "collocations": [
+      "considerably lower than",
+      "considerably higher",
+      "considerably lower rate"
+     ],
+     "id": "v11-05",
+     "day": 11
+    },
+    {
+     "en": "proportion",
+     "ar": "نسبة (حصة)",
+     "pos": "noun",
+     "example": "The proportion of people living alone has doubled since 1980.",
+     "exampleAr": "تضاعفت نسبة من يعيشون بمفردهم منذ 1980.",
+     "collocations": [
+      "a large proportion of",
+      "proportion of the population",
+      "in proportion to"
+     ],
+     "id": "v11-06",
+     "day": 11
+    },
+    {
+     "en": "respectively",
+     "ar": "على الترتيب",
+     "pos": "adverb",
+     "example": "Spain and Italy spent 8% and 6% of their budgets on health, respectively.",
+     "exampleAr": "أنفقت إسبانيا وإيطاليا 8% و6% من ميزانيتيهما على الصحة على الترتيب.",
+     "collocations": [
+      ", respectively",
+      "and … respectively",
+      "in 2000 and 2010 respectively"
+     ],
+     "id": "v11-07",
+     "day": 11
+    },
+    {
+     "en": "account for",
+     "ar": "يشكّل (نسبة معينة)",
+     "pos": "phrasal verb",
+     "example": "Students account for almost forty per cent of all library visitors.",
+     "exampleAr": "يشكّل الطلاب قرابة أربعين بالمئة من زوار المكتبة.",
+     "collocations": [
+      "account for a percentage",
+      "account for the majority",
+      "accounted for"
+     ],
+     "id": "v11-08",
+     "day": 11
+    },
+    {
+     "en": "compared with",
+     "ar": "مقارنةً بـ",
+     "pos": "phrase",
+     "example": "Compared with 2000, car ownership in 2020 was much higher.",
+     "exampleAr": "مقارنةً بعام 2000، كانت ملكية السيارات في 2020 أعلى بكثير.",
+     "collocations": [
+      "compared with last year",
+      "compared with the previous period",
+      "compared with other countries"
+     ],
+     "id": "v11-09",
+     "day": 11
+    },
+    {
+     "en": "by contrast",
+     "ar": "في المقابل",
+     "pos": "phrase",
+     "example": "Spending on food fell. By contrast, spending on leisure rose.",
+     "exampleAr": "انخفض الإنفاق على الغذاء. في المقابل ارتفع الإنفاق على الترفيه.",
+     "collocations": [
+      "By contrast, + clause",
+      "by contrast with",
+      "in sharp contrast"
+     ],
+     "id": "v11-10",
+     "day": 11
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q11-01",
+     "wordID": "v11-01",
+     "kind": "cloze",
+     "options": [
+      "v11-01",
+      "v10-01",
+      "v10-10",
+      "v21-08"
+     ]
+    },
+    {
+     "id": "q11-02",
+     "wordID": "v11-02",
+     "kind": "meaning",
+     "options": [
+      "v11-02",
+      "v11-06",
+      "v11-03",
+      "v11-07"
+     ]
+    },
+    {
+     "id": "q11-03",
+     "wordID": "v11-03",
+     "kind": "cloze",
+     "options": [
+      "v11-03",
+      "v12-05",
+      "v12-02",
+      "v28-10"
+     ]
+    },
+    {
+     "id": "q11-04",
+     "wordID": "v11-04",
+     "kind": "meaning",
+     "options": [
+      "v11-04",
+      "v11-07",
+      "v11-10",
+      "v11-05"
+     ]
+    },
+    {
+     "id": "q11-05",
+     "wordID": "v11-05",
+     "kind": "cloze",
+     "options": [
+      "v11-05",
+      "v12-10",
+      "v13-09",
+      "v23-08"
+     ]
+    },
+    {
+     "id": "q11-06",
+     "wordID": "v11-06",
+     "kind": "meaning",
+     "options": [
+      "v11-06",
+      "v11-08",
+      "v11-07",
+      "v11-04"
+     ]
+    },
+    {
+     "id": "q11-07",
+     "wordID": "v11-07",
+     "kind": "cloze",
+     "options": [
+      "v11-07",
+      "v14-04",
+      "v12-01",
+      "v25-01"
+     ]
+    },
+    {
+     "id": "q11-08",
+     "wordID": "v11-08",
+     "kind": "meaning",
+     "options": [
+      "v11-08",
+      "v11-09",
+      "v11-04",
+      "v11-05"
+     ]
+    },
+    {
+     "id": "q11-09",
+     "wordID": "v11-09",
+     "kind": "cloze",
+     "options": [
+      "v11-09",
+      "v09-09",
+      "v10-02",
+      "v26-02"
+     ]
+    },
+    {
+     "id": "q11-10",
+     "wordID": "v11-10",
+     "kind": "meaning",
+     "options": [
+      "v11-10",
+      "v11-09",
+      "v11-02",
+      "v11-05"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 12,
+   "theme": "Problems and Solutions",
+   "themeAr": "المشكلات والحلول",
+   "words": [
+    {
+     "en": "stem from",
+     "ar": "ينشأ عن",
+     "pos": "phrasal verb",
+     "example": "Many health problems stem from poor diet and lack of exercise.",
+     "exampleAr": "تنشأ مشكلات صحية كثيرة عن سوء التغذية وقلة التمارين.",
+     "collocations": [
+      "problems stem from",
+      "stem from a lack of",
+      "stem from the fact that"
+     ],
+     "id": "v12-01",
+     "day": 12
+    },
+    {
+     "en": "lead to",
+     "ar": "يؤدي إلى",
+     "pos": "phrasal verb",
+     "example": "Long working hours can lead to stress and poor health.",
+     "exampleAr": "قد تؤدي ساعات العمل الطويلة إلى التوتر وسوء الصحة.",
+     "collocations": [
+      "lead to problems",
+      "lead to an increase",
+      "ultimately lead to"
+     ],
+     "id": "v12-02",
+     "day": 12
+    },
+    {
+     "en": "contribute to",
+     "ar": "يسهم في",
+     "pos": "phrasal verb",
+     "example": "Advertising may contribute to unhealthy eating habits among children.",
+     "exampleAr": "قد يسهم الإعلان في عادات الأكل غير الصحية لدى الأطفال.",
+     "collocations": [
+      "contribute to a problem",
+      "contribute significantly to",
+      "contribute to the economy"
+     ],
+     "id": "v12-03",
+     "day": 12
+    },
+    {
+     "en": "tackle",
+     "ar": "يتصدى لـ (مشكلة)",
+     "pos": "verb",
+     "example": "Local councils must tackle the problem of illegal dumping.",
+     "exampleAr": "يجب أن تتصدى المجالس المحلية لمشكلة رمي النفايات بشكل غير قانوني.",
+     "collocations": [
+      "tackle a problem",
+      "tackle the issue",
+      "tackle crime"
+     ],
+     "id": "v12-04",
+     "day": 12
+    },
+    {
+     "en": "address",
+     "ar": "يعالج (قضية)",
+     "pos": "verb",
+     "example": "The report suggests ways to address the shortage of nurses.",
+     "exampleAr": "يقترح التقرير سبلًا لمعالجة نقص الممرضات.",
+     "collocations": [
+      "address a problem",
+      "address the issue",
+      "address concerns"
+     ],
+     "id": "v12-05",
+     "day": 12
+    },
+    {
+     "en": "implement",
+     "ar": "ينفّذ (سياسة أو خطة)",
+     "pos": "verb",
+     "example": "The city plans to implement a ban on cars in the old centre.",
+     "exampleAr": "تخطط المدينة لتنفيذ حظر على السيارات في وسط المدينة القديم.",
+     "collocations": [
+      "implement a policy",
+      "implement measures",
+      "implement a plan"
+     ],
+     "id": "v12-06",
+     "day": 12
+    },
+    {
+     "en": "raise awareness",
+     "ar": "يرفع الوعي",
+     "pos": "phrase",
+     "example": "Campaigns on television raise awareness of the dangers of smoking.",
+     "exampleAr": "تزيد الحملات التلفزيونية الوعي بمخاطر التدخين.",
+     "collocations": [
+      "raise awareness of",
+      "raise public awareness",
+      "campaign to raise awareness"
+     ],
+     "id": "v12-07",
+     "day": 12
+    },
+    {
+     "en": "regulate",
+     "ar": "ينظّم بالقوانين",
+     "pos": "verb",
+     "example": "Authorities should regulate the advertising of junk food to children.",
+     "exampleAr": "ينبغي للسلطات تنظيم الإعلان عن الأطعمة غير الصحية للأطفال.",
+     "collocations": [
+      "regulate the market",
+      "strictly regulate",
+      "regulate the industry"
+     ],
+     "id": "v12-08",
+     "day": 12
+    },
+    {
+     "en": "incentivise",
+     "ar": "يحفّز بمكافآت",
+     "pos": "verb",
+     "example": "Tax breaks can incentivise companies to invest in clean technology.",
+     "exampleAr": "يمكن للإعفاءات الضريبية أن تحفّز الشركات على الاستثمار في التقنية النظيفة.",
+     "collocations": [
+      "incentivise companies",
+      "incentivise people to",
+      "incentivise behaviour"
+     ],
+     "id": "v12-09",
+     "day": 12
+    },
+    {
+     "en": "mitigate",
+     "ar": "يخفّف من الأثر",
+     "pos": "verb",
+     "example": "Planting trees can mitigate the effects of rising temperatures in cities.",
+     "exampleAr": "زراعة الأشجار قد تخفف آثار ارتفاع الحرارة في المدن.",
+     "collocations": [
+      "mitigate the effects",
+      "mitigate the risk",
+      "mitigate the impact"
+     ],
+     "id": "v12-10",
+     "day": 12
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q12-01",
+     "wordID": "v12-01",
+     "kind": "meaning",
+     "options": [
+      "v12-01",
+      "v12-05",
+      "v12-08",
+      "v12-07"
+     ]
+    },
+    {
+     "id": "q12-02",
+     "wordID": "v12-02",
+     "kind": "cloze",
+     "options": [
+      "v12-02",
+      "v10-01",
+      "v09-10",
+      "v02-05"
+     ]
+    },
+    {
+     "id": "q12-03",
+     "wordID": "v12-03",
+     "kind": "meaning",
+     "options": [
+      "v12-03",
+      "v12-08",
+      "v12-05",
+      "v12-07"
+     ]
+    },
+    {
+     "id": "q12-04",
+     "wordID": "v12-04",
+     "kind": "cloze",
+     "options": [
+      "v12-04",
+      "v11-07",
+      "v10-05",
+      "v03-04"
+     ]
+    },
+    {
+     "id": "q12-05",
+     "wordID": "v12-05",
+     "kind": "meaning",
+     "options": [
+      "v12-05",
+      "v12-01",
+      "v12-09",
+      "v12-06"
+     ]
+    },
+    {
+     "id": "q12-06",
+     "wordID": "v12-06",
+     "kind": "cloze",
+     "options": [
+      "v12-06",
+      "v14-06",
+      "v10-10",
+      "v04-06"
+     ]
+    },
+    {
+     "id": "q12-07",
+     "wordID": "v12-07",
+     "kind": "meaning",
+     "options": [
+      "v12-07",
+      "v12-08",
+      "v12-02",
+      "v12-05"
+     ]
+    },
+    {
+     "id": "q12-08",
+     "wordID": "v12-08",
+     "kind": "cloze",
+     "options": [
+      "v12-08",
+      "v11-03",
+      "v10-02",
+      "v05-08"
+     ]
+    },
+    {
+     "id": "q12-09",
+     "wordID": "v12-09",
+     "kind": "meaning",
+     "options": [
+      "v12-09",
+      "v12-08",
+      "v12-10",
+      "v12-04"
+     ]
+    },
+    {
+     "id": "q12-10",
+     "wordID": "v12-10",
+     "kind": "cloze",
+     "options": [
+      "v12-10",
+      "v10-09",
+      "v14-02",
+      "v06-06"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 13,
+   "theme": "Processes and Maps",
+   "themeAr": "العمليات والخرائط",
+   "words": [
+    {
+     "en": "initially",
+     "ar": "في البداية",
+     "pos": "adverb",
+     "example": "Initially, the raw material is washed to remove dirt.",
+     "exampleAr": "في البداية تُغسل المادة الخام لإزالة الأوساخ.",
+     "collocations": [
+      "Initially, + passive",
+      "initially planned",
+      "initially, the…"
+     ],
+     "id": "v13-01",
+     "day": 13
+    },
+    {
+     "en": "subsequently",
+     "ar": "لاحقًا (بعد ذلك)",
+     "pos": "adverb",
+     "example": "The mixture is heated and subsequently poured into moulds.",
+     "exampleAr": "يُسخَّن الخليط ثم يُصبّ لاحقًا في قوالب.",
+     "collocations": [
+      "and subsequently",
+      "subsequently be",
+      "was subsequently"
+     ],
+     "id": "v13-02",
+     "day": 13
+    },
+    {
+     "en": "finally",
+     "ar": "وأخيرًا",
+     "pos": "adverb",
+     "example": "Finally, the bottles are labelled and sent to shops.",
+     "exampleAr": "وأخيرًا تُوسَم الزجاجات وتُرسل إلى المتاجر.",
+     "collocations": [
+      "Finally, + clause",
+      "and finally",
+      "finally ready"
+     ],
+     "id": "v13-03",
+     "day": 13
+    },
+    {
+     "en": "is transported",
+     "ar": "يُنقل",
+     "pos": "passive verb",
+     "example": "The packaged fruit is transported to supermarkets by lorry.",
+     "exampleAr": "تُنقل الفاكهة المعبأة إلى المتاجر الكبرى بالشاحنات.",
+     "collocations": [
+      "is transported by lorry",
+      "is transported to",
+      "goods are transported"
+     ],
+     "id": "v13-04",
+     "day": 13
+    },
+    {
+     "en": "is converted",
+     "ar": "يُحوَّل",
+     "pos": "passive verb",
+     "example": "The energy from the sun is converted into electricity by solar panels.",
+     "exampleAr": "تُحوَّل طاقة الشمس إلى كهرباء بواسطة الألواح الشمسية.",
+     "collocations": [
+      "is converted into",
+      "is converted to",
+      "be converted into"
+     ],
+     "id": "v13-05",
+     "day": 13
+    },
+    {
+     "en": "relocated",
+     "ar": "نُقل إلى موقع آخر",
+     "pos": "verb",
+     "example": "The library was relocated to a larger building near the station.",
+     "exampleAr": "نُقلت المكتبة إلى مبنى أكبر قرب المحطة.",
+     "collocations": [
+      "was relocated to",
+      "relocated to the north",
+      "be relocated"
+     ],
+     "id": "v13-06",
+     "day": 13
+    },
+    {
+     "en": "replaced by",
+     "ar": "حلّ محله",
+     "pos": "phrase",
+     "example": "The old factory was replaced by a shopping centre.",
+     "exampleAr": "حلّ مركز تسوق محل المصنع القديم.",
+     "collocations": [
+      "be replaced by",
+      "was replaced by",
+      "replaced by a new"
+     ],
+     "id": "v13-07",
+     "day": 13
+    },
+    {
+     "en": "expanded",
+     "ar": "توسّع",
+     "pos": "verb",
+     "example": "The town expanded rapidly after the new railway opened.",
+     "exampleAr": "توسعت البلدة سريعًا بعد افتتاح السكة الجديدة.",
+     "collocations": [
+      "expanded to include",
+      "expanded rapidly",
+      "was expanded"
+     ],
+     "id": "v13-08",
+     "day": 13
+    },
+    {
+     "en": "demolished",
+     "ar": "هُدم",
+     "pos": "verb",
+     "example": "The old cinema was demolished to make space for flats.",
+     "exampleAr": "هُدمت السينما القديمة لإفساح المجال لشقق سكنية.",
+     "collocations": [
+      "was demolished",
+      "completely demolished",
+      "demolished to make way"
+     ],
+     "id": "v13-09",
+     "day": 13
+    },
+    {
+     "en": "adjacent to",
+     "ar": "بجوار (ملاصق لـ)",
+     "pos": "adjective",
+     "example": "The new car park is adjacent to the sports centre.",
+     "exampleAr": "موقف السيارات الجديد بجوار المركز الرياضي.",
+     "collocations": [
+      "directly adjacent to",
+      "located adjacent to",
+      "adjacent to the river"
+     ],
+     "id": "v13-10",
+     "day": 13
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q13-01",
+     "wordID": "v13-01",
+     "kind": "cloze",
+     "options": [
+      "v13-01",
+      "v10-06",
+      "v13-09",
+      "v02-03"
+     ]
+    },
+    {
+     "id": "q13-02",
+     "wordID": "v13-02",
+     "kind": "meaning",
+     "options": [
+      "v13-02",
+      "v13-05",
+      "v13-06",
+      "v13-07"
+     ]
+    },
+    {
+     "id": "q13-03",
+     "wordID": "v13-03",
+     "kind": "cloze",
+     "options": [
+      "v13-03",
+      "v12-03",
+      "v15-03",
+      "v03-04"
+     ]
+    },
+    {
+     "id": "q13-04",
+     "wordID": "v13-04",
+     "kind": "meaning",
+     "options": [
+      "v13-04",
+      "v13-06",
+      "v13-02",
+      "v13-07"
+     ]
+    },
+    {
+     "id": "q13-05",
+     "wordID": "v13-05",
+     "kind": "cloze",
+     "options": [
+      "v13-05",
+      "v13-03",
+      "v10-06",
+      "v17-01"
+     ]
+    },
+    {
+     "id": "q13-06",
+     "wordID": "v13-06",
+     "kind": "meaning",
+     "options": [
+      "v13-06",
+      "v13-07",
+      "v13-10",
+      "v13-04"
+     ]
+    },
+    {
+     "id": "q13-07",
+     "wordID": "v13-07",
+     "kind": "cloze",
+     "options": [
+      "v13-07",
+      "v14-08",
+      "v11-06",
+      "v05-04"
+     ]
+    },
+    {
+     "id": "q13-08",
+     "wordID": "v13-08",
+     "kind": "meaning",
+     "options": [
+      "v13-08",
+      "v13-07",
+      "v13-06",
+      "v13-04"
+     ]
+    },
+    {
+     "id": "q13-09",
+     "wordID": "v13-09",
+     "kind": "cloze",
+     "options": [
+      "v13-09",
+      "v16-03",
+      "v14-10",
+      "v19-07"
+     ]
+    },
+    {
+     "id": "q13-10",
+     "wordID": "v13-10",
+     "kind": "meaning",
+     "options": [
+      "v13-10",
+      "v13-08",
+      "v13-04",
+      "v13-05"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 14,
+   "theme": "Academic Writing",
+   "themeAr": "الكتابة الأكاديمية",
+   "words": [
+    {
+     "en": "significant",
+     "ar": "ملحوظ (ذو دلالة)",
+     "pos": "adjective",
+     "example": "There has been a significant rise in the number of students studying abroad.",
+     "exampleAr": "حدث ارتفاع ملحوظ في عدد الطلاب الدارسين في الخارج.",
+     "collocations": [
+      "significant increase",
+      "statistically significant",
+      "significant difference"
+     ],
+     "id": "v14-01",
+     "day": 14
+    },
+    {
+     "en": "considerable",
+     "ar": "كبير (قدرًا ومقدارًا)",
+     "pos": "adjective",
+     "example": "The project required a considerable amount of time and money.",
+     "exampleAr": "تطلّب المشروع قدرًا كبيرًا من الوقت والمال.",
+     "collocations": [
+      "considerable amount",
+      "considerable effort",
+      "a considerable number of"
+     ],
+     "id": "v14-02",
+     "day": 14
+    },
+    {
+     "en": "substantial",
+     "ar": "ضخم وجوهري",
+     "pos": "adjective",
+     "example": "The company made a substantial profit despite the economic crisis.",
+     "exampleAr": "حققت الشركة ربحًا ضخمًا رغم الأزمة الاقتصادية.",
+     "collocations": [
+      "substantial increase",
+      "substantial evidence",
+      "substantial amount"
+     ],
+     "id": "v14-03",
+     "day": 14
+    },
+    {
+     "en": "evident",
+     "ar": "جليّ (واضح)",
+     "pos": "adjective",
+     "example": "It is evident that online learning will keep growing in the coming years.",
+     "exampleAr": "من الجليّ أن التعلّم عبر الإنترنت سيواصل النمو في السنوات القادمة.",
+     "collocations": [
+      "it is evident that",
+      "clearly evident",
+      "become evident"
+     ],
+     "id": "v14-04",
+     "day": 14
+    },
+    {
+     "en": "relevant",
+     "ar": "ذو صلة",
+     "pos": "adjective",
+     "example": "Please include only relevant information in your report.",
+     "exampleAr": "يُرجى تضمين المعلومات ذات الصلة فقط في تقريرك.",
+     "collocations": [
+      "relevant to",
+      "highly relevant",
+      "relevant information"
+     ],
+     "id": "v14-05",
+     "day": 14
+    },
+    {
+     "en": "beneficial",
+     "ar": "مفيد",
+     "pos": "adjective",
+     "example": "Regular exercise is beneficial to both body and mind.",
+     "exampleAr": "التمارين المنتظمة مفيدة للجسم والعقل معًا.",
+     "collocations": [
+      "beneficial effect",
+      "beneficial to",
+      "mutually beneficial"
+     ],
+     "id": "v14-06",
+     "day": 14
+    },
+    {
+     "en": "detrimental",
+     "ar": "ضار",
+     "pos": "adjective",
+     "example": "Excessive screen time can be detrimental to children's development.",
+     "exampleAr": "قد يضر الإفراط في وقت الشاشة بنمو الأطفال.",
+     "collocations": [
+      "detrimental effect",
+      "detrimental to",
+      "detrimental impact"
+     ],
+     "id": "v14-07",
+     "day": 14
+    },
+    {
+     "en": "fundamental",
+     "ar": "أساسي (جوهري)",
+     "pos": "adjective",
+     "example": "Access to clean water is a fundamental human right.",
+     "exampleAr": "الحصول على مياه نظيفة حق إنساني أساسي.",
+     "collocations": [
+      "fundamental right",
+      "fundamental change",
+      "fundamental difference"
+     ],
+     "id": "v14-08",
+     "day": 14
+    },
+    {
+     "en": "controversial",
+     "ar": "مثير للجدل",
+     "pos": "adjective",
+     "example": "The proposal to ban private cars is highly controversial.",
+     "exampleAr": "اقتراح حظر السيارات الخاصة مثير للجدل بدرجة كبيرة.",
+     "collocations": [
+      "highly controversial",
+      "controversial issue",
+      "controversial decision"
+     ],
+     "id": "v14-09",
+     "day": 14
+    },
+    {
+     "en": "inevitable",
+     "ar": "لا مفر منه",
+     "pos": "adjective",
+     "example": "Some job losses are inevitable when factories introduce new machines.",
+     "exampleAr": "بعض فقدان الوظائف أمر لا مفر منه حين تُدخل المصانع آلات جديدة.",
+     "collocations": [
+      "inevitable consequence",
+      "seem inevitable",
+      "almost inevitable"
+     ],
+     "id": "v14-10",
+     "day": 14
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q14-01",
+     "wordID": "v14-01",
+     "kind": "meaning",
+     "options": [
+      "v14-01",
+      "v14-04",
+      "v14-10",
+      "v14-05"
+     ]
+    },
+    {
+     "id": "q14-02",
+     "wordID": "v14-02",
+     "kind": "cloze",
+     "options": [
+      "v14-02",
+      "v13-04",
+      "v12-03",
+      "v08-05"
+     ]
+    },
+    {
+     "id": "q14-03",
+     "wordID": "v14-03",
+     "kind": "meaning",
+     "options": [
+      "v14-03",
+      "v14-07",
+      "v14-08",
+      "v14-04"
+     ]
+    },
+    {
+     "id": "q14-04",
+     "wordID": "v14-04",
+     "kind": "cloze",
+     "options": [
+      "v14-04",
+      "v17-08",
+      "v12-01",
+      "v29-09"
+     ]
+    },
+    {
+     "id": "q14-05",
+     "wordID": "v14-05",
+     "kind": "meaning",
+     "options": [
+      "v14-05",
+      "v14-06",
+      "v14-08",
+      "v14-04"
+     ]
+    },
+    {
+     "id": "q14-06",
+     "wordID": "v14-06",
+     "kind": "cloze",
+     "options": [
+      "v14-06",
+      "v12-09",
+      "v11-07",
+      "v01-06"
+     ]
+    },
+    {
+     "id": "q14-07",
+     "wordID": "v14-07",
+     "kind": "meaning",
+     "options": [
+      "v14-07",
+      "v14-06",
+      "v14-04",
+      "v14-05"
+     ]
+    },
+    {
+     "id": "q14-08",
+     "wordID": "v14-08",
+     "kind": "cloze",
+     "options": [
+      "v14-08",
+      "v15-06",
+      "v17-07",
+      "v09-07"
+     ]
+    },
+    {
+     "id": "q14-09",
+     "wordID": "v14-09",
+     "kind": "meaning",
+     "options": [
+      "v14-09",
+      "v14-07",
+      "v14-02",
+      "v14-05"
+     ]
+    },
+    {
+     "id": "q14-10",
+     "wordID": "v14-10",
+     "kind": "cloze",
+     "options": [
+      "v14-10",
+      "v12-03",
+      "v15-08",
+      "v30-04"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 15,
+   "theme": "Government and Policy",
+   "themeAr": "الحكومة والسياسات",
+   "words": [
+    {
+     "en": "legislation",
+     "ar": "التشريعات",
+     "pos": "noun",
+     "example": "New legislation will make recycling compulsory for all businesses.",
+     "exampleAr": "ستجعل تشريعات جديدة إعادة التدوير إلزامية لجميع الشركات.",
+     "collocations": [
+      "introduce legislation",
+      "pass legislation",
+      "environmental legislation"
+     ],
+     "id": "v15-01",
+     "day": 15
+    },
+    {
+     "en": "authorities",
+     "ar": "السلطات",
+     "pos": "noun",
+     "example": "Local authorities are responsible for maintaining roads and parks.",
+     "exampleAr": "السلطات المحلية مسؤولة عن صيانة الطرق والحدائق.",
+     "collocations": [
+      "local authorities",
+      "health authorities",
+      "the authorities"
+     ],
+     "id": "v15-02",
+     "day": 15
+    },
+    {
+     "en": "regulation",
+     "ar": "التنظيم الرقابي (لوائح)",
+     "pos": "noun",
+     "example": "Stricter regulation of food labels would help consumers make better choices.",
+     "exampleAr": "سيساعد تنظيم رقابي أشد لملصقات الغذاء المستهلكين على اتخاذ خيارات أفضل.",
+     "collocations": [
+      "strict regulation",
+      "government regulation",
+      "safety regulation"
+     ],
+     "id": "v15-03",
+     "day": 15
+    },
+    {
+     "en": "expenditure",
+     "ar": "الإنفاق الحكومي",
+     "pos": "noun",
+     "example": "Government expenditure on health has risen faster than on education.",
+     "exampleAr": "ارتفع الإنفاق الحكومي على الصحة أسرع من الإنفاق على التعليم.",
+     "collocations": [
+      "public expenditure",
+      "reduce expenditure",
+      "expenditure on"
+     ],
+     "id": "v15-04",
+     "day": 15
+    },
+    {
+     "en": "taxation",
+     "ar": "فرض الضرائب",
+     "pos": "noun",
+     "example": "Higher taxation on sugary drinks could reduce consumption.",
+     "exampleAr": "قد يقلل فرض ضرائب أعلى على المشروبات السكرية الاستهلاك.",
+     "collocations": [
+      "high taxation",
+      "progressive taxation",
+      "taxation system"
+     ],
+     "id": "v15-05",
+     "day": 15
+    },
+    {
+     "en": "allocate",
+     "ar": "يخصّص (موارد)",
+     "pos": "verb",
+     "example": "The council decided to allocate more money to street cleaning.",
+     "exampleAr": "قرر المجلس تخصيص مزيد من المال لتنظيف الشوارع.",
+     "collocations": [
+      "allocate funds",
+      "allocate resources",
+      "allocate money"
+     ],
+     "id": "v15-06",
+     "day": 15
+    },
+    {
+     "en": "enforce",
+     "ar": "يطبّق القانون بالقوة",
+     "pos": "verb",
+     "example": "Police find it hard to enforce speed limits on rural roads.",
+     "exampleAr": "تجد الشرطة صعوبة في تطبيق حدود السرعة على الطرق الريفية.",
+     "collocations": [
+      "enforce the law",
+      "enforce rules",
+      "strictly enforce"
+     ],
+     "id": "v15-07",
+     "day": 15
+    },
+    {
+     "en": "impose",
+     "ar": "يفرض (ضريبة أو عقوبة)",
+     "pos": "verb",
+     "example": "Some cities impose a charge on drivers entering the centre.",
+     "exampleAr": "تفرض بعض المدن رسومًا على السائقين الداخلين إلى المركز.",
+     "collocations": [
+      "impose a tax",
+      "impose restrictions",
+      "impose a fine"
+     ],
+     "id": "v15-08",
+     "day": 15
+    },
+    {
+     "en": "prohibit",
+     "ar": "يحظر",
+     "pos": "verb",
+     "example": "The new rule will prohibit smoking in all public parks.",
+     "exampleAr": "ستحظر القاعدة الجديدة التدخين في جميع الحدائق العامة.",
+     "collocations": [
+      "prohibit smoking",
+      "strictly prohibited",
+      "prohibit the use of"
+     ],
+     "id": "v15-09",
+     "day": 15
+    },
+    {
+     "en": "public services",
+     "ar": "الخدمات العامة",
+     "pos": "noun",
+     "example": "Public services such as healthcare and libraries are funded by taxpayers.",
+     "exampleAr": "تُموَّل الخدمات العامة مثل الرعاية الصحية والمكتبات من دافعي الضرائب.",
+     "collocations": [
+      "cut public services",
+      "improve public services",
+      "essential public services"
+     ],
+     "id": "v15-10",
+     "day": 15
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q15-01",
+     "wordID": "v15-01",
+     "kind": "cloze",
+     "options": [
+      "v15-01",
+      "v12-06",
+      "v12-03",
+      "v01-09"
+     ]
+    },
+    {
+     "id": "q15-02",
+     "wordID": "v15-02",
+     "kind": "meaning",
+     "options": [
+      "v15-02",
+      "v15-08",
+      "v15-05",
+      "v15-04"
+     ]
+    },
+    {
+     "id": "q15-03",
+     "wordID": "v15-03",
+     "kind": "cloze",
+     "options": [
+      "v15-03",
+      "v13-08",
+      "v12-08",
+      "v10-07"
+     ]
+    },
+    {
+     "id": "q15-04",
+     "wordID": "v15-04",
+     "kind": "meaning",
+     "options": [
+      "v15-04",
+      "v15-05",
+      "v15-06",
+      "v15-07"
+     ]
+    },
+    {
+     "id": "q15-05",
+     "wordID": "v15-05",
+     "kind": "cloze",
+     "options": [
+      "v15-05",
+      "v12-03",
+      "v13-03",
+      "v30-03"
+     ]
+    },
+    {
+     "id": "q15-06",
+     "wordID": "v15-06",
+     "kind": "meaning",
+     "options": [
+      "v15-06",
+      "v15-05",
+      "v15-02",
+      "v15-07"
+     ]
+    },
+    {
+     "id": "q15-07",
+     "wordID": "v15-07",
+     "kind": "cloze",
+     "options": [
+      "v15-07",
+      "v13-01",
+      "v18-01",
+      "v26-05"
+     ]
+    },
+    {
+     "id": "q15-08",
+     "wordID": "v15-08",
+     "kind": "meaning",
+     "options": [
+      "v15-08",
+      "v15-04",
+      "v15-10",
+      "v15-06"
+     ]
+    },
+    {
+     "id": "q15-09",
+     "wordID": "v15-09",
+     "kind": "cloze",
+     "options": [
+      "v15-09",
+      "v14-07",
+      "v15-10",
+      "v27-07"
+     ]
+    },
+    {
+     "id": "q15-10",
+     "wordID": "v15-10",
+     "kind": "meaning",
+     "options": [
+      "v15-10",
+      "v15-08",
+      "v15-05",
+      "v15-01"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 16,
+   "theme": "Economy",
+   "themeAr": "الاقتصاد",
+   "words": [
+    {
+     "en": "inflation",
+     "ar": "التضخم",
+     "pos": "noun",
+     "example": "High inflation reduces the value of people's savings.",
+     "exampleAr": "يقلل التضخم المرتفع من قيمة مدخرات الناس.",
+     "collocations": [
+      "rising inflation",
+      "control inflation",
+      "rate of inflation"
+     ],
+     "id": "v16-01",
+     "day": 16
+    },
+    {
+     "en": "recession",
+     "ar": "الركود الاقتصادي",
+     "pos": "noun",
+     "example": "Many small businesses closed during the recession.",
+     "exampleAr": "أُغلقت كثير من الشركات الصغيرة خلال الركود.",
+     "collocations": [
+      "economic recession",
+      "deep recession",
+      "enter a recession"
+     ],
+     "id": "v16-02",
+     "day": 16
+    },
+    {
+     "en": "economic growth",
+     "ar": "النمو الاقتصادي",
+     "pos": "noun",
+     "example": "Economic growth depends partly on a well-educated workforce.",
+     "exampleAr": "يعتمد النمو الاقتصادي جزئيًا على قوة عاملة متعلمة.",
+     "collocations": [
+      "promote economic growth",
+      "slow economic growth",
+      "rapid economic growth"
+     ],
+     "id": "v16-03",
+     "day": 16
+    },
+    {
+     "en": "investment",
+     "ar": "الاستثمار",
+     "pos": "noun",
+     "example": "Foreign investment has created thousands of jobs in the region.",
+     "exampleAr": "خلق الاستثمار الأجنبي آلاف الوظائف في المنطقة.",
+     "collocations": [
+      "foreign investment",
+      "attract investment",
+      "heavy investment"
+     ],
+     "id": "v16-04",
+     "day": 16
+    },
+    {
+     "en": "revenue",
+     "ar": "الإيرادات",
+     "pos": "noun",
+     "example": "Tourism generates a large share of the country's revenue.",
+     "exampleAr": "تحقق السياحة حصة كبيرة من إيرادات البلد.",
+     "collocations": [
+      "generate revenue",
+      "tax revenue",
+      "annual revenue"
+     ],
+     "id": "v16-05",
+     "day": 16
+    },
+    {
+     "en": "profit",
+     "ar": "الربح",
+     "pos": "noun",
+     "example": "The company reinvested its profit in new equipment.",
+     "exampleAr": "أعادت الشركة استثمار أرباحها في معدات جديدة.",
+     "collocations": [
+      "make a profit",
+      "profit margin",
+      "maximise profit"
+     ],
+     "id": "v16-06",
+     "day": 16
+    },
+    {
+     "en": "consumer",
+     "ar": "المستهلك",
+     "pos": "noun",
+     "example": "A consumer is more likely to buy a product that has good online reviews.",
+     "exampleAr": "من المرجح أن يشتري المستهلك منتجًا يحمل تقييمات إلكترونية جيدة.",
+     "collocations": [
+      "consumer spending",
+      "consumer confidence",
+      "consumer goods"
+     ],
+     "id": "v16-07",
+     "day": 16
+    },
+    {
+     "en": "demand",
+     "ar": "الطلب (في السوق)",
+     "pos": "noun",
+     "example": "Demand for electric cars has grown faster than expected.",
+     "exampleAr": "نما الطلب على السيارات الكهربائية أسرع من المتوقع.",
+     "collocations": [
+      "high demand",
+      "meet demand",
+      "demand for"
+     ],
+     "id": "v16-08",
+     "day": 16
+    },
+    {
+     "en": "purchasing power",
+     "ar": "القوة الشرائية",
+     "pos": "noun",
+     "example": "Rising prices have reduced the purchasing power of ordinary families.",
+     "exampleAr": "قلّل ارتفاع الأسعار القوة الشرائية للأسر العادية.",
+     "collocations": [
+      "increase purchasing power",
+      "decline in purchasing power",
+      "purchasing power of consumers"
+     ],
+     "id": "v16-09",
+     "day": 16
+    },
+    {
+     "en": "financial burden",
+     "ar": "عبء مالي",
+     "pos": "noun",
+     "example": "Medical bills can become a heavy financial burden for poor families.",
+     "exampleAr": "قد تصبح الفواتير الطبية عبئًا ماليًا ثقيلًا على الأسر الفقيرة.",
+     "collocations": [
+      "heavy financial burden",
+      "ease the financial burden",
+      "place a financial burden on"
+     ],
+     "id": "v16-10",
+     "day": 16
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q16-01",
+     "wordID": "v16-01",
+     "kind": "meaning",
+     "options": [
+      "v16-01",
+      "v16-03",
+      "v16-06",
+      "v16-07"
+     ]
+    },
+    {
+     "id": "q16-02",
+     "wordID": "v16-02",
+     "kind": "cloze",
+     "options": [
+      "v16-02",
+      "v13-08",
+      "v15-09",
+      "v12-08"
+     ]
+    },
+    {
+     "id": "q16-03",
+     "wordID": "v16-03",
+     "kind": "meaning",
+     "options": [
+      "v16-03",
+      "v16-04",
+      "v16-02",
+      "v16-07"
+     ]
+    },
+    {
+     "id": "q16-04",
+     "wordID": "v16-04",
+     "kind": "cloze",
+     "options": [
+      "v16-04",
+      "v13-02",
+      "v15-09",
+      "v30-04"
+     ]
+    },
+    {
+     "id": "q16-05",
+     "wordID": "v16-05",
+     "kind": "meaning",
+     "options": [
+      "v16-05",
+      "v16-09",
+      "v16-07",
+      "v16-08"
+     ]
+    },
+    {
+     "id": "q16-06",
+     "wordID": "v16-06",
+     "kind": "cloze",
+     "options": [
+      "v16-06",
+      "v15-09",
+      "v15-08",
+      "v03-06"
+     ]
+    },
+    {
+     "id": "q16-07",
+     "wordID": "v16-07",
+     "kind": "meaning",
+     "options": [
+      "v16-07",
+      "v16-05",
+      "v16-08",
+      "v16-04"
+     ]
+    },
+    {
+     "id": "q16-08",
+     "wordID": "v16-08",
+     "kind": "cloze",
+     "options": [
+      "v16-08",
+      "v13-08",
+      "v15-09",
+      "v11-08"
+     ]
+    },
+    {
+     "id": "q16-09",
+     "wordID": "v16-09",
+     "kind": "meaning",
+     "options": [
+      "v16-09",
+      "v16-06",
+      "v16-04",
+      "v16-05"
+     ]
+    },
+    {
+     "id": "q16-10",
+     "wordID": "v16-10",
+     "kind": "cloze",
+     "options": [
+      "v16-10",
+      "v13-02",
+      "v15-09",
+      "v27-10"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 17,
+   "theme": "Science and Research",
+   "themeAr": "العلوم والبحث",
+   "words": [
+    {
+     "en": "hypothesis",
+     "ar": "فرضية",
+     "pos": "noun",
+     "example": "The experiment was designed to test the hypothesis that sleep improves memory.",
+     "exampleAr": "صُمّمت التجربة لاختبار الفرضية القائلة إن النوم يحسّن الذاكرة.",
+     "collocations": [
+      "test a hypothesis",
+      "form a hypothesis",
+      "support the hypothesis"
+     ],
+     "id": "v17-01",
+     "day": 17
+    },
+    {
+     "en": "experiment",
+     "ar": "تجربة علمية",
+     "pos": "noun",
+     "example": "In the first experiment, participants were asked to memorise fifty words.",
+     "exampleAr": "في التجربة الأولى طُلب من المشاركين حفظ خمسين كلمة.",
+     "collocations": [
+      "conduct an experiment",
+      "laboratory experiment",
+      "controlled experiment"
+     ],
+     "id": "v17-02",
+     "day": 17
+    },
+    {
+     "en": "evidence",
+     "ar": "أدلة",
+     "pos": "noun",
+     "example": "There is strong evidence that exercise reduces the risk of depression.",
+     "exampleAr": "هناك أدلة قوية على أن التمارين تقلل خطر الاكتئاب.",
+     "collocations": [
+      "strong evidence",
+      "lack of evidence",
+      "scientific evidence"
+     ],
+     "id": "v17-03",
+     "day": 17
+    },
+    {
+     "en": "findings",
+     "ar": "النتائج التي توصّل إليها البحث",
+     "pos": "noun",
+     "example": "The main findings of the survey were published in a leading journal.",
+     "exampleAr": "نُشرت النتائج الرئيسية للمسح في مجلة مرموقة.",
+     "collocations": [
+      "key findings",
+      "research findings",
+      "the findings suggest"
+     ],
+     "id": "v17-04",
+     "day": 17
+    },
+    {
+     "en": "methodology",
+     "ar": "منهجية البحث",
+     "pos": "noun",
+     "example": "The methodology section explains how the data was collected.",
+     "exampleAr": "يشرح قسم المنهجية كيف جُمعت البيانات.",
+     "collocations": [
+      "research methodology",
+      "sound methodology",
+      "qualitative methodology"
+     ],
+     "id": "v17-05",
+     "day": 17
+    },
+    {
+     "en": "conduct research",
+     "ar": "يجري بحثًا",
+     "pos": "phrase",
+     "example": "Universities conduct research that benefits industry and society.",
+     "exampleAr": "تجري الجامعات أبحاثًا تفيد الصناعة والمجتمع.",
+     "collocations": [
+      "conduct research into",
+      "conduct research on",
+      "carry out research"
+     ],
+     "id": "v17-06",
+     "day": 17
+    },
+    {
+     "en": "analyse",
+     "ar": "يحلّل",
+     "pos": "verb",
+     "example": "Researchers analyse large amounts of data to identify patterns.",
+     "exampleAr": "يحلل الباحثون كميات كبيرة من البيانات لتحديد الأنماط.",
+     "collocations": [
+      "analyse data",
+      "analyse the results",
+      "carefully analyse"
+     ],
+     "id": "v17-07",
+     "day": 17
+    },
+    {
+     "en": "investigate",
+     "ar": "يستقصي (يبحث في سبب)",
+     "pos": "verb",
+     "example": "The team will investigate why some students perform better in exams.",
+     "exampleAr": "سيبحث الفريق في سبب أداء بعض الطلاب أفضل في الامتحانات.",
+     "collocations": [
+      "investigate the cause",
+      "investigate a claim",
+      "thoroughly investigate"
+     ],
+     "id": "v17-08",
+     "day": 17
+    },
+    {
+     "en": "reliable",
+     "ar": "موثوق",
+     "pos": "adjective",
+     "example": "A reliable source is one that has been checked by experts.",
+     "exampleAr": "المصدر الموثوق هو ما راجعه الخبراء.",
+     "collocations": [
+      "reliable source",
+      "reliable evidence",
+      "reliable data"
+     ],
+     "id": "v17-09",
+     "day": 17
+    },
+    {
+     "en": "valid",
+     "ar": "سليم منطقيًا",
+     "pos": "adjective",
+     "example": "The conclusion is not valid because the sample was too small.",
+     "exampleAr": "الاستنتاج غير سليم لأن العينة كانت صغيرة جدًا.",
+     "collocations": [
+      "valid argument",
+      "valid conclusion",
+      "valid point"
+     ],
+     "id": "v17-10",
+     "day": 17
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q17-01",
+     "wordID": "v17-01",
+     "kind": "cloze",
+     "options": [
+      "v17-01",
+      "v15-08",
+      "v15-09",
+      "v28-10"
+     ]
+    },
+    {
+     "id": "q17-02",
+     "wordID": "v17-02",
+     "kind": "meaning",
+     "options": [
+      "v17-02",
+      "v17-03",
+      "v17-10",
+      "v17-06"
+     ]
+    },
+    {
+     "id": "q17-03",
+     "wordID": "v17-03",
+     "kind": "cloze",
+     "options": [
+      "v17-03",
+      "v17-08",
+      "v15-06",
+      "v30-08"
+     ]
+    },
+    {
+     "id": "q17-04",
+     "wordID": "v17-04",
+     "kind": "meaning",
+     "options": [
+      "v17-04",
+      "v17-09",
+      "v17-06",
+      "v17-05"
+     ]
+    },
+    {
+     "id": "q17-05",
+     "wordID": "v17-05",
+     "kind": "cloze",
+     "options": [
+      "v17-05",
+      "v15-07",
+      "v17-08",
+      "v08-05"
+     ]
+    },
+    {
+     "id": "q17-06",
+     "wordID": "v17-06",
+     "kind": "meaning",
+     "options": [
+      "v17-06",
+      "v17-04",
+      "v17-05",
+      "v17-07"
+     ]
+    },
+    {
+     "id": "q17-07",
+     "wordID": "v17-07",
+     "kind": "cloze",
+     "options": [
+      "v17-07",
+      "v16-02",
+      "v14-09",
+      "v13-03"
+     ]
+    },
+    {
+     "id": "q17-08",
+     "wordID": "v17-08",
+     "kind": "meaning",
+     "options": [
+      "v17-08",
+      "v17-03",
+      "v17-05",
+      "v17-09"
+     ]
+    },
+    {
+     "id": "q17-09",
+     "wordID": "v17-09",
+     "kind": "cloze",
+     "options": [
+      "v17-09",
+      "v15-06",
+      "v15-07",
+      "v13-05"
+     ]
+    },
+    {
+     "id": "q17-10",
+     "wordID": "v17-10",
+     "kind": "meaning",
+     "options": [
+      "v17-10",
+      "v17-05",
+      "v17-04",
+      "v17-03"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 18,
+   "theme": "Media and Communication",
+   "themeAr": "الإعلام والتواصل",
+   "words": [
+    {
+     "en": "advertising",
+     "ar": "الإعلان",
+     "pos": "noun",
+     "example": "Advertising aimed at children should be strictly controlled.",
+     "exampleAr": "ينبغي ضبط الإعلانات الموجهة للأطفال بصرامة.",
+     "collocations": [
+      "online advertising",
+      "television advertising",
+      "advertising campaign"
+     ],
+     "id": "v18-01",
+     "day": 18
+    },
+    {
+     "en": "broadcast",
+     "ar": "يبثّ",
+     "pos": "verb / noun",
+     "example": "Many news channels broadcast live from the scene of major events.",
+     "exampleAr": "تبث قنوات إخبارية كثيرة مباشرة من موقع الأحداث الكبرى.",
+     "collocations": [
+      "broadcast live",
+      "television broadcast",
+      "broadcast news"
+     ],
+     "id": "v18-02",
+     "day": 18
+    },
+    {
+     "en": "misleading",
+     "ar": "مضلِّل",
+     "pos": "adjective",
+     "example": "Some food labels are misleading and hide the true sugar content.",
+     "exampleAr": "بعض ملصقات الأغذية مضلِّلة وتخفي محتوى السكر الحقيقي.",
+     "collocations": [
+      "misleading information",
+      "misleading claim",
+      "highly misleading"
+     ],
+     "id": "v18-03",
+     "day": 18
+    },
+    {
+     "en": "influence",
+     "ar": "يؤثر في",
+     "pos": "verb / noun",
+     "example": "Celebrities can strongly influence the buying habits of young people.",
+     "exampleAr": "يمكن للمشاهير أن يؤثروا بقوة في عادات الشراء لدى الشباب.",
+     "collocations": [
+      "have an influence on",
+      "strongly influence",
+      "positive influence"
+     ],
+     "id": "v18-04",
+     "day": 18
+    },
+    {
+     "en": "coverage",
+     "ar": "التغطية الإعلامية",
+     "pos": "noun",
+     "example": "Media coverage of the election dominated the news for weeks.",
+     "exampleAr": "سيطرت التغطية الإعلامية للانتخابات على الأخبار لأسابيع.",
+     "collocations": [
+      "media coverage",
+      "extensive coverage",
+      "news coverage"
+     ],
+     "id": "v18-05",
+     "day": 18
+    },
+    {
+     "en": "audience",
+     "ar": "الجمهور",
+     "pos": "noun",
+     "example": "The programme attracts a young audience of around two million viewers.",
+     "exampleAr": "يجذب البرنامج جمهورًا شابًا يقارب مليوني مشاهد.",
+     "collocations": [
+      "target audience",
+      "large audience",
+      "wide audience"
+     ],
+     "id": "v18-06",
+     "day": 18
+    },
+    {
+     "en": "censorship",
+     "ar": "الرقابة على المحتوى",
+     "pos": "noun",
+     "example": "Strict censorship limits what people can read and watch.",
+     "exampleAr": "تحدّ الرقابة الصارمة مما يستطيع الناس قراءته ومشاهدته.",
+     "collocations": [
+      "government censorship",
+      "internet censorship",
+      "strict censorship"
+     ],
+     "id": "v18-07",
+     "day": 18
+    },
+    {
+     "en": "freedom of speech",
+     "ar": "حرية التعبير",
+     "pos": "noun",
+     "example": "Freedom of speech is essential in any democratic society.",
+     "exampleAr": "حرية التعبير أساسية في أي مجتمع ديمقراطي.",
+     "collocations": [
+      "protect freedom of speech",
+      "restrict freedom of speech",
+      "defend freedom of speech"
+     ],
+     "id": "v18-08",
+     "day": 18
+    },
+    {
+     "en": "credibility",
+     "ar": "المصداقية",
+     "pos": "noun",
+     "example": "A newspaper loses credibility if it publishes false stories.",
+     "exampleAr": "تفقد الصحيفة مصداقيتها إذا نشرت أخبارًا كاذبة.",
+     "collocations": [
+      "lose credibility",
+      "gain credibility",
+      "damage credibility"
+     ],
+     "id": "v18-09",
+     "day": 18
+    },
+    {
+     "en": "misinformation",
+     "ar": "معلومات مغلوطة",
+     "pos": "noun",
+     "example": "Social media makes it easy for misinformation to spread quickly.",
+     "exampleAr": "تجعل وسائل التواصل من السهل أن تنتشر المعلومات المغلوطة سريعًا.",
+     "collocations": [
+      "spread misinformation",
+      "combat misinformation",
+      "online misinformation"
+     ],
+     "id": "v18-10",
+     "day": 18
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q18-01",
+     "wordID": "v18-01",
+     "kind": "meaning",
+     "options": [
+      "v18-01",
+      "v18-02",
+      "v18-08",
+      "v18-06"
+     ]
+    },
+    {
+     "id": "q18-02",
+     "wordID": "v18-02",
+     "kind": "cloze",
+     "options": [
+      "v18-02",
+      "v18-01",
+      "v21-02",
+      "v14-05"
+     ]
+    },
+    {
+     "id": "q18-03",
+     "wordID": "v18-03",
+     "kind": "meaning",
+     "options": [
+      "v18-03",
+      "v18-01",
+      "v18-06",
+      "v18-08"
+     ]
+    },
+    {
+     "id": "q18-04",
+     "wordID": "v18-04",
+     "kind": "cloze",
+     "options": [
+      "v18-04",
+      "v21-04",
+      "v18-03",
+      "v22-05"
+     ]
+    },
+    {
+     "id": "q18-05",
+     "wordID": "v18-05",
+     "kind": "meaning",
+     "options": [
+      "v18-05",
+      "v18-08",
+      "v18-10",
+      "v18-02"
+     ]
+    },
+    {
+     "id": "q18-06",
+     "wordID": "v18-06",
+     "kind": "cloze",
+     "options": [
+      "v18-06",
+      "v15-08",
+      "v17-08",
+      "v30-09"
+     ]
+    },
+    {
+     "id": "q18-07",
+     "wordID": "v18-07",
+     "kind": "meaning",
+     "options": [
+      "v18-07",
+      "v18-04",
+      "v18-10",
+      "v18-05"
+     ]
+    },
+    {
+     "id": "q18-08",
+     "wordID": "v18-08",
+     "kind": "cloze",
+     "options": [
+      "v18-08",
+      "v17-08",
+      "v15-08",
+      "v08-08"
+     ]
+    },
+    {
+     "id": "q18-09",
+     "wordID": "v18-09",
+     "kind": "meaning",
+     "options": [
+      "v18-09",
+      "v18-05",
+      "v18-07",
+      "v18-04"
+     ]
+    },
+    {
+     "id": "q18-10",
+     "wordID": "v18-10",
+     "kind": "cloze",
+     "options": [
+      "v18-10",
+      "v15-07",
+      "v15-06",
+      "v12-05"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 19,
+   "theme": "Culture and Tourism",
+   "themeAr": "الثقافة والسياحة",
+   "words": [
+    {
+     "en": "heritage",
+     "ar": "التراث",
+     "pos": "noun",
+     "example": "The government has invested heavily in protecting the nation's heritage.",
+     "exampleAr": "استثمرت الحكومة بكثافة في حماية تراث الأمة.",
+     "collocations": [
+      "cultural heritage",
+      "world heritage",
+      "heritage site"
+     ],
+     "id": "v19-01",
+     "day": 19
+    },
+    {
+     "en": "tradition",
+     "ar": "تقليد موروث",
+     "pos": "noun",
+     "example": "Family gatherings during festivals are an important tradition in many cultures.",
+     "exampleAr": "تُعدّ اللقاءات العائلية في المهرجانات تقليدًا مهمًا في ثقافات كثيرة.",
+     "collocations": [
+      "long-standing tradition",
+      "follow a tradition",
+      "cultural tradition"
+     ],
+     "id": "v19-02",
+     "day": 19
+    },
+    {
+     "en": "preserve",
+     "ar": "يصون",
+     "pos": "verb",
+     "example": "Museums help preserve historical objects for future generations.",
+     "exampleAr": "تساعد المتاحف على صون القطع التاريخية للأجيال القادمة.",
+     "collocations": [
+      "preserve culture",
+      "preserve the environment",
+      "preserve traditions"
+     ],
+     "id": "v19-03",
+     "day": 19
+    },
+    {
+     "en": "cultural identity",
+     "ar": "الهوية الثقافية",
+     "pos": "noun",
+     "example": "Language is closely linked to a community's cultural identity.",
+     "exampleAr": "ترتبط اللغة ارتباطًا وثيقًا بالهوية الثقافية للمجتمع.",
+     "collocations": [
+      "lose cultural identity",
+      "strong cultural identity",
+      "protect cultural identity"
+     ],
+     "id": "v19-04",
+     "day": 19
+    },
+    {
+     "en": "accommodation",
+     "ar": "الإقامة (السكن المؤقت)",
+     "pos": "noun",
+     "example": "Hotel accommodation is expensive in the city during the summer festival.",
+     "exampleAr": "الإقامة الفندقية مكلفة في المدينة خلال مهرجان الصيف.",
+     "collocations": [
+      "book accommodation",
+      "student accommodation",
+      "cheap accommodation"
+     ],
+     "id": "v19-05",
+     "day": 19
+    },
+    {
+     "en": "destination",
+     "ar": "وجهة سفر",
+     "pos": "noun",
+     "example": "The island has become a popular holiday destination for families.",
+     "exampleAr": "أصبحت الجزيرة وجهة سياحية شائعة للعائلات.",
+     "collocations": [
+      "tourist destination",
+      "popular destination",
+      "holiday destination"
+     ],
+     "id": "v19-06",
+     "day": 19
+    },
+    {
+     "en": "sightseeing",
+     "ar": "زيارة المعالم السياحية",
+     "pos": "noun",
+     "example": "We spent two days sightseeing in the old town before heading to the beach.",
+     "exampleAr": "قضينا يومين في زيارة معالم المدينة القديمة قبل الذهاب إلى الشاطئ.",
+     "collocations": [
+      "go sightseeing",
+      "sightseeing tour",
+      "sightseeing trip"
+     ],
+     "id": "v19-07",
+     "day": 19
+    },
+    {
+     "en": "local residents",
+     "ar": "سكان المنطقة",
+     "pos": "noun",
+     "example": "Mass tourism can cause problems for local residents, such as noise and high prices.",
+     "exampleAr": "قد تسبب السياحة الجماعية مشكلات لسكان المنطقة كالضجيج وغلاء الأسعار.",
+     "collocations": [
+      "benefit local residents",
+      "local residents complain",
+      "many local residents"
+     ],
+     "id": "v19-08",
+     "day": 19
+    },
+    {
+     "en": "tourist attraction",
+     "ar": "معلم سياحي",
+     "pos": "noun",
+     "example": "The castle is the town's main tourist attraction.",
+     "exampleAr": "القلعة هي المعلم السياحي الرئيسي في البلدة.",
+     "collocations": [
+      "major tourist attraction",
+      "popular tourist attraction",
+      "visit a tourist attraction"
+     ],
+     "id": "v19-09",
+     "day": 19
+    },
+    {
+     "en": "cultural exchange",
+     "ar": "التبادل الثقافي",
+     "pos": "noun",
+     "example": "Student programmes encourage cultural exchange between countries.",
+     "exampleAr": "تشجع برامج الطلاب التبادل الثقافي بين الدول.",
+     "collocations": [
+      "promote cultural exchange",
+      "cultural exchange programme",
+      "encourage cultural exchange"
+     ],
+     "id": "v19-10",
+     "day": 19
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q19-01",
+     "wordID": "v19-01",
+     "kind": "cloze",
+     "options": [
+      "v19-01",
+      "v17-08",
+      "v17-07",
+      "v01-09"
+     ]
+    },
+    {
+     "id": "q19-02",
+     "wordID": "v19-02",
+     "kind": "meaning",
+     "options": [
+      "v19-02",
+      "v19-05",
+      "v19-07",
+      "v19-03"
+     ]
+    },
+    {
+     "id": "q19-03",
+     "wordID": "v19-03",
+     "kind": "cloze",
+     "options": [
+      "v19-03",
+      "v18-09",
+      "v20-06",
+      "v27-03"
+     ]
+    },
+    {
+     "id": "q19-04",
+     "wordID": "v19-04",
+     "kind": "meaning",
+     "options": [
+      "v19-04",
+      "v19-02",
+      "v19-10",
+      "v19-06"
+     ]
+    },
+    {
+     "id": "q19-05",
+     "wordID": "v19-05",
+     "kind": "cloze",
+     "options": [
+      "v19-05",
+      "v17-07",
+      "v17-08",
+      "v12-09"
+     ]
+    },
+    {
+     "id": "q19-06",
+     "wordID": "v19-06",
+     "kind": "meaning",
+     "options": [
+      "v19-06",
+      "v19-03",
+      "v19-08",
+      "v19-05"
+     ]
+    },
+    {
+     "id": "q19-07",
+     "wordID": "v19-07",
+     "kind": "cloze",
+     "options": [
+      "v19-07",
+      "v17-08",
+      "v17-07",
+      "v15-06"
+     ]
+    },
+    {
+     "id": "q19-08",
+     "wordID": "v19-08",
+     "kind": "meaning",
+     "options": [
+      "v19-08",
+      "v19-04",
+      "v19-05",
+      "v19-06"
+     ]
+    },
+    {
+     "id": "q19-09",
+     "wordID": "v19-09",
+     "kind": "cloze",
+     "options": [
+      "v19-09",
+      "v19-03",
+      "v17-07",
+      "v30-03"
+     ]
+    },
+    {
+     "id": "q19-10",
+     "wordID": "v19-10",
+     "kind": "meaning",
+     "options": [
+      "v19-10",
+      "v19-05",
+      "v19-02",
+      "v19-06"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 20,
+   "theme": "Family and Children",
+   "themeAr": "الأسرة والأطفال",
+   "words": [
+    {
+     "en": "upbringing",
+     "ar": "التنشئة",
+     "pos": "noun",
+     "example": "A strict upbringing can shape a child's attitude to authority.",
+     "exampleAr": "قد تشكّل التنشئة الصارمة موقف الطفل من السلطة.",
+     "collocations": [
+      "strict upbringing",
+      "religious upbringing",
+      "happy upbringing"
+     ],
+     "id": "v20-01",
+     "day": 20
+    },
+    {
+     "en": "parenting",
+     "ar": "أسلوب التربية الوالدية",
+     "pos": "noun",
+     "example": "Different styles of parenting can affect children's confidence.",
+     "exampleAr": "قد تؤثر أساليب التربية المختلفة في ثقة الأطفال بأنفسهم.",
+     "collocations": [
+      "parenting style",
+      "positive parenting",
+      "parenting skills"
+     ],
+     "id": "v20-02",
+     "day": 20
+    },
+    {
+     "en": "independence",
+     "ar": "الاستقلالية",
+     "pos": "noun",
+     "example": "Part-time jobs help teenagers develop independence and money skills.",
+     "exampleAr": "تساعد الوظائف بدوام جزئي المراهقين على تنمية الاستقلالية ومهارات إدارة المال.",
+     "collocations": [
+      "financial independence",
+      "develop independence",
+      "gain independence"
+     ],
+     "id": "v20-03",
+     "day": 20
+    },
+    {
+     "en": "responsibility",
+     "ar": "المسؤولية",
+     "pos": "noun",
+     "example": "Parents bear the main responsibility for their children's safety online.",
+     "exampleAr": "يتحمل الوالدان المسؤولية الرئيسية عن سلامة أطفالهما على الإنترنت.",
+     "collocations": [
+      "take responsibility",
+      "sense of responsibility",
+      "bear responsibility"
+     ],
+     "id": "v20-04",
+     "day": 20
+    },
+    {
+     "en": "supervision",
+     "ar": "الإشراف",
+     "pos": "noun",
+     "example": "Young children need constant supervision when they use the internet.",
+     "exampleAr": "يحتاج الأطفال الصغار إلى إشراف دائم عند استخدام الإنترنت.",
+     "collocations": [
+      "adult supervision",
+      "under supervision",
+      "close supervision"
+     ],
+     "id": "v20-05",
+     "day": 20
+    },
+    {
+     "en": "peer pressure",
+     "ar": "ضغط الأقران",
+     "pos": "noun",
+     "example": "Teenagers often try smoking because of peer pressure.",
+     "exampleAr": "يجرّب المراهقون التدخين غالبًا بسبب ضغط الأقران.",
+     "collocations": [
+      "succumb to peer pressure",
+      "resist peer pressure",
+      "peer pressure to"
+     ],
+     "id": "v20-06",
+     "day": 20
+    },
+    {
+     "en": "behaviour",
+     "ar": "السلوك",
+     "pos": "noun",
+     "example": "Rewards can encourage good behaviour more effectively than punishment.",
+     "exampleAr": "يمكن أن تشجّع المكافآت السلوك الحسن أكثر من العقاب.",
+     "collocations": [
+      "good behaviour",
+      "antisocial behaviour",
+      "change behaviour"
+     ],
+     "id": "v20-07",
+     "day": 20
+    },
+    {
+     "en": "childhood development",
+     "ar": "نمو الطفل في سنواته الأولى",
+     "pos": "noun",
+     "example": "Play is vital for healthy childhood development.",
+     "exampleAr": "اللعب حيوي لنمو الطفل بصورة صحية.",
+     "collocations": [
+      "early childhood development",
+      "support childhood development",
+      "stages of childhood development"
+     ],
+     "id": "v20-08",
+     "day": 20
+    },
+    {
+     "en": "role model",
+     "ar": "قدوة",
+     "pos": "noun",
+     "example": "Teachers often act as a role model for young people.",
+     "exampleAr": "غالبًا ما يكون المعلمون قدوة للشباب.",
+     "collocations": [
+      "positive role model",
+      "act as a role model",
+      "become a role model"
+     ],
+     "id": "v20-09",
+     "day": 20
+    },
+    {
+     "en": "household",
+     "ar": "الأسرة المعيشية",
+     "pos": "noun",
+     "example": "The average household now owns at least two mobile phones.",
+     "exampleAr": "تمتلك الأسرة المعيشية المتوسطة الآن هاتفين محمولين على الأقل.",
+     "collocations": [
+      "household income",
+      "household chores",
+      "household expenses"
+     ],
+     "id": "v20-10",
+     "day": 20
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q20-01",
+     "wordID": "v20-01",
+     "kind": "meaning",
+     "options": [
+      "v20-01",
+      "v20-10",
+      "v20-09",
+      "v20-05"
+     ]
+    },
+    {
+     "id": "q20-02",
+     "wordID": "v20-02",
+     "kind": "cloze",
+     "options": [
+      "v20-02",
+      "v17-08",
+      "v17-07",
+      "v29-07"
+     ]
+    },
+    {
+     "id": "q20-03",
+     "wordID": "v20-03",
+     "kind": "meaning",
+     "options": [
+      "v20-03",
+      "v20-01",
+      "v20-08",
+      "v20-06"
+     ]
+    },
+    {
+     "id": "q20-04",
+     "wordID": "v20-04",
+     "kind": "cloze",
+     "options": [
+      "v20-04",
+      "v19-03",
+      "v17-07",
+      "v30-09"
+     ]
+    },
+    {
+     "id": "q20-05",
+     "wordID": "v20-05",
+     "kind": "meaning",
+     "options": [
+      "v20-05",
+      "v20-02",
+      "v20-06",
+      "v20-07"
+     ]
+    },
+    {
+     "id": "q20-06",
+     "wordID": "v20-06",
+     "kind": "cloze",
+     "options": [
+      "v20-06",
+      "v17-07",
+      "v17-08",
+      "v08-08"
+     ]
+    },
+    {
+     "id": "q20-07",
+     "wordID": "v20-07",
+     "kind": "meaning",
+     "options": [
+      "v20-07",
+      "v20-03",
+      "v20-02",
+      "v20-06"
+     ]
+    },
+    {
+     "id": "q20-08",
+     "wordID": "v20-08",
+     "kind": "cloze",
+     "options": [
+      "v20-08",
+      "v17-08",
+      "v17-07",
+      "v12-05"
+     ]
+    },
+    {
+     "id": "q20-09",
+     "wordID": "v20-09",
+     "kind": "meaning",
+     "options": [
+      "v20-09",
+      "v20-04",
+      "v20-10",
+      "v20-05"
+     ]
+    },
+    {
+     "id": "q20-10",
+     "wordID": "v20-10",
+     "kind": "cloze",
+     "options": [
+      "v20-10",
+      "v19-03",
+      "v17-07",
+      "v13-06"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 21,
+   "theme": "Listening and Bookings",
+   "themeAr": "الاستماع والحجوزات",
+   "words": [
+    {
+     "en": "reservation",
+     "ar": "حجز",
+     "pos": "noun",
+     "example": "I'd like to make a reservation for a table for four on Friday evening.",
+     "exampleAr": "أود حجز طاولة لأربعة أشخاص مساء الجمعة.",
+     "collocations": [
+      "make a reservation",
+      "confirm a reservation",
+      "cancel a reservation"
+     ],
+     "id": "v21-01",
+     "day": 21
+    },
+    {
+     "en": "availability",
+     "ar": "التوفّر",
+     "pos": "noun",
+     "example": "Please check the availability of rooms before you travel.",
+     "exampleAr": "يُرجى التحقق من توفّر الغرف قبل السفر.",
+     "collocations": [
+      "check availability",
+      "subject to availability",
+      "limited availability"
+     ],
+     "id": "v21-02",
+     "day": 21
+    },
+    {
+     "en": "deposit",
+     "ar": "عربون (دفعة مقدّمة)",
+     "pos": "noun",
+     "example": "You need to pay a deposit of fifty pounds to secure the room.",
+     "exampleAr": "عليك دفع عربون قدره خمسون جنيهًا لتأمين الغرفة.",
+     "collocations": [
+      "pay a deposit",
+      "refundable deposit",
+      "security deposit"
+     ],
+     "id": "v21-03",
+     "day": 21
+    },
+    {
+     "en": "refund",
+     "ar": "استرداد المبلغ",
+     "pos": "noun",
+     "example": "The company offered a full refund because the tour was called off.",
+     "exampleAr": "عرضت الشركة استرداد المبلغ كاملًا لأن الرحلة أُلغيت.",
+     "collocations": [
+      "full refund",
+      "request a refund",
+      "claim a refund"
+     ],
+     "id": "v21-04",
+     "day": 21
+    },
+    {
+     "en": "cancellation",
+     "ar": "الإلغاء",
+     "pos": "noun",
+     "example": "A cancellation fee applies if you change your plans within 48 hours.",
+     "exampleAr": "تُطبَّق رسوم إلغاء إذا غيّرت خططك خلال 48 ساعة.",
+     "collocations": [
+      "cancellation fee",
+      "free cancellation",
+      "late cancellation"
+     ],
+     "id": "v21-05",
+     "day": 21
+    },
+    {
+     "en": "confirmation",
+     "ar": "التأكيد",
+     "pos": "noun",
+     "example": "You will receive an email confirmation within a few minutes.",
+     "exampleAr": "ستتلقى رسالة تأكيد بالبريد الإلكتروني خلال دقائق.",
+     "collocations": [
+      "email confirmation",
+      "written confirmation",
+      "booking confirmation"
+     ],
+     "id": "v21-06",
+     "day": 21
+    },
+    {
+     "en": "registration",
+     "ar": "التسجيل في دورة أو نادٍ",
+     "pos": "noun",
+     "example": "Registration for the evening course closes on the first of March.",
+     "exampleAr": "يُغلق التسجيل في الدورة المسائية في الأول من مارس.",
+     "collocations": [
+      "online registration",
+      "registration form",
+      "registration fee"
+     ],
+     "id": "v21-07",
+     "day": 21
+    },
+    {
+     "en": "membership",
+     "ar": "العضوية",
+     "pos": "noun",
+     "example": "Annual membership gives you free entry to all the museum's exhibitions.",
+     "exampleAr": "تمنحك العضوية السنوية دخولًا مجانيًا إلى جميع معارض المتحف.",
+     "collocations": [
+      "annual membership",
+      "membership card",
+      "membership fee"
+     ],
+     "id": "v21-08",
+     "day": 21
+    },
+    {
+     "en": "complimentary",
+     "ar": "مجاني (هدية من المكان)",
+     "pos": "adjective",
+     "example": "Guests receive a complimentary breakfast every morning.",
+     "exampleAr": "يحصل النزلاء على إفطار مجاني كل صباح.",
+     "collocations": [
+      "complimentary breakfast",
+      "complimentary ticket",
+      "complimentary drink"
+     ],
+     "id": "v21-09",
+     "day": 21
+    },
+    {
+     "en": "additional charge",
+     "ar": "رسوم إضافية",
+     "pos": "noun",
+     "example": "There is an additional charge for using the swimming pool.",
+     "exampleAr": "هناك رسوم إضافية لاستخدام المسبح.",
+     "collocations": [
+      "pay an additional charge",
+      "without additional charge",
+      "additional charge applies"
+     ],
+     "id": "v21-10",
+     "day": 21
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q21-01",
+     "wordID": "v21-01",
+     "kind": "cloze",
+     "options": [
+      "v21-01",
+      "v13-04",
+      "v12-08",
+      "v13-01"
+     ]
+    },
+    {
+     "id": "q21-02",
+     "wordID": "v21-02",
+     "kind": "meaning",
+     "options": [
+      "v21-02",
+      "v21-10",
+      "v21-05",
+      "v21-06"
+     ]
+    },
+    {
+     "id": "q21-03",
+     "wordID": "v21-03",
+     "kind": "cloze",
+     "options": [
+      "v21-03",
+      "v17-08",
+      "v29-07",
+      "v11-07"
+     ]
+    },
+    {
+     "id": "q21-04",
+     "wordID": "v21-04",
+     "kind": "meaning",
+     "options": [
+      "v21-04",
+      "v21-03",
+      "v21-07",
+      "v21-01"
+     ]
+    },
+    {
+     "id": "q21-05",
+     "wordID": "v21-05",
+     "kind": "cloze",
+     "options": [
+      "v21-05",
+      "v30-05",
+      "v08-05",
+      "v02-04"
+     ]
+    },
+    {
+     "id": "q21-06",
+     "wordID": "v21-06",
+     "kind": "meaning",
+     "options": [
+      "v21-06",
+      "v21-02",
+      "v21-10",
+      "v21-05"
+     ]
+    },
+    {
+     "id": "q21-07",
+     "wordID": "v21-07",
+     "kind": "cloze",
+     "options": [
+      "v21-07",
+      "v03-07",
+      "v13-05",
+      "v30-03"
+     ]
+    },
+    {
+     "id": "q21-08",
+     "wordID": "v21-08",
+     "kind": "meaning",
+     "options": [
+      "v21-08",
+      "v21-02",
+      "v21-10",
+      "v21-06"
+     ]
+    },
+    {
+     "id": "q21-09",
+     "wordID": "v21-09",
+     "kind": "cloze",
+     "options": [
+      "v21-09",
+      "v12-01",
+      "v30-05",
+      "v15-08"
+     ]
+    },
+    {
+     "id": "q21-10",
+     "wordID": "v21-10",
+     "kind": "meaning",
+     "options": [
+      "v21-10",
+      "v21-04",
+      "v21-05",
+      "v21-06"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 22,
+   "theme": "Cities and Housing",
+   "themeAr": "المدن والإسكان",
+   "words": [
+    {
+     "en": "affordable",
+     "ar": "بسعر مناسب (في المتناول)",
+     "pos": "adjective",
+     "example": "Affordable housing is scarce in most big cities.",
+     "exampleAr": "السكن بأسعار مناسبة نادر في معظم المدن الكبرى.",
+     "collocations": [
+      "affordable housing",
+      "affordable price",
+      "make affordable"
+     ],
+     "id": "v22-01",
+     "day": 22
+    },
+    {
+     "en": "residential",
+     "ar": "سكني",
+     "pos": "adjective",
+     "example": "The council has banned factories from residential areas.",
+     "exampleAr": "منع المجلس المصانع من المناطق السكنية.",
+     "collocations": [
+      "residential area",
+      "residential street",
+      "residential property"
+     ],
+     "id": "v22-02",
+     "day": 22
+    },
+    {
+     "en": "suburb",
+     "ar": "ضاحية",
+     "pos": "noun",
+     "example": "Many families moved to a quiet suburb to find larger homes.",
+     "exampleAr": "انتقلت أسر كثيرة إلى ضاحية هادئة للحصول على منازل أكبر.",
+     "collocations": [
+      "quiet suburb",
+      "suburb of",
+      "outer suburb"
+     ],
+     "id": "v22-03",
+     "day": 22
+    },
+    {
+     "en": "overcrowding",
+     "ar": "الاكتظاظ السكاني",
+     "pos": "noun",
+     "example": "Overcrowding in cities leads to higher stress and poorer health.",
+     "exampleAr": "يؤدي الاكتظاظ في المدن إلى توتر أعلى وصحة أسوأ.",
+     "collocations": [
+      "severe overcrowding",
+      "reduce overcrowding",
+      "prison overcrowding"
+     ],
+     "id": "v22-04",
+     "day": 22
+    },
+    {
+     "en": "housing shortage",
+     "ar": "أزمة نقص المساكن",
+     "pos": "noun",
+     "example": "A housing shortage has pushed rents beyond what young people can pay.",
+     "exampleAr": "دفع نقص المساكن الإيجارات إلى ما يفوق قدرة الشباب على الدفع.",
+     "collocations": [
+      "tackle the housing shortage",
+      "severe housing shortage",
+      "cause a housing shortage"
+     ],
+     "id": "v22-05",
+     "day": 22
+    },
+    {
+     "en": "facilities",
+     "ar": "المرافق",
+     "pos": "noun",
+     "example": "The new estate has excellent sports facilities and a library.",
+     "exampleAr": "يضم الحي الجديد مرافق رياضية ممتازة ومكتبة.",
+     "collocations": [
+      "sports facilities",
+      "public facilities",
+      "leisure facilities"
+     ],
+     "id": "v22-06",
+     "day": 22
+    },
+    {
+     "en": "neighbourhood",
+     "ar": "الحي السكني",
+     "pos": "noun",
+     "example": "She grew up in a friendly neighbourhood where everyone knew each other.",
+     "exampleAr": "نشأت في حي ودود يعرف فيه الجميع بعضهم.",
+     "collocations": [
+      "local neighbourhood",
+      "safe neighbourhood",
+      "quiet neighbourhood"
+     ],
+     "id": "v22-07",
+     "day": 22
+    },
+    {
+     "en": "skyscraper",
+     "ar": "ناطحة سحاب",
+     "pos": "noun",
+     "example": "A new skyscraper will dominate the skyline of the business district.",
+     "exampleAr": "ستهيمن ناطحة سحاب جديدة على أفق حي الأعمال.",
+     "collocations": [
+      "build a skyscraper",
+      "tall skyscraper",
+      "skyscraper office"
+     ],
+     "id": "v22-08",
+     "day": 22
+    },
+    {
+     "en": "renovation",
+     "ar": "ترميم (تجديد المباني)",
+     "pos": "noun",
+     "example": "The renovation of the old market took almost three years.",
+     "exampleAr": "استغرق ترميم السوق القديم قرابة ثلاث سنوات.",
+     "collocations": [
+      "major renovation",
+      "renovation work",
+      "home renovation"
+     ],
+     "id": "v22-09",
+     "day": 22
+    },
+    {
+     "en": "urban planning",
+     "ar": "التخطيط العمراني",
+     "pos": "noun",
+     "example": "Good urban planning can reduce traffic and protect green spaces.",
+     "exampleAr": "يمكن للتخطيط العمراني الجيد أن يقلل الازدحام ويحمي المساحات الخضراء.",
+     "collocations": [
+      "effective urban planning",
+      "urban planning policy",
+      "urban planning department"
+     ],
+     "id": "v22-10",
+     "day": 22
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q22-01",
+     "wordID": "v22-01",
+     "kind": "meaning",
+     "options": [
+      "v22-01",
+      "v22-09",
+      "v22-03",
+      "v22-06"
+     ]
+    },
+    {
+     "id": "q22-02",
+     "wordID": "v22-02",
+     "kind": "cloze",
+     "options": [
+      "v22-02",
+      "v09-07",
+      "v12-05",
+      "v27-10"
+     ]
+    },
+    {
+     "id": "q22-03",
+     "wordID": "v22-03",
+     "kind": "meaning",
+     "options": [
+      "v22-03",
+      "v22-10",
+      "v22-09",
+      "v22-05"
+     ]
+    },
+    {
+     "id": "q22-04",
+     "wordID": "v22-04",
+     "kind": "cloze",
+     "options": [
+      "v22-04",
+      "v12-08",
+      "v19-03",
+      "v13-05"
+     ]
+    },
+    {
+     "id": "q22-05",
+     "wordID": "v22-05",
+     "kind": "meaning",
+     "options": [
+      "v22-05",
+      "v22-01",
+      "v22-08",
+      "v22-06"
+     ]
+    },
+    {
+     "id": "q22-06",
+     "wordID": "v22-06",
+     "kind": "cloze",
+     "options": [
+      "v22-06",
+      "v13-09",
+      "v03-07",
+      "v12-04"
+     ]
+    },
+    {
+     "id": "q22-07",
+     "wordID": "v22-07",
+     "kind": "meaning",
+     "options": [
+      "v22-07",
+      "v22-02",
+      "v22-05",
+      "v22-06"
+     ]
+    },
+    {
+     "id": "q22-08",
+     "wordID": "v22-08",
+     "kind": "cloze",
+     "options": [
+      "v22-08",
+      "v29-07",
+      "v13-01",
+      "v08-02"
+     ]
+    },
+    {
+     "id": "q22-09",
+     "wordID": "v22-09",
+     "kind": "meaning",
+     "options": [
+      "v22-09",
+      "v22-03",
+      "v22-02",
+      "v22-06"
+     ]
+    },
+    {
+     "id": "q22-10",
+     "wordID": "v22-10",
+     "kind": "cloze",
+     "options": [
+      "v22-10",
+      "v30-09",
+      "v29-09",
+      "v30-06"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 23,
+   "theme": "Artificial Intelligence",
+   "themeAr": "الذكاء الاصطناعي",
+   "words": [
+    {
+     "en": "algorithm",
+     "ar": "خوارزمية",
+     "pos": "noun",
+     "example": "Social media platforms use an algorithm to decide which posts to show.",
+     "exampleAr": "تستخدم منصات التواصل خوارزمية لتقرر أي المنشورات تعرض.",
+     "collocations": [
+      "complex algorithm",
+      "search algorithm",
+      "design an algorithm"
+     ],
+     "id": "v23-01",
+     "day": 23
+    },
+    {
+     "en": "artificial intelligence",
+     "ar": "الذكاء الاصطناعي",
+     "pos": "noun",
+     "example": "Artificial intelligence is already used to detect diseases in medical scans.",
+     "exampleAr": "يُستخدم الذكاء الاصطناعي بالفعل لاكتشاف الأمراض في الفحوص الطبية.",
+     "collocations": [
+      "develop artificial intelligence",
+      "use artificial intelligence",
+      "artificial intelligence system"
+     ],
+     "id": "v23-02",
+     "day": 23
+    },
+    {
+     "en": "machine learning",
+     "ar": "تعلّم الآلة",
+     "pos": "noun",
+     "example": "Machine learning allows computers to improve from experience without being reprogrammed.",
+     "exampleAr": "يتيح تعلّم الآلة للحواسيب أن تتحسن بالخبرة دون إعادة برمجة.",
+     "collocations": [
+      "machine learning model",
+      "machine learning techniques",
+      "use machine learning"
+     ],
+     "id": "v23-03",
+     "day": 23
+    },
+    {
+     "en": "data privacy",
+     "ar": "خصوصية البيانات",
+     "pos": "noun",
+     "example": "New laws were introduced to strengthen data privacy for online customers.",
+     "exampleAr": "سُنّت قوانين جديدة لتعزيز خصوصية البيانات للعملاء عبر الإنترنت.",
+     "collocations": [
+      "protect data privacy",
+      "data privacy laws",
+      "data privacy concerns"
+     ],
+     "id": "v23-04",
+     "day": 23
+    },
+    {
+     "en": "ethical concerns",
+     "ar": "مخاوف أخلاقية",
+     "pos": "noun",
+     "example": "Facial recognition raises serious ethical concerns about consent.",
+     "exampleAr": "يثير التعرف على الوجوه مخاوف أخلاقية جدية بشأن الموافقة.",
+     "collocations": [
+      "raise ethical concerns",
+      "serious ethical concerns",
+      "address ethical concerns"
+     ],
+     "id": "v23-05",
+     "day": 23
+    },
+    {
+     "en": "bias",
+     "ar": "تحيّز",
+     "pos": "noun",
+     "example": "Researchers found bias in the software, which favoured male applicants.",
+     "exampleAr": "وجد الباحثون تحيزًا في البرنامج الذي فضّل المتقدمين الذكور.",
+     "collocations": [
+      "racial bias",
+      "algorithmic bias",
+      "reduce bias"
+     ],
+     "id": "v23-06",
+     "day": 23
+    },
+    {
+     "en": "accuracy",
+     "ar": "الدقة",
+     "pos": "noun",
+     "example": "The accuracy of voice recognition has improved greatly in recent years.",
+     "exampleAr": "تحسنت دقة التعرف على الصوت كثيرًا في السنوات الأخيرة.",
+     "collocations": [
+      "high accuracy",
+      "improve accuracy",
+      "accuracy of the results"
+     ],
+     "id": "v23-07",
+     "day": 23
+    },
+    {
+     "en": "human interaction",
+     "ar": "التفاعل البشري",
+     "pos": "noun",
+     "example": "Some people worry that robots will replace human interaction in care homes.",
+     "exampleAr": "يقلق بعض الناس من أن تحل الروبوتات محل التفاعل البشري في دور الرعاية.",
+     "collocations": [
+      "reduce human interaction",
+      "lack of human interaction",
+      "face-to-face human interaction"
+     ],
+     "id": "v23-08",
+     "day": 23
+    },
+    {
+     "en": "technological advancement",
+     "ar": "التقدّم التقني",
+     "pos": "noun",
+     "example": "Technological advancement has made medical treatment faster and safer.",
+     "exampleAr": "جعل التقدم التقني العلاج الطبي أسرع وأكثر أمانًا.",
+     "collocations": [
+      "rapid technological advancement",
+      "benefit from technological advancement",
+      "technological advancement in medicine"
+     ],
+     "id": "v23-09",
+     "day": 23
+    },
+    {
+     "en": "decision-making",
+     "ar": "اتخاذ القرار",
+     "pos": "noun",
+     "example": "Managers use data analysis to support their decision-making.",
+     "exampleAr": "يستخدم المديرون تحليل البيانات لدعم اتخاذ قراراتهم.",
+     "collocations": [
+      "decision-making process",
+      "improve decision-making",
+      "decision-making skills"
+     ],
+     "id": "v23-10",
+     "day": 23
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q23-01",
+     "wordID": "v23-01",
+     "kind": "cloze",
+     "options": [
+      "v23-01",
+      "v17-08",
+      "v30-06",
+      "v09-07"
+     ]
+    },
+    {
+     "id": "q23-02",
+     "wordID": "v23-02",
+     "kind": "meaning",
+     "options": [
+      "v23-02",
+      "v23-09",
+      "v23-07",
+      "v23-05"
+     ]
+    },
+    {
+     "id": "q23-03",
+     "wordID": "v23-03",
+     "kind": "cloze",
+     "options": [
+      "v23-03",
+      "v30-05",
+      "v12-01",
+      "v01-06"
+     ]
+    },
+    {
+     "id": "q23-04",
+     "wordID": "v23-04",
+     "kind": "meaning",
+     "options": [
+      "v23-04",
+      "v23-10",
+      "v23-05",
+      "v23-06"
+     ]
+    },
+    {
+     "id": "q23-05",
+     "wordID": "v23-05",
+     "kind": "cloze",
+     "options": [
+      "v23-05",
+      "v03-07",
+      "v15-09",
+      "v29-09"
+     ]
+    },
+    {
+     "id": "q23-06",
+     "wordID": "v23-06",
+     "kind": "meaning",
+     "options": [
+      "v23-06",
+      "v23-01",
+      "v23-03",
+      "v23-07"
+     ]
+    },
+    {
+     "id": "q23-07",
+     "wordID": "v23-07",
+     "kind": "cloze",
+     "options": [
+      "v23-07",
+      "v12-01",
+      "v01-09",
+      "v15-07"
+     ]
+    },
+    {
+     "id": "q23-08",
+     "wordID": "v23-08",
+     "kind": "meaning",
+     "options": [
+      "v23-08",
+      "v23-02",
+      "v23-10",
+      "v23-05"
+     ]
+    },
+    {
+     "id": "q23-09",
+     "wordID": "v23-09",
+     "kind": "cloze",
+     "options": [
+      "v23-09",
+      "v13-02",
+      "v12-08",
+      "v12-09"
+     ]
+    },
+    {
+     "id": "q23-10",
+     "wordID": "v23-10",
+     "kind": "meaning",
+     "options": [
+      "v23-10",
+      "v23-03",
+      "v23-07",
+      "v23-05"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 24,
+   "theme": "Globalisation",
+   "themeAr": "العولمة",
+   "words": [
+    {
+     "en": "international trade",
+     "ar": "التجارة الدولية",
+     "pos": "noun",
+     "example": "International trade allows countries to specialise in what they produce best.",
+     "exampleAr": "تتيح التجارة الدولية للدول التخصص فيما تنتجه بأفضل شكل.",
+     "collocations": [
+      "boost international trade",
+      "international trade agreement",
+      "expand international trade"
+     ],
+     "id": "v24-01",
+     "day": 24
+    },
+    {
+     "en": "global economy",
+     "ar": "الاقتصاد العالمي",
+     "pos": "noun",
+     "example": "The pandemic had a severe impact on the global economy.",
+     "exampleAr": "كان للجائحة أثر شديد في الاقتصاد العالمي.",
+     "collocations": [
+      "strengthen the global economy",
+      "part of the global economy",
+      "impact on the global economy"
+     ],
+     "id": "v24-02",
+     "day": 24
+    },
+    {
+     "en": "multinational",
+     "ar": "متعدد الجنسيات",
+     "pos": "noun / adjective",
+     "example": "Large multinational companies often move production to countries with lower wages.",
+     "exampleAr": "تنقل الشركات الكبرى المتعددة الجنسيات الإنتاج غالبًا إلى بلدان ذات أجور أقل.",
+     "collocations": [
+      "multinational company",
+      "multinational corporation",
+      "multinational firm"
+     ],
+     "id": "v24-03",
+     "day": 24
+    },
+    {
+     "en": "outsourcing",
+     "ar": "التعهيد (إسناد العمل لجهة خارجية)",
+     "pos": "noun",
+     "example": "Outsourcing customer service has cut costs but upset some customers.",
+     "exampleAr": "خفّض التعهيد في خدمة العملاء التكاليف لكنه أزعج بعض العملاء.",
+     "collocations": [
+      "outsourcing jobs",
+      "reduce costs through outsourcing",
+      "call centre outsourcing"
+     ],
+     "id": "v24-04",
+     "day": 24
+    },
+    {
+     "en": "competitiveness",
+     "ar": "القدرة التنافسية",
+     "pos": "noun",
+     "example": "Better training can improve the competitiveness of local firms.",
+     "exampleAr": "يمكن للتدريب الأفضل أن يحسّن القدرة التنافسية للشركات المحلية.",
+     "collocations": [
+      "global competitiveness",
+      "improve competitiveness",
+      "economic competitiveness"
+     ],
+     "id": "v24-05",
+     "day": 24
+    },
+    {
+     "en": "cultural diversity",
+     "ar": "التنوع الثقافي",
+     "pos": "noun",
+     "example": "Cultural diversity enriches the art, food and music of a city.",
+     "exampleAr": "يُثري التنوع الثقافي فنون المدينة وطعامها وموسيقاها.",
+     "collocations": [
+      "promote cultural diversity",
+      "celebrate cultural diversity",
+      "cultural diversity in schools"
+     ],
+     "id": "v24-06",
+     "day": 24
+    },
+    {
+     "en": "cooperation",
+     "ar": "التعاون",
+     "pos": "noun",
+     "example": "International cooperation is needed to deal with climate change.",
+     "exampleAr": "يلزم تعاون دولي لمواجهة تغيّر المناخ.",
+     "collocations": [
+      "close cooperation",
+      "international cooperation",
+      "in cooperation with"
+     ],
+     "id": "v24-07",
+     "day": 24
+    },
+    {
+     "en": "interdependence",
+     "ar": "الاعتماد المتبادل",
+     "pos": "noun",
+     "example": "The interdependence of economies means a crisis in one country affects others.",
+     "exampleAr": "يعني الاعتماد المتبادل بين الاقتصادات أن أزمة في بلد تؤثر في غيره.",
+     "collocations": [
+      "economic interdependence",
+      "growing interdependence",
+      "global interdependence"
+     ],
+     "id": "v24-08",
+     "day": 24
+    },
+    {
+     "en": "export",
+     "ar": "يصدّر",
+     "pos": "verb / noun",
+     "example": "The country plans to export more of its oil to Asia.",
+     "exampleAr": "تخطط البلاد لتصدير مزيد من نفطها إلى آسيا.",
+     "collocations": [
+      "export goods",
+      "export to",
+      "major export"
+     ],
+     "id": "v24-09",
+     "day": 24
+    },
+    {
+     "en": "import",
+     "ar": "يستورد",
+     "pos": "verb / noun",
+     "example": "Many nations have to import food because they cannot grow enough.",
+     "exampleAr": "تضطر دول كثيرة إلى استيراد الغذاء لأنها لا تنتج ما يكفي.",
+     "collocations": [
+      "import goods",
+      "import from",
+      "imports and exports"
+     ],
+     "id": "v24-10",
+     "day": 24
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q24-01",
+     "wordID": "v24-01",
+     "kind": "meaning",
+     "options": [
+      "v24-01",
+      "v24-08",
+      "v24-05",
+      "v24-06"
+     ]
+    },
+    {
+     "id": "q24-02",
+     "wordID": "v24-02",
+     "kind": "cloze",
+     "options": [
+      "v24-02",
+      "v12-08",
+      "v30-03",
+      "v13-03"
+     ]
+    },
+    {
+     "id": "q24-03",
+     "wordID": "v24-03",
+     "kind": "meaning",
+     "options": [
+      "v24-03",
+      "v24-09",
+      "v24-02",
+      "v24-06"
+     ]
+    },
+    {
+     "id": "q24-04",
+     "wordID": "v24-04",
+     "kind": "cloze",
+     "options": [
+      "v24-04",
+      "v13-09",
+      "v10-07",
+      "v12-02"
+     ]
+    },
+    {
+     "id": "q24-05",
+     "wordID": "v24-05",
+     "kind": "meaning",
+     "options": [
+      "v24-05",
+      "v24-10",
+      "v24-09",
+      "v24-04"
+     ]
+    },
+    {
+     "id": "q24-06",
+     "wordID": "v24-06",
+     "kind": "cloze",
+     "options": [
+      "v24-06",
+      "v29-07",
+      "v13-09",
+      "v03-07"
+     ]
+    },
+    {
+     "id": "q24-07",
+     "wordID": "v24-07",
+     "kind": "meaning",
+     "options": [
+      "v24-07",
+      "v24-01",
+      "v24-08",
+      "v24-05"
+     ]
+    },
+    {
+     "id": "q24-08",
+     "wordID": "v24-08",
+     "kind": "cloze",
+     "options": [
+      "v24-08",
+      "v30-09",
+      "v30-08",
+      "v30-03"
+     ]
+    },
+    {
+     "id": "q24-09",
+     "wordID": "v24-09",
+     "kind": "meaning",
+     "options": [
+      "v24-09",
+      "v24-02",
+      "v24-05",
+      "v24-06"
+     ]
+    },
+    {
+     "id": "q24-10",
+     "wordID": "v24-10",
+     "kind": "cloze",
+     "options": [
+      "v24-10",
+      "v24-05",
+      "v21-09",
+      "v02-05"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 25,
+   "theme": "Crime and Law",
+   "themeAr": "الجريمة والقانون",
+   "words": [
+    {
+     "en": "offender",
+     "ar": "الجاني (المخالف للقانون)",
+     "pos": "noun",
+     "example": "A first-time offender should receive support rather than a long sentence.",
+     "exampleAr": "ينبغي أن يحصل الجاني لأول مرة على دعم بدل حكم طويل.",
+     "collocations": [
+      "young offender",
+      "repeat offender",
+      "first-time offender"
+     ],
+     "id": "v25-01",
+     "day": 25
+    },
+    {
+     "en": "punishment",
+     "ar": "العقوبة",
+     "pos": "noun",
+     "example": "Harsh punishment does not always stop people from breaking the law.",
+     "exampleAr": "العقوبة القاسية لا توقف الناس دائمًا عن مخالفة القانون.",
+     "collocations": [
+      "severe punishment",
+      "capital punishment",
+      "corporal punishment"
+     ],
+     "id": "v25-02",
+     "day": 25
+    },
+    {
+     "en": "rehabilitation",
+     "ar": "إعادة التأهيل",
+     "pos": "noun",
+     "example": "Rehabilitation programmes teach prisoners skills they can use after release.",
+     "exampleAr": "تعلّم برامج إعادة التأهيل السجناء مهارات يستخدمونها بعد الإفراج.",
+     "collocations": [
+      "prisoner rehabilitation",
+      "focus on rehabilitation",
+      "rehabilitation programme"
+     ],
+     "id": "v25-03",
+     "day": 25
+    },
+    {
+     "en": "imprisonment",
+     "ar": "السجن (الحبس)",
+     "pos": "noun",
+     "example": "Imprisonment is not always the best response to minor crimes.",
+     "exampleAr": "السجن ليس دائمًا أفضل رد على الجرائم الصغيرة.",
+     "collocations": [
+      "life imprisonment",
+      "sentenced to imprisonment",
+      "imprisonment for"
+     ],
+     "id": "v25-04",
+     "day": 25
+    },
+    {
+     "en": "deterrent",
+     "ar": "رادع",
+     "pos": "noun",
+     "example": "Long prison sentences may act as a deterrent to potential criminals.",
+     "exampleAr": "قد تكون أحكام السجن الطويلة رادعًا للمجرمين المحتملين.",
+     "collocations": [
+      "act as a deterrent",
+      "effective deterrent",
+      "powerful deterrent"
+     ],
+     "id": "v25-05",
+     "day": 25
+    },
+    {
+     "en": "victim",
+     "ar": "الضحية",
+     "pos": "noun",
+     "example": "Every victim of crime should receive support from the state.",
+     "exampleAr": "ينبغي أن يحصل كل ضحية جريمة على دعم من الدولة.",
+     "collocations": [
+      "crime victim",
+      "victim of crime",
+      "victim support"
+     ],
+     "id": "v25-06",
+     "day": 25
+    },
+    {
+     "en": "commit a crime",
+     "ar": "يرتكب جريمة",
+     "pos": "phrase",
+     "example": "People who commit a crime should be required to repair the harm they caused.",
+     "exampleAr": "ينبغي إلزام من يرتكبون جريمة بإصلاح الضرر الذي تسببوا فيه.",
+     "collocations": [
+      "commit a serious crime",
+      "commit a crime again",
+      "likely to commit a crime"
+     ],
+     "id": "v25-07",
+     "day": 25
+    },
+    {
+     "en": "criminal justice",
+     "ar": "العدالة الجنائية",
+     "pos": "noun",
+     "example": "The criminal justice system must treat all citizens equally.",
+     "exampleAr": "يجب أن يعامل نظام العدالة الجنائية جميع المواطنين بالتساوي.",
+     "collocations": [
+      "criminal justice system",
+      "reform criminal justice",
+      "criminal justice policy"
+     ],
+     "id": "v25-08",
+     "day": 25
+    },
+    {
+     "en": "law enforcement",
+     "ar": "إنفاذ القانون",
+     "pos": "noun",
+     "example": "Law enforcement agencies use cameras to track stolen vehicles.",
+     "exampleAr": "تستخدم أجهزة إنفاذ القانون الكاميرات لتتبع المركبات المسروقة.",
+     "collocations": [
+      "law enforcement agency",
+      "law enforcement officer",
+      "local law enforcement"
+     ],
+     "id": "v25-09",
+     "day": 25
+    },
+    {
+     "en": "reoffending",
+     "ar": "معاودة ارتكاب الجريمة",
+     "pos": "noun",
+     "example": "Education in prison reduces reoffending after release.",
+     "exampleAr": "يقلل التعليم في السجن معاودة ارتكاب الجريمة بعد الإفراج.",
+     "collocations": [
+      "reduce reoffending",
+      "reoffending rate",
+      "high reoffending"
+     ],
+     "id": "v25-10",
+     "day": 25
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q25-01",
+     "wordID": "v25-01",
+     "kind": "cloze",
+     "options": [
+      "v25-01",
+      "v28-10",
+      "v27-10",
+      "v13-03"
+     ]
+    },
+    {
+     "id": "q25-02",
+     "wordID": "v25-02",
+     "kind": "meaning",
+     "options": [
+      "v25-02",
+      "v25-07",
+      "v25-06",
+      "v25-01"
+     ]
+    },
+    {
+     "id": "q25-03",
+     "wordID": "v25-03",
+     "kind": "cloze",
+     "options": [
+      "v25-03",
+      "v28-10",
+      "v27-10",
+      "v17-07"
+     ]
+    },
+    {
+     "id": "q25-04",
+     "wordID": "v25-04",
+     "kind": "meaning",
+     "options": [
+      "v25-04",
+      "v25-09",
+      "v25-07",
+      "v25-05"
+     ]
+    },
+    {
+     "id": "q25-05",
+     "wordID": "v25-05",
+     "kind": "cloze",
+     "options": [
+      "v25-05",
+      "v28-10",
+      "v27-10",
+      "v30-06"
+     ]
+    },
+    {
+     "id": "q25-06",
+     "wordID": "v25-06",
+     "kind": "meaning",
+     "options": [
+      "v25-06",
+      "v25-10",
+      "v25-04",
+      "v25-05"
+     ]
+    },
+    {
+     "id": "q25-07",
+     "wordID": "v25-07",
+     "kind": "cloze",
+     "options": [
+      "v25-07",
+      "v22-08",
+      "v26-04",
+      "v03-04"
+     ]
+    },
+    {
+     "id": "q25-08",
+     "wordID": "v25-08",
+     "kind": "meaning",
+     "options": [
+      "v25-08",
+      "v25-01",
+      "v25-03",
+      "v25-06"
+     ]
+    },
+    {
+     "id": "q25-09",
+     "wordID": "v25-09",
+     "kind": "cloze",
+     "options": [
+      "v25-09",
+      "v28-10",
+      "v27-10",
+      "v12-02"
+     ]
+    },
+    {
+     "id": "q25-10",
+     "wordID": "v25-10",
+     "kind": "meaning",
+     "options": [
+      "v25-10",
+      "v25-02",
+      "v25-09",
+      "v25-05"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 26,
+   "theme": "Resources and Energy",
+   "themeAr": "الموارد والطاقة",
+   "words": [
+    {
+     "en": "fossil fuels",
+     "ar": "الوقود الأحفوري",
+     "pos": "noun",
+     "example": "Burning fossil fuels is the main cause of global warming.",
+     "exampleAr": "حرق الوقود الأحفوري هو السبب الرئيسي للاحتباس الحراري.",
+     "collocations": [
+      "burn fossil fuels",
+      "rely on fossil fuels",
+      "reduce dependence on fossil fuels"
+     ],
+     "id": "v26-01",
+     "day": 26
+    },
+    {
+     "en": "solar power",
+     "ar": "الطاقة الشمسية",
+     "pos": "noun",
+     "example": "Solar power is increasingly popular in sunny countries.",
+     "exampleAr": "تزداد شعبية الطاقة الشمسية في البلدان المشمسة.",
+     "collocations": [
+      "generate solar power",
+      "solar power plant",
+      "harness solar power"
+     ],
+     "id": "v26-02",
+     "day": 26
+    },
+    {
+     "en": "wind energy",
+     "ar": "طاقة الرياح",
+     "pos": "noun",
+     "example": "Wind energy now supplies a large share of electricity in Denmark.",
+     "exampleAr": "تزوّد طاقة الرياح الآن حصة كبيرة من الكهرباء في الدنمارك.",
+     "collocations": [
+      "harness wind energy",
+      "offshore wind energy",
+      "wind energy farm"
+     ],
+     "id": "v26-03",
+     "day": 26
+    },
+    {
+     "en": "consumption",
+     "ar": "الاستهلاك",
+     "pos": "noun",
+     "example": "Energy consumption rises sharply in winter.",
+     "exampleAr": "يرتفع استهلاك الطاقة بشدة في الشتاء.",
+     "collocations": [
+      "energy consumption",
+      "reduce consumption",
+      "per capita consumption"
+     ],
+     "id": "v26-04",
+     "day": 26
+    },
+    {
+     "en": "shortage",
+     "ar": "النقص",
+     "pos": "noun",
+     "example": "A shortage of clean water affects millions of people worldwide.",
+     "exampleAr": "يؤثر نقص المياه النظيفة في ملايين البشر حول العالم.",
+     "collocations": [
+      "severe shortage",
+      "food shortage",
+      "water shortage"
+     ],
+     "id": "v26-05",
+     "day": 26
+    },
+    {
+     "en": "alternative",
+     "ar": "بديل",
+     "pos": "noun / adjective",
+     "example": "Electric buses are a clean alternative to diesel buses.",
+     "exampleAr": "الحافلات الكهربائية بديل نظيف للحافلات العاملة بالديزل.",
+     "collocations": [
+      "viable alternative",
+      "alternative energy",
+      "alternative source"
+     ],
+     "id": "v26-06",
+     "day": 26
+    },
+    {
+     "en": "recycling",
+     "ar": "إعادة التدوير",
+     "pos": "noun",
+     "example": "Recycling paper saves trees and reduces waste.",
+     "exampleAr": "إعادة تدوير الورق توفّر الأشجار وتقلل النفايات.",
+     "collocations": [
+      "recycling programme",
+      "recycling rate",
+      "promote recycling"
+     ],
+     "id": "v26-07",
+     "day": 26
+    },
+    {
+     "en": "waste management",
+     "ar": "إدارة النفايات",
+     "pos": "noun",
+     "example": "Poor waste management leads to polluted streets and rivers.",
+     "exampleAr": "تؤدي إدارة النفايات السيئة إلى شوارع وأنهار ملوّثة.",
+     "collocations": [
+      "effective waste management",
+      "waste management system",
+      "improve waste management"
+     ],
+     "id": "v26-08",
+     "day": 26
+    },
+    {
+     "en": "natural resources",
+     "ar": "الموارد الطبيعية",
+     "pos": "noun",
+     "example": "Countries rich in natural resources do not always become wealthy.",
+     "exampleAr": "الدول الغنية بالموارد الطبيعية لا تصبح دائمًا ثرية.",
+     "collocations": [
+      "exploit natural resources",
+      "protect natural resources",
+      "depletion of natural resources"
+     ],
+     "id": "v26-09",
+     "day": 26
+    },
+    {
+     "en": "energy-efficient",
+     "ar": "موفّر للطاقة",
+     "pos": "adjective",
+     "example": "Energy-efficient appliances can cut household bills significantly.",
+     "exampleAr": "يمكن للأجهزة الموفّرة للطاقة أن تخفض فواتير المنازل بشكل كبير.",
+     "collocations": [
+      "energy-efficient appliances",
+      "energy-efficient homes",
+      "energy-efficient lighting"
+     ],
+     "id": "v26-10",
+     "day": 26
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q26-01",
+     "wordID": "v26-01",
+     "kind": "meaning",
+     "options": [
+      "v26-01",
+      "v26-07",
+      "v26-08",
+      "v26-05"
+     ]
+    },
+    {
+     "id": "q26-02",
+     "wordID": "v26-02",
+     "kind": "cloze",
+     "options": [
+      "v26-02",
+      "v28-10",
+      "v27-10",
+      "v13-08"
+     ]
+    },
+    {
+     "id": "q26-03",
+     "wordID": "v26-03",
+     "kind": "meaning",
+     "options": [
+      "v26-03",
+      "v26-08",
+      "v26-05",
+      "v26-06"
+     ]
+    },
+    {
+     "id": "q26-04",
+     "wordID": "v26-04",
+     "kind": "cloze",
+     "options": [
+      "v26-04",
+      "v29-10",
+      "v27-10",
+      "v30-04"
+     ]
+    },
+    {
+     "id": "q26-05",
+     "wordID": "v26-05",
+     "kind": "meaning",
+     "options": [
+      "v26-05",
+      "v26-09",
+      "v26-02",
+      "v26-06"
+     ]
+    },
+    {
+     "id": "q26-06",
+     "wordID": "v26-06",
+     "kind": "cloze",
+     "options": [
+      "v26-06",
+      "v29-08",
+      "v27-10",
+      "v03-06"
+     ]
+    },
+    {
+     "id": "q26-07",
+     "wordID": "v26-07",
+     "kind": "meaning",
+     "options": [
+      "v26-07",
+      "v26-10",
+      "v26-09",
+      "v26-04"
+     ]
+    },
+    {
+     "id": "q26-08",
+     "wordID": "v26-08",
+     "kind": "cloze",
+     "options": [
+      "v26-08",
+      "v28-10",
+      "v27-10",
+      "v11-08"
+     ]
+    },
+    {
+     "id": "q26-09",
+     "wordID": "v26-09",
+     "kind": "meaning",
+     "options": [
+      "v26-09",
+      "v26-01",
+      "v26-07",
+      "v26-05"
+     ]
+    },
+    {
+     "id": "q26-10",
+     "wordID": "v26-10",
+     "kind": "cloze",
+     "options": [
+      "v26-10",
+      "v29-10",
+      "v27-10",
+      "v13-01"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 27,
+   "theme": "Listening and Directions",
+   "themeAr": "الاستماع والاتجاهات",
+   "words": [
+    {
+     "en": "opposite",
+     "ar": "مقابل",
+     "pos": "preposition / adjective",
+     "example": "The bank is opposite the post office, next to the bakery.",
+     "exampleAr": "البنك مقابل مكتب البريد وبجوار المخبز.",
+     "collocations": [
+      "directly opposite",
+      "opposite side",
+      "on the opposite side of"
+     ],
+     "id": "v27-01",
+     "day": 27
+    },
+    {
+     "en": "intersection",
+     "ar": "تقاطع الطرق",
+     "pos": "noun",
+     "example": "Turn left at the next intersection and the museum is on your right.",
+     "exampleAr": "انعطف يسارًا عند التقاطع التالي وسيكون المتحف على يمينك.",
+     "collocations": [
+      "busy intersection",
+      "at the intersection",
+      "major intersection"
+     ],
+     "id": "v27-02",
+     "day": 27
+    },
+    {
+     "en": "entrance",
+     "ar": "المدخل",
+     "pos": "noun",
+     "example": "The main entrance is on the north side of the building.",
+     "exampleAr": "المدخل الرئيسي في الجهة الشمالية من المبنى.",
+     "collocations": [
+      "main entrance",
+      "entrance hall",
+      "at the entrance"
+     ],
+     "id": "v27-03",
+     "day": 27
+    },
+    {
+     "en": "reception",
+     "ar": "مكتب الاستقبال",
+     "pos": "noun",
+     "example": "Please collect your visitor badge from reception on arrival.",
+     "exampleAr": "يُرجى استلام بطاقة الزائر من الاستقبال عند الوصول.",
+     "collocations": [
+      "reception desk",
+      "front reception",
+      "at reception"
+     ],
+     "id": "v27-04",
+     "day": 27
+    },
+    {
+     "en": "corridor",
+     "ar": "الممر",
+     "pos": "noun",
+     "example": "The classrooms are along the corridor to the left of the library.",
+     "exampleAr": "الفصول الدراسية على امتداد الممر إلى يسار المكتبة.",
+     "collocations": [
+      "long corridor",
+      "along the corridor",
+      "corridor leading to"
+     ],
+     "id": "v27-05",
+     "day": 27
+    },
+    {
+     "en": "staircase",
+     "ar": "الدرج",
+     "pos": "noun",
+     "example": "Take the staircase at the end of the hall up to the second floor.",
+     "exampleAr": "اصعد الدرج في نهاية القاعة إلى الطابق الثاني.",
+     "collocations": [
+      "main staircase",
+      "spiral staircase",
+      "up the staircase"
+     ],
+     "id": "v27-06",
+     "day": 27
+    },
+    {
+     "en": "roundabout",
+     "ar": "الدوّار",
+     "pos": "noun",
+     "example": "At the roundabout, take the second exit towards the station.",
+     "exampleAr": "عند الدوّار، خذ المخرج الثاني باتجاه المحطة.",
+     "collocations": [
+      "at the roundabout",
+      "roundabout exit",
+      "take the roundabout"
+     ],
+     "id": "v27-07",
+     "day": 27
+    },
+    {
+     "en": "pedestrian crossing",
+     "ar": "معبر المشاة",
+     "pos": "noun",
+     "example": "The school is just past the pedestrian crossing on Elm Road.",
+     "exampleAr": "المدرسة بعد معبر المشاة مباشرة في شارع إلم.",
+     "collocations": [
+      "use the pedestrian crossing",
+      "at the pedestrian crossing",
+      "cross at a pedestrian crossing"
+     ],
+     "id": "v27-08",
+     "day": 27
+    },
+    {
+     "en": "beyond",
+     "ar": "بعد (خلف)",
+     "pos": "preposition",
+     "example": "The car park is just beyond the library, on the right.",
+     "exampleAr": "موقف السيارات بعد المكتبة مباشرة على اليمين.",
+     "collocations": [
+      "just beyond",
+      "beyond the",
+      "go beyond"
+     ],
+     "id": "v27-09",
+     "day": 27
+    },
+    {
+     "en": "approximately",
+     "ar": "تقريبًا",
+     "pos": "adverb",
+     "example": "The walk to the station takes approximately ten minutes.",
+     "exampleAr": "يستغرق المشي إلى المحطة نحو عشر دقائق.",
+     "collocations": [
+      "approximately ten minutes",
+      "approximately half",
+      "costs approximately"
+     ],
+     "id": "v27-10",
+     "day": 27
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q27-01",
+     "wordID": "v27-01",
+     "kind": "cloze",
+     "options": [
+      "v27-01",
+      "v27-02",
+      "v30-02",
+      "v03-04"
+     ]
+    },
+    {
+     "id": "q27-02",
+     "wordID": "v27-02",
+     "kind": "meaning",
+     "options": [
+      "v27-02",
+      "v27-07",
+      "v27-03",
+      "v27-06"
+     ]
+    },
+    {
+     "id": "q27-03",
+     "wordID": "v27-03",
+     "kind": "cloze",
+     "options": [
+      "v27-03",
+      "v29-07",
+      "v29-10",
+      "v13-06"
+     ]
+    },
+    {
+     "id": "q27-04",
+     "wordID": "v27-04",
+     "kind": "meaning",
+     "options": [
+      "v27-04",
+      "v27-08",
+      "v27-10",
+      "v27-05"
+     ]
+    },
+    {
+     "id": "q27-05",
+     "wordID": "v27-05",
+     "kind": "cloze",
+     "options": [
+      "v27-05",
+      "v30-09",
+      "v29-07",
+      "v01-05"
+     ]
+    },
+    {
+     "id": "q27-06",
+     "wordID": "v27-06",
+     "kind": "meaning",
+     "options": [
+      "v27-06",
+      "v27-09",
+      "v27-07",
+      "v27-04"
+     ]
+    },
+    {
+     "id": "q27-07",
+     "wordID": "v27-07",
+     "kind": "cloze",
+     "options": [
+      "v27-07",
+      "v30-06",
+      "v27-10",
+      "v09-03"
+     ]
+    },
+    {
+     "id": "q27-08",
+     "wordID": "v27-08",
+     "kind": "meaning",
+     "options": [
+      "v27-08",
+      "v27-10",
+      "v27-04",
+      "v27-05"
+     ]
+    },
+    {
+     "id": "q27-09",
+     "wordID": "v27-09",
+     "kind": "cloze",
+     "options": [
+      "v27-09",
+      "v25-01",
+      "v29-07",
+      "v07-06"
+     ]
+    },
+    {
+     "id": "q27-10",
+     "wordID": "v27-10",
+     "kind": "meaning",
+     "options": [
+      "v27-10",
+      "v27-01",
+      "v27-03",
+      "v27-06"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 28,
+   "theme": "Speaking Vocabulary",
+   "themeAr": "مفردات المحادثة",
+   "words": [
+    {
+     "en": "challenging",
+     "ar": "صعب ومحفّز (يشكّل تحديًا)",
+     "pos": "adjective",
+     "example": "Learning to play the piano as an adult is challenging but enjoyable.",
+     "exampleAr": "تعلّم العزف على البيانو في الكبر صعب لكنه ممتع.",
+     "collocations": [
+      "challenging task",
+      "physically challenging",
+      "mentally challenging"
+     ],
+     "id": "v28-01",
+     "day": 28
+    },
+    {
+     "en": "rewarding",
+     "ar": "مجزٍ (ذو مردود معنوي)",
+     "pos": "adjective",
+     "example": "Volunteering at the animal shelter was a rewarding experience for me.",
+     "exampleAr": "كان التطوع في ملجأ الحيوانات تجربة مجزية بالنسبة لي.",
+     "collocations": [
+      "rewarding experience",
+      "rewarding career",
+      "deeply rewarding"
+     ],
+     "id": "v28-02",
+     "day": 28
+    },
+    {
+     "en": "demanding",
+     "ar": "شاقّ (يتطلب جهدًا كبيرًا)",
+     "pos": "adjective",
+     "example": "I have a demanding job that often keeps me at the office until late.",
+     "exampleAr": "لدي عمل شاق يبقيني في المكتب كثيرًا حتى وقت متأخر.",
+     "collocations": [
+      "demanding job",
+      "physically demanding",
+      "demanding schedule"
+     ],
+     "id": "v28-03",
+     "day": 28
+    },
+    {
+     "en": "memorable",
+     "ar": "لا يُنسى",
+     "pos": "adjective",
+     "example": "The trip to the mountains was one of the most memorable days of my life.",
+     "exampleAr": "كانت الرحلة إلى الجبال من أكثر أيام حياتي التي لا تُنسى.",
+     "collocations": [
+      "memorable experience",
+      "truly memorable",
+      "memorable moment"
+     ],
+     "id": "v28-04",
+     "day": 28
+    },
+    {
+     "en": "fascinated by",
+     "ar": "مفتون بـ",
+     "pos": "phrase",
+     "example": "I have always been fascinated by how old buildings were constructed.",
+     "exampleAr": "لطالما كنت مفتونة بكيفية بناء المباني القديمة.",
+     "collocations": [
+      "fascinated by history",
+      "be fascinated by",
+      "completely fascinated by"
+     ],
+     "id": "v28-05",
+     "day": 28
+    },
+    {
+     "en": "passionate about",
+     "ar": "شغوف بـ",
+     "pos": "phrase",
+     "example": "My brother is passionate about photography and takes pictures every weekend.",
+     "exampleAr": "أخي شغوف بالتصوير ويلتقط الصور كل نهاية أسبوع.",
+     "collocations": [
+      "be passionate about",
+      "deeply passionate about",
+      "passionate about music"
+     ],
+     "id": "v28-06",
+     "day": 28
+    },
+    {
+     "en": "tend to",
+     "ar": "يميل إلى (عادةً ما)",
+     "pos": "phrase",
+     "example": "In summer I tend to spend most evenings outdoors with my friends.",
+     "exampleAr": "في الصيف أميل إلى قضاء معظم الأمسيات في الخارج مع أصدقائي.",
+     "collocations": [
+      "tend to + verb",
+      "tend to forget",
+      "tend to be"
+     ],
+     "id": "v28-07",
+     "day": 28
+    },
+    {
+     "en": "make an effort",
+     "ar": "يبذل جهدًا",
+     "pos": "phrase",
+     "example": "I try to make an effort to speak English with my colleagues every day.",
+     "exampleAr": "أحاول أن أبذل جهدًا للتحدث بالإنجليزية مع زملائي كل يوم.",
+     "collocations": [
+      "make an effort to",
+      "make a real effort",
+      "make every effort"
+     ],
+     "id": "v28-08",
+     "day": 28
+    },
+    {
+     "en": "get used to",
+     "ar": "يعتاد على",
+     "pos": "phrase",
+     "example": "It took me a few weeks to get used to the new timetable.",
+     "exampleAr": "استغرقني الأمر بضعة أسابيع لأعتاد على الجدول الجديد.",
+     "collocations": [
+      "get used to + -ing",
+      "quickly get used to",
+      "hard to get used to"
+     ],
+     "id": "v28-09",
+     "day": 28
+    },
+    {
+     "en": "overcome",
+     "ar": "يتغلب على",
+     "pos": "verb",
+     "example": "She worked hard to overcome her fear of speaking in public.",
+     "exampleAr": "عملت بجد للتغلب على خوفها من التحدث أمام الناس.",
+     "collocations": [
+      "overcome difficulties",
+      "overcome a fear",
+      "overcome obstacles"
+     ],
+     "id": "v28-10",
+     "day": 28
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q28-01",
+     "wordID": "v28-01",
+     "kind": "meaning",
+     "options": [
+      "v28-01",
+      "v28-07",
+      "v28-06",
+      "v28-09"
+     ]
+    },
+    {
+     "id": "q28-02",
+     "wordID": "v28-02",
+     "kind": "cloze",
+     "options": [
+      "v28-02",
+      "v29-07",
+      "v30-04",
+      "v12-02"
+     ]
+    },
+    {
+     "id": "q28-03",
+     "wordID": "v28-03",
+     "kind": "meaning",
+     "options": [
+      "v28-03",
+      "v28-09",
+      "v28-06",
+      "v28-05"
+     ]
+    },
+    {
+     "id": "q28-04",
+     "wordID": "v28-04",
+     "kind": "cloze",
+     "options": [
+      "v28-04",
+      "v30-09",
+      "v29-09",
+      "v13-03"
+     ]
+    },
+    {
+     "id": "q28-05",
+     "wordID": "v28-05",
+     "kind": "meaning",
+     "options": [
+      "v28-05",
+      "v28-08",
+      "v28-04",
+      "v28-06"
+     ]
+    },
+    {
+     "id": "q28-06",
+     "wordID": "v28-06",
+     "kind": "cloze",
+     "options": [
+      "v28-06",
+      "v30-04",
+      "v29-02",
+      "v11-06"
+     ]
+    },
+    {
+     "id": "q28-07",
+     "wordID": "v28-07",
+     "kind": "meaning",
+     "options": [
+      "v28-07",
+      "v28-09",
+      "v28-02",
+      "v28-05"
+     ]
+    },
+    {
+     "id": "q28-08",
+     "wordID": "v28-08",
+     "kind": "cloze",
+     "options": [
+      "v28-08",
+      "v25-04",
+      "v25-05",
+      "v12-10"
+     ]
+    },
+    {
+     "id": "q28-09",
+     "wordID": "v28-09",
+     "kind": "meaning",
+     "options": [
+      "v28-09",
+      "v28-10",
+      "v28-08",
+      "v28-04"
+     ]
+    },
+    {
+     "id": "q28-10",
+     "wordID": "v28-10",
+     "kind": "cloze",
+     "options": [
+      "v28-10",
+      "v26-09",
+      "v26-02",
+      "v02-09"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 29,
+   "theme": "Academic Reading",
+   "themeAr": "القراءة الأكاديمية",
+   "words": [
+    {
+     "en": "assumption",
+     "ar": "افتراض",
+     "pos": "noun",
+     "example": "The argument is based on the assumption that all students have internet access.",
+     "exampleAr": "تقوم الحجة على افتراض أن جميع الطلاب لديهم اتصال بالإنترنت.",
+     "collocations": [
+      "make an assumption",
+      "underlying assumption",
+      "based on the assumption"
+     ],
+     "id": "v29-01",
+     "day": 29
+    },
+    {
+     "en": "implication",
+     "ar": "دلالة (تبعة محتملة)",
+     "pos": "noun",
+     "example": "One implication of the study is that schools should start reading lessons earlier.",
+     "exampleAr": "من تبعات الدراسة أن على المدارس بدء دروس القراءة مبكرًا.",
+     "collocations": [
+      "have implications for",
+      "serious implication",
+      "implication of"
+     ],
+     "id": "v29-02",
+     "day": 29
+    },
+    {
+     "en": "interpretation",
+     "ar": "تفسير",
+     "pos": "noun",
+     "example": "The author's interpretation of the data was challenged by other researchers.",
+     "exampleAr": "تحدّى باحثون آخرون تفسير المؤلف للبيانات.",
+     "collocations": [
+      "alternative interpretation",
+      "open to interpretation",
+      "interpretation of the data"
+     ],
+     "id": "v29-03",
+     "day": 29
+    },
+    {
+     "en": "perspective",
+     "ar": "منظور (وجهة نظر)",
+     "pos": "noun",
+     "example": "The article presents the issue from the perspective of small farmers.",
+     "exampleAr": "يعرض المقال القضية من منظور صغار المزارعين.",
+     "collocations": [
+      "from a perspective",
+      "different perspective",
+      "historical perspective"
+     ],
+     "id": "v29-04",
+     "day": 29
+    },
+    {
+     "en": "phenomenon",
+     "ar": "ظاهرة",
+     "pos": "noun",
+     "example": "Remote working is a relatively new phenomenon in many industries.",
+     "exampleAr": "العمل عن بُعد ظاهرة جديدة نسبيًا في كثير من القطاعات.",
+     "collocations": [
+      "natural phenomenon",
+      "social phenomenon",
+      "a global phenomenon"
+     ],
+     "id": "v29-05",
+     "day": 29
+    },
+    {
+     "en": "underlying",
+     "ar": "كامن (خلف الظاهر)",
+     "pos": "adjective",
+     "example": "The report identifies the underlying causes of the housing crisis.",
+     "exampleAr": "يحدد التقرير الأسباب الكامنة وراء أزمة الإسكان.",
+     "collocations": [
+      "underlying cause",
+      "underlying problem",
+      "underlying assumption"
+     ],
+     "id": "v29-06",
+     "day": 29
+    },
+    {
+     "en": "contradict",
+     "ar": "يناقض",
+     "pos": "verb",
+     "example": "The new evidence seems to contradict the earlier theory.",
+     "exampleAr": "تبدو الأدلة الجديدة وكأنها تناقض النظرية السابقة.",
+     "collocations": [
+      "directly contradict",
+      "contradict a claim",
+      "contradict each other"
+     ],
+     "id": "v29-07",
+     "day": 29
+    },
+    {
+     "en": "indicate",
+     "ar": "يشير إلى",
+     "pos": "verb",
+     "example": "Recent figures indicate that unemployment is starting to fall.",
+     "exampleAr": "تشير أرقام حديثة إلى أن البطالة بدأت تنخفض.",
+     "collocations": [
+      "indicate that",
+      "clearly indicate",
+      "data indicate"
+     ],
+     "id": "v29-08",
+     "day": 29
+    },
+    {
+     "en": "distinguish",
+     "ar": "يميّز بين",
+     "pos": "verb",
+     "example": "It is difficult to distinguish between fact and opinion in some news articles.",
+     "exampleAr": "من الصعب التمييز بين الحقيقة والرأي في بعض المقالات الإخبارية.",
+     "collocations": [
+      "distinguish between",
+      "distinguish from",
+      "clearly distinguish"
+     ],
+     "id": "v29-09",
+     "day": 29
+    },
+    {
+     "en": "demonstrate",
+     "ar": "يُثبت (يبرهن)",
+     "pos": "verb",
+     "example": "The experiment aims to demonstrate how plants respond to light.",
+     "exampleAr": "تهدف التجربة إلى إثبات كيفية استجابة النباتات للضوء.",
+     "collocations": [
+      "clearly demonstrate",
+      "demonstrate that",
+      "demonstrate the effectiveness"
+     ],
+     "id": "v29-10",
+     "day": 29
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q29-01",
+     "wordID": "v29-01",
+     "kind": "cloze",
+     "options": [
+      "v29-01",
+      "v29-07",
+      "v30-06",
+      "v02-04"
+     ]
+    },
+    {
+     "id": "q29-02",
+     "wordID": "v29-02",
+     "kind": "meaning",
+     "options": [
+      "v29-02",
+      "v29-06",
+      "v29-05",
+      "v29-07"
+     ]
+    },
+    {
+     "id": "q29-03",
+     "wordID": "v29-03",
+     "kind": "cloze",
+     "options": [
+      "v29-03",
+      "v30-09",
+      "v30-03",
+      "v11-07"
+     ]
+    },
+    {
+     "id": "q29-04",
+     "wordID": "v29-04",
+     "kind": "meaning",
+     "options": [
+      "v29-04",
+      "v29-07",
+      "v29-02",
+      "v29-06"
+     ]
+    },
+    {
+     "id": "q29-05",
+     "wordID": "v29-05",
+     "kind": "cloze",
+     "options": [
+      "v29-05",
+      "v30-06",
+      "v29-09",
+      "v12-10"
+     ]
+    },
+    {
+     "id": "q29-06",
+     "wordID": "v29-06",
+     "kind": "meaning",
+     "options": [
+      "v29-06",
+      "v29-08",
+      "v29-10",
+      "v29-04"
+     ]
+    },
+    {
+     "id": "q29-07",
+     "wordID": "v29-07",
+     "kind": "cloze",
+     "options": [
+      "v29-07",
+      "v30-10",
+      "v27-03",
+      "v24-08"
+     ]
+    },
+    {
+     "id": "q29-08",
+     "wordID": "v29-08",
+     "kind": "meaning",
+     "options": [
+      "v29-08",
+      "v29-07",
+      "v29-04",
+      "v29-06"
+     ]
+    },
+    {
+     "id": "q29-09",
+     "wordID": "v29-09",
+     "kind": "cloze",
+     "options": [
+      "v29-09",
+      "v27-02",
+      "v29-03",
+      "v25-05"
+     ]
+    },
+    {
+     "id": "q29-10",
+     "wordID": "v29-10",
+     "kind": "meaning",
+     "options": [
+      "v29-10",
+      "v29-01",
+      "v29-05",
+      "v29-04"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 30,
+   "theme": "High-Value Academic Vocabulary",
+   "themeAr": "مفردات أكاديمية عالية القيمة",
+   "words": [
+    {
+     "en": "feasible",
+     "ar": "ممكن التنفيذ",
+     "pos": "adjective",
+     "example": "It is not feasible to build a new airport in such a small region.",
+     "exampleAr": "ليس من الممكن بناء مطار جديد في منطقة صغيرة كهذه.",
+     "collocations": [
+      "economically feasible",
+      "feasible solution",
+      "technically feasible"
+     ],
+     "id": "v30-01",
+     "day": 30
+    },
+    {
+     "en": "crucial",
+     "ar": "حاسم (بالغ الأهمية)",
+     "pos": "adjective",
+     "example": "Early diagnosis is crucial for successful cancer treatment.",
+     "exampleAr": "التشخيص المبكر حاسم لنجاح علاج السرطان.",
+     "collocations": [
+      "crucial role",
+      "crucial factor",
+      "absolutely crucial"
+     ],
+     "id": "v30-02",
+     "day": 30
+    },
+    {
+     "en": "enhance",
+     "ar": "يعزّز (يحسّن)",
+     "pos": "verb",
+     "example": "Visual aids can enhance students' understanding of difficult concepts.",
+     "exampleAr": "يمكن للوسائل البصرية أن تعزّز فهم الطلاب للمفاهيم الصعبة.",
+     "collocations": [
+      "enhance performance",
+      "enhance quality",
+      "enhance understanding"
+     ],
+     "id": "v30-03",
+     "day": 30
+    },
+    {
+     "en": "facilitate",
+     "ar": "ييسّر",
+     "pos": "verb",
+     "example": "Online platforms facilitate communication between teachers and parents.",
+     "exampleAr": "تيسّر المنصات الإلكترونية التواصل بين المعلمين وأولياء الأمور.",
+     "collocations": [
+      "facilitate learning",
+      "facilitate communication",
+      "facilitate access"
+     ],
+     "id": "v30-04",
+     "day": 30
+    },
+    {
+     "en": "maintain",
+     "ar": "يحافظ على",
+     "pos": "verb",
+     "example": "Regular exercise helps people maintain a healthy weight.",
+     "exampleAr": "تساعد التمارين المنتظمة الناس على الحفاظ على وزن صحي.",
+     "collocations": [
+      "maintain standards",
+      "maintain a balance",
+      "maintain contact"
+     ],
+     "id": "v30-05",
+     "day": 30
+    },
+    {
+     "en": "establish",
+     "ar": "يؤسس (يُرسي)",
+     "pos": "verb",
+     "example": "The government wants to establish a national fund for scientific research.",
+     "exampleAr": "تريد الحكومة تأسيس صندوق وطني للبحث العلمي.",
+     "collocations": [
+      "establish a relationship",
+      "firmly established",
+      "establish a system"
+     ],
+     "id": "v30-06",
+     "day": 30
+    },
+    {
+     "en": "acknowledge",
+     "ar": "يعترف بـ",
+     "pos": "verb",
+     "example": "Employers should acknowledge the contribution of older workers.",
+     "exampleAr": "ينبغي لأصحاب العمل الاعتراف بمساهمة العمال الأكبر سنًا.",
+     "collocations": [
+      "acknowledge the importance",
+      "acknowledge a problem",
+      "widely acknowledged"
+     ],
+     "id": "v30-07",
+     "day": 30
+    },
+    {
+     "en": "justify",
+     "ar": "يبرّر",
+     "pos": "verb",
+     "example": "Nothing can justify the cost of such a short railway line.",
+     "exampleAr": "لا شيء يبرر تكلفة خط سكة قصير كهذا.",
+     "collocations": [
+      "justify the cost",
+      "hard to justify",
+      "justify a decision"
+     ],
+     "id": "v30-08",
+     "day": 30
+    },
+    {
+     "en": "outweigh",
+     "ar": "تفوق (أهمية أو وزنًا)",
+     "pos": "verb",
+     "example": "For most people, the benefits of vaccination outweigh the risks.",
+     "exampleAr": "بالنسبة لمعظم الناس، تفوق فوائد التطعيم مخاطره.",
+     "collocations": [
+      "benefits outweigh",
+      "outweigh the risks",
+      "outweigh the drawbacks"
+     ],
+     "id": "v30-09",
+     "day": 30
+    },
+    {
+     "en": "long-term consequences",
+     "ar": "عواقب طويلة الأمد",
+     "pos": "noun",
+     "example": "Parents should consider the long-term consequences of giving children too much screen time.",
+     "exampleAr": "ينبغي للوالدين التفكير في العواقب طويلة الأمد لمنح الأطفال وقت شاشة مفرطًا.",
+     "collocations": [
+      "serious long-term consequences",
+      "face long-term consequences",
+      "long-term consequences for"
+     ],
+     "id": "v30-10",
+     "day": 30
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q30-01",
+     "wordID": "v30-01",
+     "kind": "meaning",
+     "options": [
+      "v30-01",
+      "v30-05",
+      "v30-03",
+      "v30-07"
+     ]
+    },
+    {
+     "id": "q30-02",
+     "wordID": "v30-02",
+     "kind": "cloze",
+     "options": [
+      "v30-02",
+      "v30-09",
+      "v30-05",
+      "v01-05"
+     ]
+    },
+    {
+     "id": "q30-03",
+     "wordID": "v30-03",
+     "kind": "meaning",
+     "options": [
+      "v30-03",
+      "v30-07",
+      "v30-06",
+      "v30-09"
+     ]
+    },
+    {
+     "id": "q30-04",
+     "wordID": "v30-04",
+     "kind": "cloze",
+     "options": [
+      "v30-04",
+      "v27-02",
+      "v30-02",
+      "v22-02"
+     ]
+    },
+    {
+     "id": "q30-05",
+     "wordID": "v30-05",
+     "kind": "meaning",
+     "options": [
+      "v30-05",
+      "v30-07",
+      "v30-08",
+      "v30-04"
+     ]
+    },
+    {
+     "id": "q30-06",
+     "wordID": "v30-06",
+     "kind": "cloze",
+     "options": [
+      "v30-06",
+      "v28-03",
+      "v28-01",
+      "v23-02"
+     ]
+    },
+    {
+     "id": "q30-07",
+     "wordID": "v30-07",
+     "kind": "meaning",
+     "options": [
+      "v30-07",
+      "v30-08",
+      "v30-04",
+      "v30-05"
+     ]
+    },
+    {
+     "id": "q30-08",
+     "wordID": "v30-08",
+     "kind": "cloze",
+     "options": [
+      "v30-08",
+      "v30-10",
+      "v30-01",
+      "v24-02"
+     ]
+    },
+    {
+     "id": "q30-09",
+     "wordID": "v30-09",
+     "kind": "meaning",
+     "options": [
+      "v30-09",
+      "v30-08",
+      "v30-02",
+      "v30-05"
+     ]
+    },
+    {
+     "id": "q30-10",
+     "wordID": "v30-10",
+     "kind": "cloze",
+     "options": [
+      "v30-10",
+      "v27-10",
+      "v28-10",
+      "v01-06"
+     ]
+    }
+   ]
+  }
+ ]
+}

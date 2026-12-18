@@ -1,0 +1,110 @@
+## 21|Listening and Bookings|الاستماع والحجوزات
+reservation|حجز|noun|I'd like to make a reservation for a table for four on Friday evening.|أود حجز طاولة لأربعة أشخاص مساء الجمعة.|make a reservation; confirm a reservation; cancel a reservation
+availability|التوفّر|noun|Please check the availability of rooms before you travel.|يُرجى التحقق من توفّر الغرف قبل السفر.|check availability; subject to availability; limited availability
+deposit|عربون (دفعة مقدّمة)|noun|You need to pay a deposit of fifty pounds to secure the room.|عليك دفع عربون قدره خمسون جنيهًا لتأمين الغرفة.|pay a deposit; refundable deposit; security deposit
+refund|استرداد المبلغ|noun|The company offered a full refund because the tour was called off.|عرضت الشركة استرداد المبلغ كاملًا لأن الرحلة أُلغيت.|full refund; request a refund; claim a refund
+cancellation|الإلغاء|noun|A cancellation fee applies if you change your plans within 48 hours.|تُطبَّق رسوم إلغاء إذا غيّرت خططك خلال 48 ساعة.|cancellation fee; free cancellation; late cancellation
+confirmation|التأكيد|noun|You will receive an email confirmation within a few minutes.|ستتلقى رسالة تأكيد بالبريد الإلكتروني خلال دقائق.|email confirmation; written confirmation; booking confirmation
+registration|التسجيل في دورة أو نادٍ|noun|Registration for the evening course closes on the first of March.|يُغلق التسجيل في الدورة المسائية في الأول من مارس.|online registration; registration form; registration fee
+membership|العضوية|noun|Annual membership gives you free entry to all the museum's exhibitions.|تمنحك العضوية السنوية دخولًا مجانيًا إلى جميع معارض المتحف.|annual membership; membership card; membership fee
+complimentary|مجاني (هدية من المكان)|adjective|Guests receive a complimentary breakfast every morning.|يحصل النزلاء على إفطار مجاني كل صباح.|complimentary breakfast; complimentary ticket; complimentary drink
+additional charge|رسوم إضافية|noun|There is an additional charge for using the swimming pool.|هناك رسوم إضافية لاستخدام المسبح.|pay an additional charge; without additional charge; additional charge applies
+## 22|Cities and Housing|المدن والإسكان
+affordable|بسعر مناسب (في المتناول)|adjective|Affordable housing is scarce in most big cities.|السكن بأسعار مناسبة نادر في معظم المدن الكبرى.|affordable housing; affordable price; make affordable
+residential|سكني|adjective|The council has banned factories from residential areas.|منع المجلس المصانع من المناطق السكنية.|residential area; residential street; residential property
+suburb|ضاحية|noun|Many families moved to a quiet suburb to find larger homes.|انتقلت أسر كثيرة إلى ضاحية هادئة للحصول على منازل أكبر.|quiet suburb; suburb of; outer suburb
+overcrowding|الاكتظاظ السكاني|noun|Overcrowding in cities leads to higher stress and poorer health.|يؤدي الاكتظاظ في المدن إلى توتر أعلى وصحة أسوأ.|severe overcrowding; reduce overcrowding; prison overcrowding
+housing shortage|أزمة نقص المساكن|noun|A housing shortage has pushed rents beyond what young people can pay.|دفع نقص المساكن الإيجارات إلى ما يفوق قدرة الشباب على الدفع.|tackle the housing shortage; severe housing shortage; cause a housing shortage
+facilities|المرافق|noun|The new estate has excellent sports facilities and a library.|يضم الحي الجديد مرافق رياضية ممتازة ومكتبة.|sports facilities; public facilities; leisure facilities
+neighbourhood|الحي السكني|noun|She grew up in a friendly neighbourhood where everyone knew each other.|نشأت في حي ودود يعرف فيه الجميع بعضهم.|local neighbourhood; safe neighbourhood; quiet neighbourhood
+skyscraper|ناطحة سحاب|noun|A new skyscraper will dominate the skyline of the business district.|ستهيمن ناطحة سحاب جديدة على أفق حي الأعمال.|build a skyscraper; tall skyscraper; skyscraper office
+renovation|ترميم (تجديد المباني)|noun|The renovation of the old market took almost three years.|استغرق ترميم السوق القديم قرابة ثلاث سنوات.|major renovation; renovation work; home renovation
+urban planning|التخطيط العمراني|noun|Good urban planning can reduce traffic and protect green spaces.|يمكن للتخطيط العمراني الجيد أن يقلل الازدحام ويحمي المساحات الخضراء.|effective urban planning; urban planning policy; urban planning department
+## 23|Artificial Intelligence|الذكاء الاصطناعي
+algorithm|خوارزمية|noun|Social media platforms use an algorithm to decide which posts to show.|تستخدم منصات التواصل خوارزمية لتقرر أي المنشورات تعرض.|complex algorithm; search algorithm; design an algorithm
+artificial intelligence|الذكاء الاصطناعي|noun|Artificial intelligence is already used to detect diseases in medical scans.|يُستخدم الذكاء الاصطناعي بالفعل لاكتشاف الأمراض في الفحوص الطبية.|develop artificial intelligence; use artificial intelligence; artificial intelligence system
+machine learning|تعلّم الآلة|noun|Machine learning allows computers to improve from experience without being reprogrammed.|يتيح تعلّم الآلة للحواسيب أن تتحسن بالخبرة دون إعادة برمجة.|machine learning model; machine learning techniques; use machine learning
+data privacy|خصوصية البيانات|noun|New laws were introduced to strengthen data privacy for online customers.|سُنّت قوانين جديدة لتعزيز خصوصية البيانات للعملاء عبر الإنترنت.|protect data privacy; data privacy laws; data privacy concerns
+ethical concerns|مخاوف أخلاقية|noun|Facial recognition raises serious ethical concerns about consent.|يثير التعرف على الوجوه مخاوف أخلاقية جدية بشأن الموافقة.|raise ethical concerns; serious ethical concerns; address ethical concerns
+bias|تحيّز|noun|Researchers found bias in the software, which favoured male applicants.|وجد الباحثون تحيزًا في البرنامج الذي فضّل المتقدمين الذكور.|racial bias; algorithmic bias; reduce bias
+accuracy|الدقة|noun|The accuracy of voice recognition has improved greatly in recent years.|تحسنت دقة التعرف على الصوت كثيرًا في السنوات الأخيرة.|high accuracy; improve accuracy; accuracy of the results
+human interaction|التفاعل البشري|noun|Some people worry that robots will replace human interaction in care homes.|يقلق بعض الناس من أن تحل الروبوتات محل التفاعل البشري في دور الرعاية.|reduce human interaction; lack of human interaction; face-to-face human interaction
+technological advancement|التقدّم التقني|noun|Technological advancement has made medical treatment faster and safer.|جعل التقدم التقني العلاج الطبي أسرع وأكثر أمانًا.|rapid technological advancement; benefit from technological advancement; technological advancement in medicine
+decision-making|اتخاذ القرار|noun|Managers use data analysis to support their decision-making.|يستخدم المديرون تحليل البيانات لدعم اتخاذ قراراتهم.|decision-making process; improve decision-making; decision-making skills
+## 24|Globalisation|العولمة
+international trade|التجارة الدولية|noun|International trade allows countries to specialise in what they produce best.|تتيح التجارة الدولية للدول التخصص فيما تنتجه بأفضل شكل.|boost international trade; international trade agreement; expand international trade
+global economy|الاقتصاد العالمي|noun|The pandemic had a severe impact on the global economy.|كان للجائحة أثر شديد في الاقتصاد العالمي.|strengthen the global economy; part of the global economy; impact on the global economy
+multinational|متعدد الجنسيات|noun / adjective|Large multinational companies often move production to countries with lower wages.|تنقل الشركات الكبرى المتعددة الجنسيات الإنتاج غالبًا إلى بلدان ذات أجور أقل.|multinational company; multinational corporation; multinational firm
+outsourcing|التعهيد (إسناد العمل لجهة خارجية)|noun|Outsourcing customer service has cut costs but upset some customers.|خفّض التعهيد في خدمة العملاء التكاليف لكنه أزعج بعض العملاء.|outsourcing jobs; reduce costs through outsourcing; call centre outsourcing
+competitiveness|القدرة التنافسية|noun|Better training can improve the competitiveness of local firms.|يمكن للتدريب الأفضل أن يحسّن القدرة التنافسية للشركات المحلية.|global competitiveness; improve competitiveness; economic competitiveness
+cultural diversity|التنوع الثقافي|noun|Cultural diversity enriches the art, food and music of a city.|يُثري التنوع الثقافي فنون المدينة وطعامها وموسيقاها.|promote cultural diversity; celebrate cultural diversity; cultural diversity in schools
+cooperation|التعاون|noun|International cooperation is needed to deal with climate change.|يلزم تعاون دولي لمواجهة تغيّر المناخ.|close cooperation; international cooperation; in cooperation with
+interdependence|الاعتماد المتبادل|noun|The interdependence of economies means a crisis in one country affects others.|يعني الاعتماد المتبادل بين الاقتصادات أن أزمة في بلد تؤثر في غيره.|economic interdependence; growing interdependence; global interdependence
+export|يصدّر|verb / noun|The country plans to export more of its oil to Asia.|تخطط البلاد لتصدير مزيد من نفطها إلى آسيا.|export goods; export to; major export
+import|يستورد|verb / noun|Many nations have to import food because they cannot grow enough.|تضطر دول كثيرة إلى استيراد الغذاء لأنها لا تنتج ما يكفي.|import goods; import from; imports and exports
+## 25|Crime and Law|الجريمة والقانون
+offender|الجاني (المخالف للقانون)|noun|A first-time offender should receive support rather than a long sentence.|ينبغي أن يحصل الجاني لأول مرة على دعم بدل حكم طويل.|young offender; repeat offender; first-time offender
+punishment|العقوبة|noun|Harsh punishment does not always stop people from breaking the law.|العقوبة القاسية لا توقف الناس دائمًا عن مخالفة القانون.|severe punishment; capital punishment; corporal punishment
+rehabilitation|إعادة التأهيل|noun|Rehabilitation programmes teach prisoners skills they can use after release.|تعلّم برامج إعادة التأهيل السجناء مهارات يستخدمونها بعد الإفراج.|prisoner rehabilitation; focus on rehabilitation; rehabilitation programme
+imprisonment|السجن (الحبس)|noun|Imprisonment is not always the best response to minor crimes.|السجن ليس دائمًا أفضل رد على الجرائم الصغيرة.|life imprisonment; sentenced to imprisonment; imprisonment for
+deterrent|رادع|noun|Long prison sentences may act as a deterrent to potential criminals.|قد تكون أحكام السجن الطويلة رادعًا للمجرمين المحتملين.|act as a deterrent; effective deterrent; powerful deterrent
+victim|الضحية|noun|Every victim of crime should receive support from the state.|ينبغي أن يحصل كل ضحية جريمة على دعم من الدولة.|crime victim; victim of crime; victim support
+commit a crime|يرتكب جريمة|phrase|People who commit a crime should be required to repair the harm they caused.|ينبغي إلزام من يرتكبون جريمة بإصلاح الضرر الذي تسببوا فيه.|commit a serious crime; commit a crime again; likely to commit a crime
+criminal justice|العدالة الجنائية|noun|The criminal justice system must treat all citizens equally.|يجب أن يعامل نظام العدالة الجنائية جميع المواطنين بالتساوي.|criminal justice system; reform criminal justice; criminal justice policy
+law enforcement|إنفاذ القانون|noun|Law enforcement agencies use cameras to track stolen vehicles.|تستخدم أجهزة إنفاذ القانون الكاميرات لتتبع المركبات المسروقة.|law enforcement agency; law enforcement officer; local law enforcement
+reoffending|معاودة ارتكاب الجريمة|noun|Education in prison reduces reoffending after release.|يقلل التعليم في السجن معاودة ارتكاب الجريمة بعد الإفراج.|reduce reoffending; reoffending rate; high reoffending
+## 26|Resources and Energy|الموارد والطاقة
+fossil fuels|الوقود الأحفوري|noun|Burning fossil fuels is the main cause of global warming.|حرق الوقود الأحفوري هو السبب الرئيسي للاحتباس الحراري.|burn fossil fuels; rely on fossil fuels; reduce dependence on fossil fuels
+solar power|الطاقة الشمسية|noun|Solar power is increasingly popular in sunny countries.|تزداد شعبية الطاقة الشمسية في البلدان المشمسة.|generate solar power; solar power plant; harness solar power
+wind energy|طاقة الرياح|noun|Wind energy now supplies a large share of electricity in Denmark.|تزوّد طاقة الرياح الآن حصة كبيرة من الكهرباء في الدنمارك.|harness wind energy; offshore wind energy; wind energy farm
+consumption|الاستهلاك|noun|Energy consumption rises sharply in winter.|يرتفع استهلاك الطاقة بشدة في الشتاء.|energy consumption; reduce consumption; per capita consumption
+shortage|النقص|noun|A shortage of clean water affects millions of people worldwide.|يؤثر نقص المياه النظيفة في ملايين البشر حول العالم.|severe shortage; food shortage; water shortage
+alternative|بديل|noun / adjective|Electric buses are a clean alternative to diesel buses.|الحافلات الكهربائية بديل نظيف للحافلات العاملة بالديزل.|viable alternative; alternative energy; alternative source
+recycling|إعادة التدوير|noun|Recycling paper saves trees and reduces waste.|إعادة تدوير الورق توفّر الأشجار وتقلل النفايات.|recycling programme; recycling rate; promote recycling
+waste management|إدارة النفايات|noun|Poor waste management leads to polluted streets and rivers.|تؤدي إدارة النفايات السيئة إلى شوارع وأنهار ملوّثة.|effective waste management; waste management system; improve waste management
+natural resources|الموارد الطبيعية|noun|Countries rich in natural resources do not always become wealthy.|الدول الغنية بالموارد الطبيعية لا تصبح دائمًا ثرية.|exploit natural resources; protect natural resources; depletion of natural resources
+energy-efficient|موفّر للطاقة|adjective|Energy-efficient appliances can cut household bills significantly.|يمكن للأجهزة الموفّرة للطاقة أن تخفض فواتير المنازل بشكل كبير.|energy-efficient appliances; energy-efficient homes; energy-efficient lighting
+## 27|Listening and Directions|الاستماع والاتجاهات
+opposite|مقابل|preposition / adjective|The bank is opposite the post office, next to the bakery.|البنك مقابل مكتب البريد وبجوار المخبز.|directly opposite; opposite side; on the opposite side of
+intersection|تقاطع الطرق|noun|Turn left at the next intersection and the museum is on your right.|انعطف يسارًا عند التقاطع التالي وسيكون المتحف على يمينك.|busy intersection; at the intersection; major intersection
+entrance|المدخل|noun|The main entrance is on the north side of the building.|المدخل الرئيسي في الجهة الشمالية من المبنى.|main entrance; entrance hall; at the entrance
+reception|مكتب الاستقبال|noun|Please collect your visitor badge from reception on arrival.|يُرجى استلام بطاقة الزائر من الاستقبال عند الوصول.|reception desk; front reception; at reception
+corridor|الممر|noun|The classrooms are along the corridor to the left of the library.|الفصول الدراسية على امتداد الممر إلى يسار المكتبة.|long corridor; along the corridor; corridor leading to
+staircase|الدرج|noun|Take the staircase at the end of the hall up to the second floor.|اصعد الدرج في نهاية القاعة إلى الطابق الثاني.|main staircase; spiral staircase; up the staircase
+roundabout|الدوّار|noun|At the roundabout, take the second exit towards the station.|عند الدوّار، خذ المخرج الثاني باتجاه المحطة.|at the roundabout; roundabout exit; take the roundabout
+pedestrian crossing|معبر المشاة|noun|The school is just past the pedestrian crossing on Elm Road.|المدرسة بعد معبر المشاة مباشرة في شارع إلم.|use the pedestrian crossing; at the pedestrian crossing; cross at a pedestrian crossing
+beyond|بعد (خلف)|preposition|The car park is just beyond the library, on the right.|موقف السيارات بعد المكتبة مباشرة على اليمين.|just beyond; beyond the; go beyond
+approximately|تقريبًا|adverb|The walk to the station takes approximately ten minutes.|يستغرق المشي إلى المحطة نحو عشر دقائق.|approximately ten minutes; approximately half; costs approximately
+## 28|Speaking Vocabulary|مفردات المحادثة
+challenging|صعب ومحفّز (يشكّل تحديًا)|adjective|Learning to play the piano as an adult is challenging but enjoyable.|تعلّم العزف على البيانو في الكبر صعب لكنه ممتع.|challenging task; physically challenging; mentally challenging
+rewarding|مجزٍ (ذو مردود معنوي)|adjective|Volunteering at the animal shelter was a rewarding experience for me.|كان التطوع في ملجأ الحيوانات تجربة مجزية بالنسبة لي.|rewarding experience; rewarding career; deeply rewarding
+demanding|شاقّ (يتطلب جهدًا كبيرًا)|adjective|I have a demanding job that often keeps me at the office until late.|لدي عمل شاق يبقيني في المكتب كثيرًا حتى وقت متأخر.|demanding job; physically demanding; demanding schedule
+memorable|لا يُنسى|adjective|The trip to the mountains was one of the most memorable days of my life.|كانت الرحلة إلى الجبال من أكثر أيام حياتي التي لا تُنسى.|memorable experience; truly memorable; memorable moment
+fascinated by|مفتون بـ|phrase|I have always been fascinated by how old buildings were constructed.|لطالما كنت مفتونة بكيفية بناء المباني القديمة.|fascinated by history; be fascinated by; completely fascinated by
+passionate about|شغوف بـ|phrase|My brother is passionate about photography and takes pictures every weekend.|أخي شغوف بالتصوير ويلتقط الصور كل نهاية أسبوع.|be passionate about; deeply passionate about; passionate about music
+tend to|يميل إلى (عادةً ما)|phrase|In summer I tend to spend most evenings outdoors with my friends.|في الصيف أميل إلى قضاء معظم الأمسيات في الخارج مع أصدقائي.|tend to + verb; tend to forget; tend to be
+make an effort|يبذل جهدًا|phrase|I try to make an effort to speak English with my colleagues every day.|أحاول أن أبذل جهدًا للتحدث بالإنجليزية مع زملائي كل يوم.|make an effort to; make a real effort; make every effort
+get used to|يعتاد على|phrase|It took me a few weeks to get used to the new timetable.|استغرقني الأمر بضعة أسابيع لأعتاد على الجدول الجديد.|get used to + -ing; quickly get used to; hard to get used to
+overcome|يتغلب على|verb|She worked hard to overcome her fear of speaking in public.|عملت بجد للتغلب على خوفها من التحدث أمام الناس.|overcome difficulties; overcome a fear; overcome obstacles
+## 29|Academic Reading|القراءة الأكاديمية
+assumption|افتراض|noun|The argument is based on the assumption that all students have internet access.|تقوم الحجة على افتراض أن جميع الطلاب لديهم اتصال بالإنترنت.|make an assumption; underlying assumption; based on the assumption
+implication|دلالة (تبعة محتملة)|noun|One implication of the study is that schools should start reading lessons earlier.|من تبعات الدراسة أن على المدارس بدء دروس القراءة مبكرًا.|have implications for; serious implication; implication of
+interpretation|تفسير|noun|The author's interpretation of the data was challenged by other researchers.|تحدّى باحثون آخرون تفسير المؤلف للبيانات.|alternative interpretation; open to interpretation; interpretation of the data
+perspective|منظور (وجهة نظر)|noun|The article presents the issue from the perspective of small farmers.|يعرض المقال القضية من منظور صغار المزارعين.|from a perspective; different perspective; historical perspective
+phenomenon|ظاهرة|noun|Remote working is a relatively new phenomenon in many industries.|العمل عن بُعد ظاهرة جديدة نسبيًا في كثير من القطاعات.|natural phenomenon; social phenomenon; a global phenomenon
+underlying|كامن (خلف الظاهر)|adjective|The report identifies the underlying causes of the housing crisis.|يحدد التقرير الأسباب الكامنة وراء أزمة الإسكان.|underlying cause; underlying problem; underlying assumption
+contradict|يناقض|verb|The new evidence seems to contradict the earlier theory.|تبدو الأدلة الجديدة وكأنها تناقض النظرية السابقة.|directly contradict; contradict a claim; contradict each other
+indicate|يشير إلى|verb|Recent figures indicate that unemployment is starting to fall.|تشير أرقام حديثة إلى أن البطالة بدأت تنخفض.|indicate that; clearly indicate; data indicate
+distinguish|يميّز بين|verb|It is difficult to distinguish between fact and opinion in some news articles.|من الصعب التمييز بين الحقيقة والرأي في بعض المقالات الإخبارية.|distinguish between; distinguish from; clearly distinguish
+demonstrate|يُثبت (يبرهن)|verb|The experiment aims to demonstrate how plants respond to light.|تهدف التجربة إلى إثبات كيفية استجابة النباتات للضوء.|clearly demonstrate; demonstrate that; demonstrate the effectiveness
+## 30|High-Value Academic Vocabulary|مفردات أكاديمية عالية القيمة
+feasible|ممكن التنفيذ|adjective|It is not feasible to build a new airport in such a small region.|ليس من الممكن بناء مطار جديد في منطقة صغيرة كهذه.|economically feasible; feasible solution; technically feasible
+crucial|حاسم (بالغ الأهمية)|adjective|Early diagnosis is crucial for successful cancer treatment.|التشخيص المبكر حاسم لنجاح علاج السرطان.|crucial role; crucial factor; absolutely crucial
+enhance|يعزّز (يحسّن)|verb|Visual aids can enhance students' understanding of difficult concepts.|يمكن للوسائل البصرية أن تعزّز فهم الطلاب للمفاهيم الصعبة.|enhance performance; enhance quality; enhance understanding
+facilitate|ييسّر|verb|Online platforms facilitate communication between teachers and parents.|تيسّر المنصات الإلكترونية التواصل بين المعلمين وأولياء الأمور.|facilitate learning; facilitate communication; facilitate access
+maintain|يحافظ على|verb|Regular exercise helps people maintain a healthy weight.|تساعد التمارين المنتظمة الناس على الحفاظ على وزن صحي.|maintain standards; maintain a balance; maintain contact
+establish|يؤسس (يُرسي)|verb|The government wants to establish a national fund for scientific research.|تريد الحكومة تأسيس صندوق وطني للبحث العلمي.|establish a relationship; firmly established; establish a system
+acknowledge|يعترف بـ|verb|Employers should acknowledge the contribution of older workers.|ينبغي لأصحاب العمل الاعتراف بمساهمة العمال الأكبر سنًا.|acknowledge the importance; acknowledge a problem; widely acknowledged
+justify|يبرّر|verb|Nothing can justify the cost of such a short railway line.|لا شيء يبرر تكلفة خط سكة قصير كهذا.|justify the cost; hard to justify; justify a decision
+outweigh|تفوق (أهمية أو وزنًا)|verb|For most people, the benefits of vaccination outweigh the risks.|بالنسبة لمعظم الناس، تفوق فوائد التطعيم مخاطره.|benefits outweigh; outweigh the risks; outweigh the drawbacks
+long-term consequences|عواقب طويلة الأمد|noun|Parents should consider the long-term consequences of giving children too much screen time.|ينبغي للوالدين التفكير في العواقب طويلة الأمد لمنح الأطفال وقت شاشة مفرطًا.|serious long-term consequences; face long-term consequences; long-term consequences for

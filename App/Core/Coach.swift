@@ -137,3 +137,22 @@ struct Coach {
         return s
     }
 }
+
+// MARK: - «صحّح جملي مع ChatGPT» (المفردات)
+
+extension Coach {
+    /// رسالة جاهزة تضم الكلمات العشر وجمل المستخدمة. لا تتضمن أي ملاحظات خاصة أخرى.
+    static func vocabCorrectionRequest(day: Int, theme: String, words: [VocabWord], sentences: [String: String]) -> String {
+        var lines: [String] = []
+        lines.append("أنا عهد، أستعد لاختبار IELTS Academic وهدفي Band 6.5–7. هذه مفردات اليوم (الجلسة \(day) — \(theme)) والجمل التي كتبتُها بنفسي بها.")
+        lines.append("صحّح كل جملة بهذا الترتيب: 1) القواعد 2) صحة استخدام الكلمة وما يصاحبها من collocations 3) المفردات الأدق إن وُجدت 4) صياغة أطبع وأفضل بمستوى 6.5–7. اشرح الخطأ باختصار بالعربية وأبقِ الأمثلة بالإنجليزية. للكلمات التي لم أكتب لها جملة أعطني مثالًا نموذجيًا واحدًا. لا تغيّر معنى جملتي إلا عند الضرورة.")
+        var n = 0
+        for w in words {
+            n += 1
+            let s = (sentences[w.id] ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+            lines.append("\(n). \(w.en) (\(w.ar))\n   جملتي: \(s.isEmpty ? "— لم أكتب جملة" : s)")
+        }
+        lines.append("في النهاية لخّص أكثر خطأين تكرّرا في جملي، وأعطني تمرينًا قصيرًا واحدًا عليهما.")
+        return lines.joined(separator: "\n\n")
+    }
+}

@@ -451,7 +451,7 @@ struct Engine {
     func drillSuggestion(_ p: AppProgress) -> DrillSuggestion? {
         struct Key: Hashable { let skill: Skill; let reason: ErrorReason }
         var groups: [Key: Set<String>] = [:]
-        for e in p.errors where e.status == .open && !e.guessedCorrect {
+        for e in p.errors where e.status == .open && !e.guessedCorrect && e.vocabWordID == nil {
             let q = e.questionNumber.trimmingCharacters(in: .whitespaces)
             let qid = "\(e.taskID)#\(q.isEmpty ? e.id.uuidString : q)"
             groups[Key(skill: basicSkill(e.skill), reason: e.reason), default: []].insert(qid)
@@ -471,7 +471,7 @@ struct Engine {
 
     /// تأكيد أن التدريب تم: تُعالَج أخطاء السبب وتُجدول إعادة الاختبار بعد جلستين.
     func markTreated(skill: Skill, reason: ErrorReason, day: Int, now: Date, _ p: inout AppProgress) {
-        for i in p.errors.indices where p.errors[i].status == .open && !p.errors[i].guessedCorrect
+        for i in p.errors.indices where p.errors[i].status == .open && !p.errors[i].guessedCorrect && p.errors[i].vocabWordID == nil
             && basicSkill(p.errors[i].skill) == skill && p.errors[i].reason == reason {
             p.errors[i].treatedAtDay = day
             p.errors[i].treatedDate = now

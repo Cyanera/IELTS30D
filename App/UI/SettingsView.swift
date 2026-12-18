@@ -75,7 +75,7 @@ struct SettingsView: View {
         return Section {
             Button { exportBackup() } label: { Label("صدّري نسخة احتياطية (JSON)", systemImage: "square.and.arrow.up") }.frame(minHeight: 44)
             Button { importing = true } label: { Label("استرجعي من نسخة", systemImage: "square.and.arrow.down") }.frame(minHeight: 44)
-            Text("الحالي: \(ar(v.tasksDone)) مهمة مكتملة · \(ar(v.attempts)) محاولة · \(ar(v.errors)) خطأ · \(ar(v.notes)) ملاحظة").font(.caption).foregroundStyle(.secondary)
+            Text("الحالي: \(ar(v.tasksDone)) مهمة مكتملة · \(ar(v.attempts)) محاولة · \(ar(v.errors)) خطأ · \(ar(v.notes)) ملاحظة · \(ar(v.vocabWordsStudied)) كلمة مدروسة").font(.caption).foregroundStyle(.secondary)
         } header: { Text("النسخ الاحتياطي") } footer: {
             Text("النسخة ملف نصي بإصدار، تحفظينه في Files أو iCloud Drive. التسجيلات الصوتية محلية على الجهاز وخارج النسخة النصية. قبل أي استبدال نحفظ نسخة من بياناتك الحالية.")
         }

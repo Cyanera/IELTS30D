@@ -3,7 +3,7 @@
 import hashlib, os, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-BUNDLE_ID = os.environ.get("BUNDLE_ID", "com.ahad.ielts30")
+BUNDLE_ID = os.environ.get("BUNDLE_ID", "ahad.ielts30")
 MIC = "يُستخدم الميكروفون فقط لتسجيل إجاباتك في تدريب المحادثة وحفظها على جهازك. لا يُرفع الصوت إلى أي مكان."
 
 def oid(name):
@@ -37,6 +37,9 @@ refs["App/IELTS30DApp.swift"] = fileref("App/IELTS30DApp.swift", "sourcecode.swi
 for f in core: refs["App/Core/" + f] = fileref("App/Core/" + f, "sourcecode.swift")
 for f in ui: refs["App/UI/" + f] = fileref("App/UI/" + f, "sourcecode.swift")
 refs["App/Resources/Plan.json"] = fileref("App/Resources/Plan.json", "text.json")
+refs["App/Resources/Vocabulary.json"] = fileref("App/Resources/Vocabulary.json", "text.json")
+fonts = [f for f in sorted(os.listdir(os.path.join(ROOT, "App/Resources"))) if f.lower().endswith((".otf", ".ttf"))]  # خط «ثمانية» إن وُضع هنا
+for f in fonts: refs["App/Resources/" + f] = fileref("App/Resources/" + f, "file")
 refs["App/Assets.xcassets"] = fileref("App/Assets.xcassets", "folder.assetcatalog")
 for f in unit: refs["Tests/CoreTests/" + f] = fileref("Tests/CoreTests/" + f, "sourcecode.swift")
 for f in uitests: refs["Tests/UITests/" + f] = fileref("Tests/UITests/" + f, "sourcecode.swift")
@@ -53,7 +56,7 @@ def buildfile(key, tag):
     return i
 
 app_src = [buildfile(k, "Sources") for k in refs if k.endswith(".swift") and k.startswith("App/")]
-app_res = [buildfile("App/Resources/Plan.json", "Resources"), buildfile("App/Assets.xcassets", "Resources")]
+app_res = [buildfile("App/Resources/Plan.json", "Resources"), buildfile("App/Resources/Vocabulary.json", "Resources"), buildfile("App/Assets.xcassets", "Resources")] + [buildfile("App/Resources/" + f, "Resources") for f in fonts]
 unit_src = [buildfile(k, "UnitSources") for k in refs if k.startswith("Tests/CoreTests/")]
 ui_src = [buildfile(k, "UISources") for k in refs if k.startswith("Tests/UITests/")]
 
@@ -66,7 +69,7 @@ def group(name, children, path=None, comment=None):
 
 g_core = group("Core", [refs["App/Core/" + f] for f in core], "Core")
 g_ui = group("UI", [refs["App/UI/" + f] for f in ui], "UI")
-g_res = group("Resources", [refs["App/Resources/Plan.json"]], "Resources")
+g_res = group("Resources", [refs["App/Resources/Plan.json"], refs["App/Resources/Vocabulary.json"]] + [refs["App/Resources/" + f] for f in fonts], "Resources")
 g_app = group("App", [refs["App/IELTS30DApp.swift"], g_core, g_ui, g_res, refs["App/Assets.xcassets"]], "App")
 g_unit = group("CoreTests", [refs["Tests/CoreTests/" + f] for f in unit], "CoreTests")
 g_uit = group("UITests", [refs["Tests/UITests/" + f] for f in uitests], "UITests")

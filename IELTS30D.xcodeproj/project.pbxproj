@@ -15,17 +15,21 @@
 		2AC94F277DE6C71D7CD1B8D7 /* TaskCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63184405A513F571D4BBCBFB;};
 		3E5DD96D9BF74B76670AC425 /* TestSupport.swift in UnitSources */ = {isa = PBXBuildFile; fileRef = 0D5735AEACC83307410B74D4;};
 		3F6A0B2E035EEAC607D49196 /* TaskWorkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5100D93862FF4ABB3DFB4A37;};
+		4261EAA369291EBD99601178 /* VocabModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA533FCDE5E4733AFEF2427A;};
 		464E96330CCBC6118323A6A2 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 939CB5B6435B76CF6961AE9D;};
 		477437C45CF5769063F5A5C0 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6F4E3FA3001C3130C81EDB6;};
 		5DD1273376367DA317DA97AA /* Engine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 772D5EA128A876777BA214E7;};
+		77D806886C19FBDC4FACAEF3 /* VocabTests.swift in UnitSources */ = {isa = PBXBuildFile; fileRef = 51CCCD50D86ECDFCB3EA8638;};
 		7F1498D694397322D73C1D8D /* ReviewTests.swift in UnitSources */ = {isa = PBXBuildFile; fileRef = 75DB2A7C526B6984985E5498;};
 		7FF05B92308D68EECEAD7034 /* EngineTests.swift in UnitSources */ = {isa = PBXBuildFile; fileRef = 6A7947A52A46DC454D6C7707;};
 		88C269B9FD7BE0A7AB509FD2 /* ProgressModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD167E129BC1CA65119A89A1;};
 		8B47396CC547ADA54A9CD382 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3881610418FCFB81E0E7385;};
+		938F8351101A7A620BD40484 /* VocabEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FE9E8C75274A3F642609082;};
 		97B1DA2EFD1123DE662F2E2C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FDECC11457E3AD04FF70A02D;};
 		9DC568E38E1834C30630D2C6 /* Plan.json in Resources */ = {isa = PBXBuildFile; fileRef = 3D4F7DF6B95D84CE85F8FFB1;};
 		A09643AADD95FAAEA582B6EF /* ScoringTests.swift in UnitSources */ = {isa = PBXBuildFile; fileRef = 6D223A73A91CD979A3C1D313;};
 		A9AA51322EC7F56DC521D046 /* IELTS30DUITests.swift in UISources */ = {isa = PBXBuildFile; fileRef = 38064C4280277B4930CCA24C;};
+		BA5B1705FFA71D743FCE04A3 /* VocabViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D6F5BD8B5FDB9C75001A1DD;};
 		CE0587B542EE180131394AE3 /* AttemptForms.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5657EECEF87483D877E16440;};
 		D2072F5EF34E67A52160E38A /* Coach.swift in Sources */ = {isa = PBXBuildFile; fileRef = 003267FE789A68795C000D17;};
 		D241126366B664860DF1F366 /* IELTS30DApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 275369B52A27B7DFB37BD83A;};
@@ -33,7 +37,9 @@
 		DD61E4FA7045565BF5C726AC /* Scoring.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A459E02F7F64A81EC1CE329;};
 		E27A740CB431FA2D20214A5A /* SpeakingSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = E83C8FE9A5DA484872AFB7EF;};
 		E6AA69FA8BF5496CFB26269C /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 456C9E41569DA2B0682322FC;};
+		E9D02DD66A591DD5E53E8813 /* Vocabulary.json in Resources */ = {isa = PBXBuildFile; fileRef = A12334859C03C5DC1629D2E6;};
 		EA118CBC9E749FF7B4A9F18A /* LogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC76AFC797317D73C97C29B6;};
+		F2673DA3F102A7DEAACE8352 /* VocabSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAEED5AFBFED357AEDC0DBFC;};
 		F6E679793D0E913E5B224082 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C83ADCF926060F033780D664;};
 		FD8CFA42308FB289D9D07C0C /* CoachSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5698F5576A6AB2E4C93C213B;};
 		FE9FB5F7604DE6A1DA5E94E1 /* PlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD41205E9BC6284B0022FC24;};
@@ -56,8 +62,10 @@
 		48ECF51FBB3B9BDD17D0D8C6 /* PlanTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlanTests.swift"; sourceTree = "<group>";};
 		4EDC382CB16E1F6CC2C5ED3B /* IELTS30DTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IELTS30DTests.xctest; sourceTree = BUILT_PRODUCTS_DIR;};
 		5100D93862FF4ABB3DFB4A37 /* TaskWorkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TaskWorkView.swift"; sourceTree = "<group>";};
+		51CCCD50D86ECDFCB3EA8638 /* VocabTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VocabTests.swift"; sourceTree = "<group>";};
 		5657EECEF87483D877E16440 /* AttemptForms.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AttemptForms.swift"; sourceTree = "<group>";};
 		5698F5576A6AB2E4C93C213B /* CoachSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CoachSheet.swift"; sourceTree = "<group>";};
+		5D6F5BD8B5FDB9C75001A1DD /* VocabViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VocabViews.swift"; sourceTree = "<group>";};
 		63184405A513F571D4BBCBFB /* TaskCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TaskCard.swift"; sourceTree = "<group>";};
 		6A7947A52A46DC454D6C7707 /* EngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EngineTests.swift"; sourceTree = "<group>";};
 		6D223A73A91CD979A3C1D313 /* ScoringTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScoringTests.swift"; sourceTree = "<group>";};
@@ -68,6 +76,9 @@
 		7A9D562BB1DFF56970C0E800 /* WritingSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WritingSection.swift"; sourceTree = "<group>";};
 		8289570A8A812FA2D9A8C25A /* BackupAndCoachTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BackupAndCoachTests.swift"; sourceTree = "<group>";};
 		939CB5B6435B76CF6961AE9D /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RootView.swift"; sourceTree = "<group>";};
+		9FE9E8C75274A3F642609082 /* VocabEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VocabEngine.swift"; sourceTree = "<group>";};
+		A12334859C03C5DC1629D2E6 /* Vocabulary.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "Vocabulary.json"; sourceTree = "<group>";};
+		AA533FCDE5E4733AFEF2427A /* VocabModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VocabModels.swift"; sourceTree = "<group>";};
 		AC76AFC797317D73C97C29B6 /* LogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LogView.swift"; sourceTree = "<group>";};
 		C83ADCF926060F033780D664 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TodayView.swift"; sourceTree = "<group>";};
 		D2E5E7C27E0CED83CAAE6BA8 /* EditorSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EditorSheets.swift"; sourceTree = "<group>";};
@@ -75,6 +86,7 @@
 		E3881610418FCFB81E0E7385 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Theme.swift"; sourceTree = "<group>";};
 		E6F4E3FA3001C3130C81EDB6 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppStore.swift"; sourceTree = "<group>";};
 		E83C8FE9A5DA484872AFB7EF /* SpeakingSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SpeakingSection.swift"; sourceTree = "<group>";};
+		FAEED5AFBFED357AEDC0DBFC /* VocabSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VocabSupport.swift"; sourceTree = "<group>";};
 		FD167E129BC1CA65119A89A1 /* ProgressModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProgressModels.swift"; sourceTree = "<group>";};
 		FD41205E9BC6284B0022FC24 /* PlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlanView.swift"; sourceTree = "<group>";};
 		FDECC11457E3AD04FF70A02D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>";};
@@ -101,9 +113,11 @@
 				75DB2A7C526B6984985E5498,
 				6D223A73A91CD979A3C1D313,
 				0D5735AEACC83307410B74D4,
+				51CCCD50D86ECDFCB3EA8638,
 			); path = "CoreTests"; name = "CoreTests"; sourceTree = "<group>";};
 		2AF04979C7C8C40C99C5AC2E /* Resources */ = {isa = PBXGroup; children = (
 				3D4F7DF6B95D84CE85F8FFB1,
+				A12334859C03C5DC1629D2E6,
 			); path = "Resources"; name = "Resources"; sourceTree = "<group>";};
 		4399D7470904A6281C673D79 /* UI */ = {isa = PBXGroup; children = (
 				E6F4E3FA3001C3130C81EDB6,
@@ -119,6 +133,8 @@
 				5100D93862FF4ABB3DFB4A37,
 				E3881610418FCFB81E0E7385,
 				C83ADCF926060F033780D664,
+				FAEED5AFBFED357AEDC0DBFC,
+				5D6F5BD8B5FDB9C75001A1DD,
 				7A9D562BB1DFF56970C0E800,
 			); path = "UI"; name = "UI"; sourceTree = "<group>";};
 		54AF57E0AF9A56BA213D006C /* Products */ = {isa = PBXGroup; children = (
@@ -148,6 +164,8 @@
 				D4B9D47155133C391E64A3FF,
 				FD167E129BC1CA65119A89A1,
 				0A459E02F7F64A81EC1CE329,
+				9FE9E8C75274A3F642609082,
+				AA533FCDE5E4733AFEF2427A,
 			); path = "Core"; name = "Core"; sourceTree = "<group>";};
 /* End PBXGroup section */
 
@@ -203,6 +221,7 @@
 			); runOnlyForDeploymentPostprocessing = 0;};
 		3D2D84858F2AC7AD4638559A /* ResourcesBuildPhase */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (
 				9DC568E38E1834C30630D2C6,
+				E9D02DD66A591DD5E53E8813,
 				97B1DA2EFD1123DE662F2E2C,
 			); runOnlyForDeploymentPostprocessing = 0;};
 		A1C4D1D597DCDF7BAC284EA8 /* ResourcesBuildPhase */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (
@@ -220,6 +239,7 @@
 				7F1498D694397322D73C1D8D,
 				A09643AADD95FAAEA582B6EF,
 				3E5DD96D9BF74B76670AC425,
+				77D806886C19FBDC4FACAEF3,
 			); runOnlyForDeploymentPostprocessing = 0;};
 		DD555C1B68073D221BB8B465 /* SourcesBuildPhase */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
 				D241126366B664860DF1F366,
@@ -229,6 +249,8 @@
 				033DABCB06186430745A13F5,
 				88C269B9FD7BE0A7AB509FD2,
 				DD61E4FA7045565BF5C726AC,
+				938F8351101A7A620BD40484,
+				4261EAA369291EBD99601178,
 				477437C45CF5769063F5A5C0,
 				CE0587B542EE180131394AE3,
 				FD8CFA42308FB289D9D07C0C,
@@ -242,6 +264,8 @@
 				3F6A0B2E035EEAC607D49196,
 				8B47396CC547ADA54A9CD382,
 				F6E679793D0E913E5B224082,
+				F2673DA3F102A7DEAACE8352,
+				BA5B1705FFA71D743FCE04A3,
 				2A1D938006AEB803AE948881,
 			); runOnlyForDeploymentPostprocessing = 0;};
 /* End PBXSourcesBuildPhase section */
@@ -269,7 +293,7 @@
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.ahad.ielts30;
+				PRODUCT_BUNDLE_IDENTIFIER = ahad.ielts30;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				TARGETED_DEVICE_FAMILY = "1";
@@ -282,7 +306,7 @@
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.ahad.ielts30.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = ahad.ielts30.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				TARGETED_DEVICE_FAMILY = "1";
@@ -296,7 +320,7 @@
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.ahad.ielts30.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = ahad.ielts30.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				TARGETED_DEVICE_FAMILY = "1";
@@ -309,7 +333,7 @@
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.ahad.ielts30.uitests;
+				PRODUCT_BUNDLE_IDENTIFIER = ahad.ielts30.uitests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				TARGETED_DEVICE_FAMILY = "1";
@@ -352,7 +376,7 @@
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.ahad.ielts30;
+				PRODUCT_BUNDLE_IDENTIFIER = ahad.ielts30;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				TARGETED_DEVICE_FAMILY = "1";
@@ -380,7 +404,7 @@
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.ahad.ielts30.uitests;
+				PRODUCT_BUNDLE_IDENTIFIER = ahad.ielts30.uitests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				TARGETED_DEVICE_FAMILY = "1";

@@ -17,12 +17,13 @@ final class StoreHolder: ObservableObject {
     init() {
         do {
             let catalog = try PlanCatalog.load()
+            let vocab = try VocabCatalog.load()
             if ProcessInfo.processInfo.arguments.contains("-uitest-fresh") {
                 // اختبارات الواجهة: بيانات فارغة في مجلد مؤقت
                 let dir = FileManager.default.temporaryDirectory.appendingPathComponent("ielts30-ui-\(UUID().uuidString)")
-                store = AppStore(catalog: catalog, directory: dir)
+                store = AppStore(catalog: catalog, vocab: vocab, directory: dir)
             } else {
-                store = AppStore(catalog: catalog)
+                store = AppStore(catalog: catalog, vocab: vocab)
             }
             error = nil
         } catch {
@@ -34,7 +35,9 @@ final class StoreHolder: ObservableObject {
 
 final class AppStore: ObservableObject {
     let catalog: PlanCatalog
+    let vocab: VocabCatalog
     let engine: Engine
+    let vocabEngine: VocabEngine
     let files: ProgressFileStore
     let coach: Coach
     @Published private(set) var progress: AppProgress
@@ -46,9 +49,11 @@ final class AppStore: ObservableObject {
     private(set) var recoveryPending = false
     private var saveWork: DispatchWorkItem?
 
-    init(catalog: PlanCatalog, directory: URL = ProgressFileStore.defaultDirectory()) {
+    init(catalog: PlanCatalog, vocab: VocabCatalog, directory: URL = ProgressFileStore.defaultDirectory()) {
         self.catalog = catalog
+        self.vocab = vocab
         self.engine = Engine(catalog: catalog)
+        self.vocabEngine = VocabEngine(vocab: vocab, engine: Engine(catalog: catalog))
         self.coach = Coach(engine: Engine(catalog: catalog))
         self.files = ProgressFileStore(directory: directory)
         switch files.load() {
@@ -65,6 +70,15 @@ final class AppStore: ObservableObject {
         guard !recoveryPending else { return }
         var p = progress
         change(&p, engine, Date())
+        progress = p
+        scheduleSave()
+    }
+
+    /// تعديل خاص بالمفردات (نفس الحفظ المؤجل والذري).
+    func mutateVocab(_ change: (inout AppProgress, VocabEngine, Date) -> Void) {
+        guard !recoveryPending else { return }
+        var p = progress
+        change(&p, vocabEngine, Date())
         progress = p
         scheduleSave()
     }

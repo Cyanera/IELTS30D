@@ -248,6 +248,8 @@ struct ErrorEntry: Codable, Hashable, Identifiable {
     var treatedAtDay: Int?
     var retestDay: Int?
     var treatedDate: Date?
+    /// خطأ مفردات: معرّف الكلمة (nil لأخطاء الخطة العادية).
+    var vocabWordID: String?
 
     /// مفتاح يمنع التكرار عند إعادة حفظ نفس الخطأ.
     var dedupeKey: String? {
@@ -357,13 +359,14 @@ struct AppProgress: Codable, Hashable {
     var lastOpenedTaskID: String?
     var pendingCoachNotes: [String: String] = [:]
     var modelBands: [String: ModelBands] = [:]
+    var vocab = VocabProgress()
 
     init() {}
 
     private enum CodingKeys: String, CodingKey {
         case schemaVersion, planID, startedAt, lastOpenedAt, settings, tasks, drafts, attempts, errors, notes
         case phrases, timeLogs, activeTimer, sessionStarted, sessionClosed, shortCloseDays, quickPractice
-        case miniSessions, lastOpenedTaskID, pendingCoachNotes, modelBands
+        case miniSessions, lastOpenedTaskID, pendingCoachNotes, modelBands, vocab
     }
 
     /// فك ترميز متسامح: المفاتيح الناقصة تأخذ قيمًا افتراضية (لنسخ أقدم).
@@ -390,6 +393,7 @@ struct AppProgress: Codable, Hashable {
         lastOpenedTaskID = try c.decodeIfPresent(String.self, forKey: .lastOpenedTaskID)
         pendingCoachNotes = try c.decodeIfPresent([String: String].self, forKey: .pendingCoachNotes) ?? [:]
         modelBands = try c.decodeIfPresent([String: ModelBands].self, forKey: .modelBands) ?? [:]
+        vocab = try c.decodeIfPresent(VocabProgress.self, forKey: .vocab) ?? VocabProgress()
     }
 }
 

@@ -16,6 +16,7 @@ struct LogView: View {
                     NavigationLink { ErrorsListView() } label: { row("الأخطاء", "exclamationmark.triangle", count: p.errors.count) }
                     NavigationLink { NotesListView() } label: { row("ملاحظاتي", "note.text", count: p.notes.count) }
                     NavigationLink { PhrasesListView() } label: { row("عباراتي", "text.quote", count: p.phrases.count) }
+                    NavigationLink { VocabHomeView() } label: { row("المفردات", "character.book.closed", count: vocabStudied(p)) }
                 }
                 if e.completedSessionCount(p) == 30 {
                     Section {
@@ -37,6 +38,8 @@ struct LogView: View {
             }
         }
     }
+
+    private func vocabStudied(_ p: AppProgress) -> Int { p.vocab.words.values.filter { $0.studied }.count }
 
     private func row(_ title: String, _ icon: String, count: Int) -> some View {
         HStack {
@@ -275,12 +278,22 @@ struct ErrorsListView: View {
             Section {
                 if list.isEmpty { Text("لا أخطاء مسجّلة.").foregroundStyle(.secondary).frame(minHeight: 44) }
                 ForEach(list) { e in
+                  if let wid = e.vocabWordID {
+                    NavigationLink { VocabWordDetailView(wordID: wid) } label: {
+                        VStack(alignment: .leading, spacing: 3) {
+                            Text(rtl(e.questionType)).font(.subheadline)
+                            Text(rtl("اخترتِ «\(e.firstAnswer)» والصحيح «\(e.correctAnswer)»")).font(.caption).foregroundStyle(.secondary)
+                            Text("الجلسة \(ar(e.day)) · \(e.status.arabicName)").font(.caption).foregroundStyle(.secondary)
+                        }.frame(minHeight: 48, alignment: .leading)
+                    }
+                  } else {
                     Button { edit = (e.taskID, ErrorEditTarget(existing: e)) } label: {
                         VStack(alignment: .leading, spacing: 3) {
                             Text(rtl("\(e.skill.arabicName) · سؤال \(e.questionNumber.isEmpty ? "—" : e.questionNumber) · \(e.reason.arabicName)")).font(.subheadline).foregroundStyle(.primary)
                             Text("الجلسة \(ar(e.day)) · \(e.status.arabicName)\(e.guessedCorrect ? " · صحيح بتخمين" : "")").font(.caption).foregroundStyle(.secondary)
                         }.frame(minHeight: 48, alignment: .leading)
                     }
+                  }
                 }
             }
         }

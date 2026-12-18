@@ -17,6 +17,7 @@ struct TodayView: View {
                         sessionContent(day: day)
                     } else {
                         MonthSummaryCard()
+                        VocabReviewCard()
                     }
                 }
                 .padding(.horizontal, 16)
@@ -47,6 +48,8 @@ struct TodayView: View {
     @ViewBuilder
     private func sessionContent(day: Int) -> some View {
         SessionHeader(day: day)
+        VocabTodayCard(day: day)
+        VocabReviewCard()
         if let msg = comebackMessage { Text(msg).font(.footnote).foregroundStyle(.secondary).frame(maxWidth: .infinity, alignment: .leading) }
         if let task = store.displayedTask {
             TaskCard(task: task, day: day, onOpenWork: { pushWork = true })

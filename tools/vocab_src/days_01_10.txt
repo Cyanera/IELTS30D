@@ -1,0 +1,110 @@
+## 1|Education|التعليم
+curriculum|المنهج الدراسي|noun|The government plans to revise the national curriculum to include more practical skills.|تخطط الحكومة لمراجعة المنهج الوطني ليشمل مهارات عملية أكثر.|national curriculum; school curriculum; revise the curriculum
+compulsory|إلزامي|adjective|Education is compulsory for all children between the ages of six and sixteen.|التعليم إلزامي لجميع الأطفال بين السادسة والسادسة عشرة.|compulsory education; compulsory subject; compulsory attendance
+tertiary|جامعي (ما بعد الثانوي)|adjective|Tertiary education should be affordable for students from low-income families.|ينبغي أن يكون التعليم الجامعي في متناول الطلاب من الأسر ذات الدخل المنخفض.|tertiary education; tertiary institution; tertiary level
+literacy|الإلمام بالقراءة والكتابة|noun|Adult literacy programmes have helped millions of people find better jobs.|ساعدت برامج محو أمية البالغين ملايين الأشخاص على إيجاد وظائف أفضل.|literacy rate; digital literacy; adult literacy
+assess|يقيّم|verb|Teachers use regular quizzes to assess how well students understand each topic.|يستخدم المعلمون اختبارات قصيرة منتظمة لتقييم مدى فهم الطلاب لكل موضوع.|assess performance; assess the impact; assess needs
+acquire|يكتسب|verb|Children acquire language skills much faster than adults.|يكتسب الأطفال المهارات اللغوية أسرع بكثير من البالغين.|acquire knowledge; acquire skills; acquire a language
+discipline|الانضباط|noun|Good discipline in the classroom allows teachers to focus on learning.|يتيح الانضباط الجيد في الصف للمعلمين التركيز على التعلّم.|strict discipline; self-discipline; academic discipline
+vocational|مهني|adjective|Vocational courses prepare young people directly for skilled jobs such as plumbing.|تُعدّ الدورات المهنية الشباب مباشرة لوظائف ماهرة مثل السباكة.|vocational training; vocational course; vocational school
+enrol|يسجّل (في دورة أو جامعة)|verb|Students must enrol in at least four modules before the term begins.|يجب على الطلاب التسجيل في أربع وحدات دراسية على الأقل قبل بدء الفصل.|enrol in a course; enrol at university; enrol on a programme
+attainment|التحصيل الدراسي|noun|Smaller class sizes are linked to higher educational attainment.|ترتبط الفصول الأصغر حجمًا بتحصيل تعليمي أعلى.|educational attainment; level of attainment; academic attainment
+## 2|Technology|التقنية
+innovation|الابتكار|noun|Technological innovation has changed the way people communicate and work.|غيّر الابتكار التقني طريقة تواصل الناس وعملهم.|technological innovation; drive innovation; encourage innovation
+automation|الأتمتة|noun|Automation in factories has reduced the need for unskilled workers.|قلّصت الأتمتة في المصانع الحاجة إلى العمال غير المهرة.|factory automation; increased automation; automation of tasks
+obsolete|متقادم (عفا عليه الزمن)|adjective|Many office skills become obsolete as software develops.|تصبح كثير من مهارات المكاتب متقادمة مع تطور البرمجيات.|become obsolete; render obsolete; obsolete technology
+rely on|يعتمد على|phrasal verb|Most students now rely on online resources rather than printed books.|يعتمد معظم الطلاب الآن على المصادر الإلكترونية بدل الكتب المطبوعة.|rely heavily on; rely on technology; increasingly rely on
+digital divide|الفجوة الرقمية|noun|The digital divide leaves rural communities without reliable internet access.|تترك الفجوة الرقمية المجتمعات الريفية بلا وصول موثوق إلى الإنترنت.|bridge the digital divide; widen the digital divide; close the digital divide
+surveillance|المراقبة|noun|Constant surveillance in public places raises concerns about privacy.|تثير المراقبة المستمرة في الأماكن العامة مخاوف بشأن الخصوصية.|CCTV surveillance; mass surveillance; under surveillance
+efficiency|الكفاءة في الأداء|noun|New software has improved the efficiency of the hospital's booking system.|حسّن البرنامج الجديد كفاءة نظام الحجز في المستشفى.|improve efficiency; energy efficiency; increase efficiency
+breakthrough|إنجاز مفصلي|noun|Scientists announced a major breakthrough in cancer treatment last year.|أعلن العلماء العام الماضي إنجازًا كبيرًا في علاج السرطان.|major breakthrough; scientific breakthrough; medical breakthrough
+device|جهاز|noun|Using a mobile device during lessons can distract students.|قد يشتّت استخدام جهاز محمول أثناء الدروس انتباه الطلاب.|mobile device; electronic device; handheld device
+access|إمكانية الوصول|noun / verb|Students without access to a computer at home may fall behind.|قد يتأخر الطلاب الذين لا يتوفر لهم حاسوب في المنزل.|access to information; internet access; gain access
+## 3|Environment|البيئة
+emissions|الانبعاثات|noun|Governments must cut carbon emissions to slow down global warming.|يجب على الحكومات خفض انبعاثات الكربون لإبطاء الاحتباس الحراري.|reduce emissions; greenhouse gas emissions; vehicle emissions
+renewable|متجدد|adjective|Renewable sources such as wind and solar are becoming cheaper every year.|تصبح المصادر المتجددة مثل الرياح والشمس أرخص كل عام.|renewable energy; renewable resources; renewable sources
+deforestation|إزالة الغابات|noun|Deforestation destroys the homes of thousands of animal species.|تدمّر إزالة الغابات موائل آلاف الأنواع الحيوانية.|widespread deforestation; combat deforestation; tropical deforestation
+biodiversity|التنوع الحيوي|noun|Protecting wetlands is essential for preserving biodiversity.|حماية الأراضي الرطبة ضرورية للحفاظ على التنوع الحيوي.|loss of biodiversity; protect biodiversity; marine biodiversity
+sustainable|مستدام|adjective|Sustainable farming methods allow soil to recover between harvests.|تتيح أساليب الزراعة المستدامة للتربة أن تتعافى بين المواسم.|sustainable development; sustainable energy; sustainable practices
+contaminate|يلوّث بمادة ضارة|verb|Chemicals from factories can contaminate rivers and drinking water.|قد تلوّث المواد الكيميائية الصادرة من المصانع الأنهار ومياه الشرب.|contaminate water; contaminate the soil; contaminate food
+conserve|يحافظ على (يرشّد)|verb|Households should conserve water during long periods of drought.|ينبغي للأسر ترشيد استهلاك الماء خلال فترات الجفاف الطويلة.|conserve energy; conserve water; conserve resources
+habitat|الموطن الطبيعي|noun|Urban expansion is destroying the natural habitat of many birds.|يدمّر التوسع العمراني الموطن الطبيعي لكثير من الطيور.|natural habitat; destroy habitats; wildlife habitat
+carbon footprint|البصمة الكربونية|noun|Eating less meat is one way to reduce your carbon footprint.|تناول لحوم أقل إحدى الطرق لتقليل بصمتك الكربونية.|reduce your carbon footprint; personal carbon footprint; large carbon footprint
+depletion|الاستنزاف|noun|The depletion of fish stocks threatens coastal communities.|يهدد استنزاف المخزون السمكي المجتمعات الساحلية.|resource depletion; ozone depletion; depletion of natural resources
+## 4|Health|الصحة
+sedentary|قليل الحركة|adjective|A sedentary lifestyle increases the risk of heart disease.|يزيد نمط الحياة قليل الحركة من خطر أمراض القلب.|sedentary lifestyle; sedentary job; sedentary habits
+obesity|السمنة|noun|Childhood obesity has become a serious problem in many countries.|أصبحت السمنة لدى الأطفال مشكلة خطيرة في بلدان كثيرة.|childhood obesity; combat obesity; rising obesity
+preventive|وقائي|adjective|Preventive care, such as regular check-ups, can save governments money.|قد توفّر الرعاية الوقائية، كالفحوص الدورية، المال على الحكومات.|preventive medicine; preventive measures; preventive care
+life expectancy|متوسط العمر المتوقع|noun|Life expectancy has risen steadily thanks to better medical care.|ارتفع متوسط العمر المتوقع باطّراد بفضل الرعاية الطبية الأفضل.|average life expectancy; increase life expectancy; low life expectancy
+epidemic|وباء منتشر|noun|The government acted quickly to stop the flu epidemic from spreading.|تحركت الحكومة بسرعة لمنع وباء الإنفلونزا من الانتشار.|flu epidemic; obesity epidemic; prevent an epidemic
+nutrition|التغذية|noun|Schools should teach pupils about nutrition and healthy eating.|ينبغي للمدارس أن تعلّم التلاميذ عن التغذية والأكل الصحي.|poor nutrition; balanced nutrition; nutrition education
+well-being|الصحة والرفاه|noun|Regular exercise improves both physical and mental well-being.|تحسّن التمارين المنتظمة الصحة الجسدية والنفسية معًا.|mental well-being; emotional well-being; promote well-being
+chronic|مزمن|adjective|Chronic illnesses such as diabetes place a heavy burden on hospitals.|تضع الأمراض المزمنة مثل السكري عبئًا ثقيلًا على المستشفيات.|chronic disease; chronic illness; chronic pain
+treatment|العلاج|noun|Patients in remote areas often struggle to receive timely treatment.|يجد المرضى في المناطق النائية صعوبة في الحصول على علاج في الوقت المناسب.|medical treatment; receive treatment; effective treatment
+lifestyle|نمط الحياة|noun|Many people have adopted a healthier lifestyle after the campaign.|تبنّى كثير من الناس نمط حياة أكثر صحة بعد الحملة.|healthy lifestyle; adopt a lifestyle; lifestyle changes
+## 5|Employment|العمل والوظائف
+workforce|القوى العاملة|noun|Women now make up nearly half of the workforce in many countries.|تشكّل النساء الآن قرابة نصف القوى العاملة في بلدان كثيرة.|skilled workforce; join the workforce; ageing workforce
+unemployment|البطالة|noun|High unemployment among young people is a major concern for policymakers.|ارتفاع البطالة بين الشباب مصدر قلق كبير لصانعي السياسات.|youth unemployment; unemployment rate; reduce unemployment
+flexible|مرن|adjective|Flexible working hours help parents balance work and family life.|تساعد ساعات العمل المرنة الوالدين على الموازنة بين العمل والأسرة.|flexible hours; flexible schedule; flexible working
+remote|عن بُعد|adjective|Remote jobs allow employees to live far from expensive city centres.|تتيح الوظائف عن بُعد للموظفين العيش بعيدًا عن مراكز المدن الغالية.|remote work; remote area; remote working
+productivity|الإنتاجية|noun|Employees often show higher productivity when they feel valued.|غالبًا ما يُظهر الموظفون إنتاجية أعلى حين يشعرون بالتقدير.|boost productivity; increase productivity; worker productivity
+incentive|حافز|noun|Companies offer bonuses as an incentive to encourage hard work.|تقدّم الشركات مكافآت كحافز لتشجيع الاجتهاد.|financial incentive; offer an incentive; tax incentive
+promotion|ترقية وظيفية|noun|She worked overtime for two years in the hope of gaining a promotion.|عملت وقتًا إضافيًا سنتين أملًا في نيل ترقية.|job promotion; gain a promotion; promotion prospects
+skilled|ماهر|adjective|Skilled workers are in short supply in the construction industry.|العمال المهرة نادرون في قطاع البناء.|skilled worker; highly skilled; skilled labour
+job security|الأمان الوظيفي|noun|Many graduates value job security more than a high starting salary.|يقدّر كثير من الخريجين الأمان الوظيفي أكثر من راتب بدء مرتفع.|lack of job security; offer job security; ensure job security
+workload|عبء العمل|noun|A heavy workload can lead to stress and burnout among teachers.|قد يؤدي عبء العمل الثقيل إلى التوتر والإرهاق لدى المعلمين.|heavy workload; reduce the workload; manageable workload
+## 6|Society|المجتمع
+inequality|عدم المساواة|noun|Income inequality has widened in most developed countries over the past decade.|اتسع التفاوت في الدخل في معظم الدول المتقدمة خلال العقد الماضي.|income inequality; social inequality; reduce inequality
+poverty|الفقر|noun|Education is widely seen as a way out of poverty.|يُنظر إلى التعليم على نطاق واسع كطريق للخروج من الفقر.|extreme poverty; escape poverty; poverty line
+welfare|الرعاية الاجتماعية|noun|The welfare system provides support for people who have lost their jobs.|يوفّر نظام الرعاية الاجتماعية دعمًا لمن فقدوا وظائفهم.|welfare system; child welfare; welfare benefits
+community|المجتمع المحلي|noun|Volunteering helps build a strong sense of community among neighbours.|يساعد التطوع على بناء إحساس قوي بالانتماء للمجتمع المحلي بين الجيران.|local community; community service; sense of community
+urbanisation|التحضّر (النمو العمراني)|noun|Rapid urbanisation has put pressure on housing and public transport.|ضغط التحضّر السريع على الإسكان والنقل العام.|rapid urbanisation; the process of urbanisation; urbanisation rate
+crime rate|معدل الجريمة|noun|The crime rate fell sharply after the city installed more street lighting.|انخفض معدل الجريمة بشدة بعد أن ركّبت المدينة إنارة شوارع أكثر.|reduce the crime rate; high crime rate; rising crime rate
+generation gap|فجوة الأجيال|noun|Using social media differently widens the generation gap in many families.|يوسّع اختلاف استخدام وسائل التواصل فجوة الأجيال في أسر كثيرة.|bridge the generation gap; widen the generation gap; generation gap between parents and children
+migration|الهجرة (الانتقال بين المناطق)|noun|Migration from rural areas to cities has increased dramatically.|زادت الهجرة من الأرياف إلى المدن زيادة كبيرة.|rural migration; mass migration; migration to cities
+diversity|التنوع|noun|Cultural diversity makes workplaces more creative and innovative.|يجعل التنوع الثقافي أماكن العمل أكثر إبداعًا وابتكارًا.|cultural diversity; promote diversity; ethnic diversity
+integration|الاندماج|noun|Language classes play a key role in the integration of newcomers.|تؤدي دروس اللغة دورًا رئيسيًا في اندماج الوافدين الجدد.|social integration; promote integration; successful integration
+## 7|University Life|الحياة الجامعية
+undergraduate|طالب بكالوريوس|noun / adjective|Most undergraduate students live on campus during their first year.|يسكن معظم طلاب البكالوريوس في الحرم الجامعي في سنتهم الأولى.|undergraduate degree; undergraduate student; undergraduate course
+postgraduate|دراسات عليا|noun / adjective|She plans to start a postgraduate course in data science next year.|تخطط لبدء برنامج دراسات عليا في علم البيانات العام القادم.|postgraduate degree; postgraduate study; postgraduate student
+scholarship|منحة دراسية|noun|He won a scholarship that covers his tuition and living costs.|فاز بمنحة دراسية تغطي رسومه ونفقات معيشته.|win a scholarship; full scholarship; apply for a scholarship
+tuition fees|الرسوم الدراسية|noun|Rising tuition fees discourage some students from applying to university.|تثني الرسوم الدراسية المتزايدة بعض الطلاب عن التقدّم للجامعة.|pay tuition fees; abolish tuition fees; high tuition fees
+assignment|واجب دراسي|noun|The final assignment must be submitted online before midnight.|يجب تسليم الواجب النهائي إلكترونيًا قبل منتصف الليل.|written assignment; submit an assignment; complete an assignment
+deadline|الموعد النهائي|noun|Missing a deadline can lower your final grade significantly.|قد يؤدي تفويت موعد التسليم إلى خفض درجتك النهائية كثيرًا.|meet a deadline; miss a deadline; tight deadline
+dissertation|أطروحة بحثية|noun|Her dissertation examines the effects of social media on teenage sleep.|تبحث أطروحتها في آثار وسائل التواصل على نوم المراهقين.|write a dissertation; dissertation topic; submit a dissertation
+academic performance|الأداء الأكاديمي|noun|Lack of sleep can seriously affect academic performance.|قد يؤثر قلّة النوم تأثيرًا كبيرًا في الأداء الأكاديمي.|improve academic performance; poor academic performance; affect academic performance
+internship|تدريب عملي|noun|An internship gives graduates valuable experience before they apply for full-time jobs.|يمنح التدريب العملي الخريجين خبرة قيّمة قبل تقدمهم لوظائف بدوام كامل.|summer internship; paid internship; complete an internship
+qualification|مؤهل|noun|A recognised qualification can make it easier to find work abroad.|قد يسهّل المؤهل المعتمد إيجاد عمل في الخارج.|academic qualification; professional qualification; gain a qualification
+## 8|Linking Expressions|أدوات الربط
+furthermore|علاوة على ذلك|adverb|Online courses are flexible; furthermore, they are often cheaper than classroom study.|الدورات الإلكترونية مرنة؛ وعلاوة على ذلك فهي غالبًا أرخص من الدراسة في الصف.|Furthermore, + clause; and furthermore; furthermore, there is evidence
+consequently|وبالتالي|adverb|The factory closed; consequently, hundreds of workers lost their jobs.|أُغلق المصنع؛ وبالتالي فقد المئات من العمال وظائفهم.|Consequently, + clause; and consequently; consequently, it is clear
+whereas|بينما (للمقابلة)|conjunction|Some people prefer cities, whereas others enjoy village life.|يفضّل بعض الناس المدن بينما يستمتع آخرون بحياة القرية.|…, whereas …; whereas others; whereas in the past
+in contrast|على النقيض|phrase|Urban areas are crowded; in contrast, rural areas have plenty of space.|المناطق الحضرية مزدحمة؛ على النقيض تتوافر في الأرياف مساحات واسعة.|in sharp contrast; in contrast to; In contrast, + clause
+nevertheless|ومع ذلك|adverb|The evidence is limited; nevertheless, the results are promising.|الأدلة محدودة؛ ومع ذلك فالنتائج واعدة.|Nevertheless, + clause; but nevertheless; Nevertheless, it is clear that
+as a result|نتيجةً لذلك|phrase|Fuel prices rose sharply; as a result, fewer people drove to work.|ارتفعت أسعار الوقود بشدة؛ ونتيجةً لذلك قلّ عدد من يقودون إلى العمل.|as a direct result; as a result of; As a result, + clause
+to illustrate|للتوضيح (لضرب مثال)|phrase|To illustrate, a city with free buses saw car use fall by twenty per cent.|للتوضيح، شهدت مدينة تقدّم حافلات مجانية انخفاضًا في استخدام السيارات بنسبة عشرين بالمئة.|To illustrate, + example; to illustrate this point; to illustrate the problem
+admittedly|صحيح أن… (تسليمًا بأن)|adverb|Admittedly, the scheme is expensive, but it brings long-term savings.|صحيح أن المشروع مكلف، لكنه يحقق وفورات على المدى الطويل.|Admittedly, + clause, but…; admittedly small; admittedly difficult
+on balance|بوجه عام (بعد الموازنة)|phrase|On balance, the advantages of remote work outweigh the disadvantages.|بوجه عام، تفوق مزايا العمل عن بُعد عيوبه.|On balance, + clause; on balance, I believe; weighing up on balance
+it follows that|يترتب على ذلك أن|phrase|If students sleep badly, it follows that their concentration will suffer.|إذا نام الطلاب نومًا سيئًا، فإنه يترتب على ذلك أن تركيزهم سيتأثر.|it follows that + clause; it therefore follows that; it logically follows that
+## 9|Describing Trends|وصف الاتجاهات
+rise|يرتفع|verb / noun|The number of cyclists is expected to rise over the next decade.|يُتوقع أن يرتفع عدد راكبي الدراجات خلال العقد القادم.|rise sharply; a steady rise; rise by 10%
+decline|يتراجع|verb / noun|Newspaper sales continue to decline as more people read online.|تواصل مبيعات الصحف التراجع مع قراءة المزيد من الناس عبر الإنترنت.|decline steadily; a sharp decline; in decline
+fluctuate|يتقلّب|verb|House prices tend to fluctuate depending on interest rates.|تميل أسعار المنازل إلى التقلب بحسب أسعار الفائدة.|fluctuate widely; fluctuate between; fluctuate around
+peak|يبلغ الذروة|verb / noun|Visitor numbers peak in August when the weather is warm.|يبلغ عدد الزوار ذروته في أغسطس حين يكون الطقس دافئًا.|peak at; reach a peak; peak season
+plateau|يستقر بعد ارتفاع|verb / noun|Sales rose quickly and then began to plateau after the product launch.|ارتفعت المبيعات سريعًا ثم بدأت تستقر بعد إطلاق المنتج.|begin to plateau; reach a plateau; plateau at
+surge|يقفز فجأة|verb / noun|Online shopping tends to surge during the holiday season.|يميل التسوق الإلكتروني إلى القفز فجأة خلال موسم العطلات.|surge in demand; a sudden surge; surge sharply
+plunge|يهبط بحدة|verb|Share prices plunge when investors lose confidence in a company.|تهبط أسعار الأسهم بحدة حين يفقد المستثمرون ثقتهم بالشركة.|plunge dramatically; plunge by; prices plunge
+steady|مطّرد (ثابت)|adjective|There was a steady increase in the number of graduates throughout the 1990s.|كانت هناك زيادة مطّردة في عدد الخريجين طوال التسعينيات.|steady increase; remain steady; steady growth
+gradual|تدريجي|adjective|The chart shows a gradual shift from paper books to e-books.|يُظهر الرسم تحوّلًا تدريجيًا من الكتب الورقية إلى الكتب الإلكترونية.|gradual increase; gradual decline; gradual change
+sharp|حاد (مفاجئ)|adjective|A sharp drop in temperature caused the lake to freeze overnight.|تسبب انخفاض حاد في الحرارة في تجمّد البحيرة بين ليلة وضحاها.|sharp rise; sharp fall; sharp increase
+## 10|Transportation|النقل
+congestion|الازدحام المروري|noun|Traffic congestion costs the economy billions every year.|يكلّف الازدحام المروري الاقتصاد مليارات كل عام.|traffic congestion; reduce congestion; ease congestion
+infrastructure|البنية التحتية|noun|Investment in infrastructure, such as railways and bridges, boosts economic growth.|الاستثمار في البنية التحتية، كالسكك والجسور، يعزز النمو الاقتصادي.|transport infrastructure; build infrastructure; public infrastructure
+commute|يتنقل يوميًا إلى العمل|verb / noun|Many employees commute for over an hour each day to reach the city centre.|يتنقل كثير من الموظفين أكثر من ساعة يوميًا للوصول إلى وسط المدينة.|daily commute; commute to work; long commute
+fuel-efficient|موفّر للوقود|adjective|Fuel-efficient cars are cheaper to run and better for the environment.|السيارات الموفّرة للوقود أرخص تشغيلًا وأفضل للبيئة.|fuel-efficient vehicle; fuel-efficient engine; fuel-efficient car
+pedestrian|راجل (مشاة)|noun|Wider pavements make cities safer and more pleasant for every pedestrian.|تجعل الأرصفة الأوسع المدن أكثر أمانًا ولطفًا لكل راجل.|pedestrian zone; pedestrian area; busy pedestrian
+exhaust fumes|أبخرة العادم|noun|Exhaust fumes from heavy traffic harm the health of people living near main roads.|تضر أبخرة العادم الناتجة عن حركة السير الكثيفة بصحة من يسكنون قرب الطرق الرئيسية.|toxic exhaust fumes; inhale exhaust fumes; exhaust fumes from vehicles
+subsidise|يدعم ماليًا|verb|Governments should subsidise public transport to make it more affordable.|ينبغي للحكومات دعم النقل العام ماليًا ليصبح أرخص.|subsidise public transport; heavily subsidised; subsidise the cost
+rush hour|ساعة الذروة|noun|Buses are packed during rush hour, so many people avoid them.|تكتظ الحافلات في ساعة الذروة، فيتجنبها كثير من الناس.|rush hour traffic; during rush hour; avoid rush hour
+public funding|التمويل العام|noun|Without public funding, many rural bus routes would be cancelled.|من دون التمويل العام ستُلغى كثير من خطوط الحافلات الريفية.|receive public funding; increase public funding; cut public funding
+accessible|يسهل الوصول إليه|adjective|Train stations should be accessible to passengers with disabilities.|ينبغي أن تكون محطات القطار مهيأة لركاب ذوي الإعاقة.|easily accessible; wheelchair accessible; accessible to all

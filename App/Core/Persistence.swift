@@ -33,6 +33,8 @@ struct BackupPreview: Equatable {
     var phrases: Int
     var timeLogs: Int
     var sessionsClosed: Int
+    var vocabWordsStudied: Int = 0
+    var vocabQuizzes: Int = 0
 }
 
 enum BackupError: Error, Equatable, CustomStringConvertible {
@@ -67,7 +69,9 @@ enum Backup {
         BackupPreview(exportedAt: exportedAt,
                       tasksDone: p.tasks.values.filter { $0.status == .done }.count,
                       attempts: p.attempts.count, errors: p.errors.count, notes: p.notes.count,
-                      phrases: p.phrases.count, timeLogs: p.timeLogs.count, sessionsClosed: p.sessionClosed.count)
+                      phrases: p.phrases.count, timeLogs: p.timeLogs.count, sessionsClosed: p.sessionClosed.count,
+                      vocabWordsStudied: p.vocab.words.values.filter { $0.studied }.count,
+                      vocabQuizzes: p.vocab.attempts.filter { $0.isFirst }.count)
     }
 
     /// يتحقق من الملف ويعيد التقدّم والمعاينة دون تغيير أي شيء.

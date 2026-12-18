@@ -132,6 +132,19 @@ struct SessionDetailView: View {
                     Text("فتح الجلسة للقراءة لا يغيّر موضع استئنافك.").font(.caption).foregroundStyle(.secondary)
                 }
             }
+            Section {
+                NavigationLink { VocabDayView(day: day) } label: {
+                    HStack(spacing: 10) {
+                        Image(systemName: "character.book.closed").foregroundStyle(Theme.accent).frame(width: 22)
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text("مفردات اليوم").font(.subheadline)
+                            Text("١٠ كلمات · \(ArabicFormat.minutes(VocabCatalog.minutesPerDay))").font(.caption).foregroundStyle(.secondary)
+                        }
+                        Spacer()
+                        if store.vocabEngine.isCompleted(day: day, p) { Image(systemName: "checkmark.circle.fill").foregroundStyle(Theme.mint) }
+                    }.frame(minHeight: 48)
+                }
+            }
             Section("المهام") {
                 ForEach(Array(tasks.enumerated()), id: \.element.id) { i, t in
                     NavigationLink { TaskWorkView(taskID: t.id) } label: {

@@ -33,7 +33,7 @@ struct PlanErrorView: View {
             Image(systemName: "exclamationmark.triangle").font(.largeTitle).foregroundStyle(.orange)
             Text("تعذّر تحميل خطة التدريب").font(.title3.bold())
             Text(rtl(message)).font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
-            Text("تأكدي أن Plan.json ضمن Copy Bundle Resources ثم أعيدي البناء.").font(.footnote).multilineTextAlignment(.center)
+            Text("تأكدي أن Plan.json وVocabulary.json ضمن Copy Bundle Resources ثم أعيدي البناء.").font(.footnote).multilineTextAlignment(.center)
         }.padding(24)
     }
 }
