@@ -25,7 +25,7 @@ struct RootView: View {
         }
         .overlay(alignment: .top) {
             if let e = store.saveError {
-                Text(e).font(.footnote).padding(8).background(.orange.opacity(0.9), in: Capsule()).padding(.top, 4)
+                Text(e).font(.app(.footnote)).padding(8).background(.orange.opacity(0.9), in: Capsule()).padding(.top, 4)
             }
         }
     }
@@ -42,14 +42,14 @@ struct RecoveryView: View {
             Image(systemName: "lifepreserver").font(.system(size: 44)).foregroundStyle(Theme.accent)
             switch issue {
             case .corrupt:
-                Text("ملف التقدّم تعذّرت قراءته").font(.title3.bold())
+                Text("ملف التقدّم تعذّرت قراءته").font(.app(.title3, bold: true))
                 Text("لم نحذف شيئًا ولم نصفّر بياناتك. نقلنا الملف التالف جانبًا في مجلد التطبيق. يمكنك الاسترجاع من نسخة احتياطية أنشأتِها سابقًا من Files.")
                     .multilineTextAlignment(.center).foregroundStyle(.secondary)
                 Button("استرجعي من نسخة احتياطية") { pickFile = true }.buttonStyle(PrimaryButtonStyle())
                 Button("ابدئي من جديد", role: .destructive) { confirmFresh = true }
                     .frame(minHeight: 44)
             case .recovered:
-                Text("استرجعنا آخر نسخة سليمة").font(.title3.bold())
+                Text("استرجعنا آخر نسخة سليمة").font(.app(.title3, bold: true))
                 Text("كان ملف التقدّم الأخير تالفًا، فاستخدمنا النسخة التي قبله تلقائيًا. قد تكون آخر دقائق من عملك غير موجودة. الملف التالف محفوظ جانبًا.")
                     .multilineTextAlignment(.center).foregroundStyle(.secondary)
                 Button("حسنًا") { store.dismissIssue() }.buttonStyle(PrimaryButtonStyle())

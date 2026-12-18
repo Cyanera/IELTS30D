@@ -14,21 +14,21 @@ struct TaskCard: View {
         let number = (tasks.firstIndex { $0.id == task.id } ?? 0) + 1
         VStack(alignment: .leading, spacing: 14) {
             HStack {
-                Text("المهمة \(ar(number)) · \(ArabicFormat.minutes(task.minutes))").font(.subheadline.weight(.semibold)).foregroundStyle(Theme.accent)
+                Text("المهمة \(ar(number)) · \(ArabicFormat.minutes(task.minutes))").font(.app(.subheadline, bold: true)).foregroundStyle(Theme.accent)
                 Spacer()
                 SkillBadge(skill: task.skill)
             }
-            Text(rtl(task.title)).font(.title3.bold()).fixedSize(horizontal: false, vertical: true)
+            Text(rtl(task.title)).font(.app(.title3, bold: true)).fixedSize(horizontal: false, vertical: true)
             if rec.status == .deferred {
-                Label("مؤجلة. تظهر هنا في ختام الجلسة", systemImage: "clock.arrow.circlepath").font(.footnote).foregroundStyle(.orange)
+                Label("مؤجلة. تظهر هنا في ختام الجلسة", systemImage: "clock.arrow.circlepath").font(.app(.footnote)).foregroundStyle(.orange)
             }
             if rec.creditedMinutes > 0 && rec.status != .done {
-                Text("أُنجز \(ArabicFormat.minutes(rec.creditedMinutes)) من \(ArabicFormat.minutes(task.minutes))").font(.footnote).foregroundStyle(Theme.mint)
+                Text("أُنجز \(ArabicFormat.minutes(rec.creditedMinutes)) من \(ArabicFormat.minutes(task.minutes))").font(.app(.footnote)).foregroundStyle(Theme.mint)
             }
             BookTestChip(task: task)
-            Text(rtl(task.instruction)).font(.body).lineSpacing(4).fixedSize(horizontal: false, vertical: true).textSelection(.enabled)
+            Text(rtl(task.instruction)).font(.app(.body)).lineSpacing(4).fixedSize(horizontal: false, vertical: true).textSelection(.enabled)
             if task.links.isEmpty && store.engine.bookTest(forTask: task.id) == nil {
-                Text("لا يوجد رابط لهذه المهمة: السؤال داخل التعليمات أو يعتمد على تمرين سابق.").font(.caption).foregroundStyle(.secondary)
+                Text("لا يوجد رابط لهذه المهمة: السؤال داخل التعليمات أو يعتمد على تمرين سابق.").font(.app(.caption)).foregroundStyle(.secondary)
             }
             LinksSection(task: task)
             TimerRow(taskID: task.id)
@@ -88,7 +88,7 @@ struct TaskCard: View {
             Button { showEditTime = true } label: { Label("عدّلي الوقت الفعلي", systemImage: "timer") }
             Button { finish() } label: { Label("احفظي وأنهي المهمة", systemImage: "checkmark.circle") }
         } label: {
-            Image(systemName: "ellipsis.circle").font(.title3).frame(width: 44, height: 44)
+            Image(systemName: "ellipsis.circle").font(.app(.title3)).frame(width: 44, height: 44)
         }
         .accessibilityLabel("خيارات المهمة")
     }
@@ -115,7 +115,7 @@ struct BookTestChip: View {
                 Text(rtl("Barron’s Academic · النموذج \(ar(n)) · \(section)"))
                 if familiar { Text("· سبق حلّه").foregroundStyle(.orange) }
             }
-            .font(.footnote.weight(.semibold)).foregroundStyle(Theme.accent)
+            .font(.app(.footnote, bold: true)).foregroundStyle(Theme.accent)
             .padding(.horizontal, 12).padding(.vertical, 8)
             .background(Theme.accent.opacity(0.08), in: RoundedRectangle(cornerRadius: 12, style: .continuous))
         }
@@ -164,7 +164,7 @@ struct LinksSection: View {
                 DisclosureGroup(isExpanded: $fallbackOpen) {
                     fallbackContent(alts: alts).padding(.top, 8)
                 } label: {
-                    Text("الرابط ما فتح؟").font(.subheadline.weight(.semibold)).foregroundStyle(Theme.accent).frame(minHeight: 44, alignment: .leading)
+                    Text("الرابط ما فتح؟").font(.app(.subheadline, bold: true)).foregroundStyle(Theme.accent).frame(minHeight: 44, alignment: .leading)
                 }
             }
         }
@@ -182,8 +182,8 @@ struct LinksSection: View {
     private func linkRow(_ item: ClassifiedLink) -> some View {
         HStack(spacing: 10) {
             VStack(alignment: .leading, spacing: 2) {
-                if task.links.count > 1 { Text(roleName(item.role)).font(.caption2.weight(.bold)).foregroundStyle(.secondary) }
-                Text(rtl(item.link.label)).font(.subheadline.weight(.semibold)).multilineTextAlignment(.leading)
+                if task.links.count > 1 { Text(roleName(item.role)).font(.app(.caption2, bold: true)).foregroundStyle(.secondary) }
+                Text(rtl(item.link.label)).font(.app(.subheadline, bold: true)).multilineTextAlignment(.leading)
             }
             Spacer(minLength: 4)
             Button {
@@ -200,12 +200,12 @@ struct LinksSection: View {
     private func fallbackContent(alts: [ClassifiedLink]) -> some View {
         VStack(alignment: .leading, spacing: 10) {
             if let used = store.record(task.id).usedAlternate {
-                Label("البديل المستخدم: \(used)", systemImage: "arrow.triangle.branch").font(.footnote).foregroundStyle(Theme.mint)
+                Label("البديل المستخدم: \(used)", systemImage: "arrow.triangle.branch").font(.app(.footnote)).foregroundStyle(Theme.mint)
             }
             if task.id == "d01-t1" { firstTaskFallback }
             ForEach(alts) { item in
                 HStack {
-                    Text(rtl(item.link.label)).font(.subheadline)
+                    Text(rtl(item.link.label)).font(.app(.subheadline))
                     Spacer()
                     Button("افتحي") { markUsed(item.link.label); open(item.link.url) }.buttonStyle(SoftButtonStyle())
                 }
@@ -214,7 +214,7 @@ struct LinksSection: View {
                 Button { markUsed("المجلس الثقافي البريطاني"); open(store.catalog.plan.resources[3].url) } label: {
                     Label("بديل المجلس الثقافي البريطاني", systemImage: "arrow.up.right.square")
                 }.buttonStyle(SoftButtonStyle())
-                Text("لا تستبدلي السماع بنص مكتوب وتحتسبيه قياسًا.").font(.caption).foregroundStyle(.secondary)
+                Text("لا تستبدلي السماع بنص مكتوب وتحتسبيه قياسًا.").font(.app(.caption)).foregroundStyle(.secondary)
             }
             if task.links.contains(where: { $0.url.contains("/lesson/") }) {
                 Button {
@@ -227,7 +227,7 @@ struct LinksSection: View {
     private var firstTaskFallback: some View {
         VStack(alignment: .leading, spacing: 8) {
             Text("إن تعذّر Listening Practice 2: استخدمي «حجز الدورة الصيفية» بدلًا منه بمقام ٨ أسئلة، ثم «حجز الفندق» في المهمة الثالثة.")
-                .font(.footnote).foregroundStyle(.secondary)
+                .font(.app(.footnote)).foregroundStyle(.secondary)
             if let summer = store.catalog.task("d01-t3")?.links.first {
                 Button {
                     store.mutate { p, e, now in
@@ -284,15 +284,15 @@ struct TimerRow: View {
         let over = total >= Double(planned * 60) && planned > 0
         return HStack(alignment: .firstTextBaseline) {
             VStack(alignment: .leading, spacing: 2) {
-                Text("الوقت الفعلي").font(.caption).foregroundStyle(.secondary)
+                Text("الوقت الفعلي").font(.app(.caption)).foregroundStyle(.secondary)
                 Text(ArabicFormat.clock(total)).font(.system(.title2, design: .rounded).monospacedDigit().weight(.semibold))
                     .environment(\.layoutDirection, .leftToRight)
             }
             Spacer()
             VStack(alignment: .trailing, spacing: 2) {
-                Text("المخطّط").font(.caption).foregroundStyle(.secondary)
-                Text(ArabicFormat.minutes(planned)).font(.subheadline)
-                if over { Text("تجاوزتِ المخطّط").font(.caption2).foregroundStyle(.orange) }
+                Text("المخطّط").font(.app(.caption)).foregroundStyle(.secondary)
+                Text(ArabicFormat.minutes(planned)).font(.app(.subheadline))
+                if over { Text("تجاوزتِ المخطّط").font(.app(.caption2)).foregroundStyle(.orange) }
             }
         }
         .accessibilityElement(children: .combine)

@@ -50,7 +50,7 @@ struct TodayView: View {
         SessionHeader(day: day)
         VocabTodayCard(day: day)
         VocabReviewCard()
-        if let msg = comebackMessage { Text(msg).font(.footnote).foregroundStyle(.secondary).frame(maxWidth: .infinity, alignment: .leading) }
+        if let msg = comebackMessage { Text(msg).font(.app(.footnote)).foregroundStyle(.secondary).frame(maxWidth: .infinity, alignment: .leading) }
         if let task = store.displayedTask {
             TaskCard(task: task, day: day, onOpenWork: { pushWork = true })
         } else {
@@ -78,11 +78,11 @@ struct TodayView: View {
     private func undoRow(_ t: PlanTask) -> some View {
         HStack {
             Image(systemName: "checkmark.circle.fill").foregroundStyle(Theme.mint)
-            Text(rtl("أنجزتِ «\(t.title)»")).font(.footnote).lineLimit(1)
+            Text(rtl("أنجزتِ «\(t.title)»")).font(.app(.footnote)).lineLimit(1)
             Spacer()
             Button("تراجعي") {
                 store.mutate { p, e, now in e.undoComplete(t.id, now: now, &p) }
-            }.font(.footnote.weight(.semibold)).frame(minHeight: 44)
+            }.font(.app(.footnote, bold: true)).frame(minHeight: 44)
         }
         .padding(.horizontal, 14)
         .background(Theme.mintSoft, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
@@ -90,8 +90,8 @@ struct TodayView: View {
 
     private func finishCard(day: Int) -> some View {
         VStack(alignment: .leading, spacing: 12) {
-            Label("أنجزتِ مهام هذه الجلسة", systemImage: "checkmark.seal.fill").font(.headline).foregroundStyle(Theme.mint)
-            Text("حين تكونين جاهزة، أنهي الجلسة. لن ننتقل للجلسة التالية قبل ذلك.").font(.subheadline).foregroundStyle(.secondary)
+            Label("أنجزتِ مهام هذه الجلسة", systemImage: "checkmark.seal.fill").font(.app(.headline, bold: true)).foregroundStyle(Theme.mint)
+            Text("حين تكونين جاهزة، أنهي الجلسة. لن ننتقل للجلسة التالية قبل ذلك.").font(.app(.subheadline)).foregroundStyle(.secondary)
             Button("أنهي الجلسة \(ar(day))") { confirmFinish = true }.buttonStyle(PrimaryButtonStyle(mint: true))
             Button("نسخ ملخص الجلسة للمدرّب") {
                 copyToPasteboard(store.coach.sessionSummary(day: day, store.progress, now: Date()))
@@ -122,7 +122,7 @@ struct TodayView: View {
                 Image(systemName: icon).frame(width: 28).foregroundStyle(Theme.accent)
                 Text(title).foregroundStyle(.primary)
                 Spacer()
-                Image(systemName: "chevron.left").font(.footnote).foregroundStyle(.tertiary)
+                Image(systemName: "chevron.left").font(.app(.footnote)).foregroundStyle(.tertiary)
             }
             .padding(.horizontal, 16)
             .frame(minHeight: 52)
@@ -133,9 +133,9 @@ struct TodayView: View {
 
     private func examEveCard(day: Int) -> some View {
         VStack(alignment: .leading, spacing: 10) {
-            Label("عشية الاختبار", systemImage: "moon.stars").font(.headline)
+            Label("عشية الاختبار", systemImage: "moon.stars").font(.app(.headline, bold: true))
             Text("إن كان وقتك ضيقًا، يكفي ختام مختصر: ١٠ دقائق لمراجعة أهم ثلاثة أخطاء، ثم تجهيز الهوية والتأكد من الموعد. لا نسجّل إنجازًا للمهام المتروكة.")
-                .font(.subheadline).foregroundStyle(.secondary)
+                .font(.app(.subheadline)).foregroundStyle(.secondary)
             Button("سجّلي الختام المختصر") { confirmShortClose = true }.buttonStyle(SoftButtonStyle())
         }
         .card()
@@ -160,9 +160,9 @@ struct SessionHeader: View {
         let remaining = e.remainingMinutes(day: day, p)
         let actual = e.actualSeconds(day: day, p, now: Date())
         VStack(alignment: .leading, spacing: 10) {
-            Text(store.catalog.plan.groups[store.catalog.day(day).week - 1]).font(.caption).foregroundStyle(.secondary)
-            Text("الجلسة \(ar(day)) من ٣٠").font(.subheadline.weight(.semibold)).foregroundStyle(Theme.accent)
-            Text(rtl(store.catalog.day(day).title)).font(.title2.bold()).fixedSize(horizontal: false, vertical: true)
+            Text(store.catalog.plan.groups[store.catalog.day(day).week - 1]).font(.app(.caption)).foregroundStyle(.secondary)
+            Text("الجلسة \(ar(day)) من ٣٠").font(.app(.subheadline, bold: true)).foregroundStyle(Theme.accent)
+            Text(rtl(store.catalog.day(day).title)).font(.app(.title2, bold: true)).fixedSize(horizontal: false, vertical: true)
             ProgressView(value: Double(done), total: Double(max(total, 1)))
                 .tint(Theme.mint)
                 .accessibilityLabel("تقدّم الجلسة")
@@ -172,9 +172,9 @@ struct SessionHeader: View {
                 Spacer()
                 Text("المتبقي المخطّط: \(ArabicFormat.minutes(remaining))")
             }
-            .font(.footnote).foregroundStyle(.secondary)
+            .font(.app(.footnote)).foregroundStyle(.secondary)
             if actual >= 60 {
-                Text("الوقت الفعلي المسجّل: \(ArabicFormat.hoursMinutes(seconds: actual))").font(.caption).foregroundStyle(.secondary)
+                Text("الوقت الفعلي المسجّل: \(ArabicFormat.hoursMinutes(seconds: actual))").font(.app(.caption)).foregroundStyle(.secondary)
             }
         }
         .card()
@@ -209,7 +209,7 @@ struct RestOfSession: View {
                 }
                 .padding(.top, 6)
             } label: {
-                Text("باقي الجلسة").font(.headline).foregroundStyle(.primary)
+                Text("باقي الجلسة").font(.app(.headline, bold: true)).foregroundStyle(.primary)
                     .frame(minHeight: 44, alignment: .leading)
             }
         }
@@ -219,10 +219,10 @@ struct RestOfSession: View {
     private func row(idx: Int, t: PlanTask) -> some View {
         let r = store.record(t.id)
         return HStack(spacing: 10) {
-            Text(ar(idx + 1)).font(.footnote.weight(.bold)).foregroundStyle(.secondary).frame(width: 22)
+            Text(ar(idx + 1)).font(.app(.footnote, bold: true)).foregroundStyle(.secondary).frame(width: 22)
             VStack(alignment: .leading, spacing: 2) {
-                Text(rtl(t.title)).font(.subheadline).foregroundStyle(.primary).multilineTextAlignment(.leading)
-                Text("\(t.skill.arabicName) · \(ArabicFormat.minutes(t.minutes))").font(.caption).foregroundStyle(.secondary)
+                Text(rtl(t.title)).font(.app(.subheadline)).foregroundStyle(.primary).multilineTextAlignment(.leading)
+                Text("\(t.skill.arabicName) · \(ArabicFormat.minutes(t.minutes))").font(.app(.caption)).foregroundStyle(.secondary)
             }
             Spacer()
             StatusMark(status: r.status).labelStyle(.iconOnly)
@@ -247,17 +247,17 @@ struct QuickPracticeCard: View {
         let qp = store.catalog.day(day).quickPractice
         let outcome = store.progress.quickPractice[DayKey.key(day)]
         VStack(alignment: .leading, spacing: 12) {
-            Label("اختبري فهمك", systemImage: "lightbulb").font(.headline)
-            Text(rtl(qp.question)).font(.body).fixedSize(horizontal: false, vertical: true).textSelection(.enabled)
+            Label("اختبري فهمك", systemImage: "lightbulb").font(.app(.headline, bold: true))
+            Text(rtl(qp.question)).font(.app(.body)).fixedSize(horizontal: false, vertical: true).textSelection(.enabled)
             if outcome == nil {
                 TextField("إجابتك (اختياري)", text: $answer, axis: .vertical).fieldBackground().englishField()
                 if !revealed {
                     Button("اكشفي الحل والسبب") { revealed = true }.buttonStyle(SoftButtonStyle())
                 } else {
                     VStack(alignment: .leading, spacing: 6) {
-                        Text("الحل").font(.caption.weight(.bold)).foregroundStyle(.secondary)
-                        Text(rtl(qp.answer)).font(.body.weight(.semibold))
-                        Text(rtl(qp.why)).font(.subheadline).foregroundStyle(.secondary)
+                        Text("الحل").font(.app(.caption, bold: true)).foregroundStyle(.secondary)
+                        Text(rtl(qp.answer)).font(.app(.body, bold: true))
+                        Text(rtl(qp.why)).font(.app(.subheadline)).foregroundStyle(.secondary)
                     }
                     .padding(12).frame(maxWidth: .infinity, alignment: .leading)
                     .background(Theme.mintSoft, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
@@ -268,10 +268,10 @@ struct QuickPracticeCard: View {
                 }
             } else {
                 Label(outcome == .understood ? "فهمتها" : "للمراجعة لاحقًا", systemImage: outcome == .understood ? "checkmark.circle" : "bookmark")
-                    .font(.subheadline).foregroundStyle(.secondary)
+                    .font(.app(.subheadline)).foregroundStyle(.secondary)
             }
             Text("مراجعة اختيارية تُحتسب داخل وقت الجلسة، وليست مهمة إضافية ولا اختبارًا رسميًا. قراءة الحل لا تغني عن الاستماع الفعلي.")
-                .font(.caption).foregroundStyle(.secondary)
+                .font(.app(.caption)).foregroundStyle(.secondary)
         }
         .card()
     }
@@ -296,7 +296,7 @@ struct DueReviewsCard: View {
         let drill = e.drillSuggestion(p)
         if !phrases.isEmpty || !retests.isEmpty || drill != nil {
             VStack(alignment: .leading, spacing: 14) {
-                Label("مراجعات داخل وقت الجلسة", systemImage: "arrow.triangle.2.circlepath").font(.headline)
+                Label("مراجعات داخل وقت الجلسة", systemImage: "arrow.triangle.2.circlepath").font(.app(.headline, bold: true))
                 if let d = drill { drillView(d) }
                 ForEach(retests) { r in retestView(r) }
                 ForEach(phrases) { item in phraseView(item.phrase, step: item.step) }
@@ -308,9 +308,9 @@ struct DueReviewsCard: View {
     private func drillView(_ d: DrillSuggestion) -> some View {
         let isNow = d.targetDay == day
         return VStack(alignment: .leading, spacing: 6) {
-            Text(rtl("تكرّر سبب «\(d.reason.arabicName)» في \(d.skill.arabicName) \(ar(d.count)) مرات")).font(.subheadline.weight(.semibold))
+            Text(rtl("تكرّر سبب «\(d.reason.arabicName)» في \(d.skill.arabicName) \(ar(d.count)) مرات")).font(.app(.subheadline, bold: true))
             Text(rtl("تدريب واحد في أول ١٥ دقيقة من \(isNow ? "هذه الجلسة" : "أقرب جلسة تدريب عادية (الجلسة \(ar(d.targetDay ?? day)))"): \(d.text) ثم سؤال جديد من مهمة اليوم أو من المدرّب."))
-                .font(.footnote).foregroundStyle(.secondary)
+                .font(.app(.footnote)).foregroundStyle(.secondary)
             if isNow {
                 Button("تمّ التدريب") {
                     store.mutate { p, e, now in e.markTreated(skill: d.skill, reason: d.reason, day: day, now: now, &p) }
@@ -321,9 +321,9 @@ struct DueReviewsCard: View {
 
     private func retestView(_ r: ErrorEntry) -> some View {
         VStack(alignment: .leading, spacing: 6) {
-            Text(rtl("إعادة اختبار: سؤال \(r.questionNumber.isEmpty ? "سابق" : r.questionNumber) · \(r.skill.arabicName) · \(r.reason.arabicName)")).font(.subheadline.weight(.semibold))
+            Text(rtl("إعادة اختبار: سؤال \(r.questionNumber.isEmpty ? "سابق" : r.questionNumber) · \(r.skill.arabicName) · \(r.reason.arabicName)")).font(.app(.subheadline, bold: true))
             if !r.correctAnswer.isEmpty || !r.evidence.isEmpty {
-                Text(rtl("حاولي استرجاع الصحيح قبل المراجعة. الدليل: \(r.evidence.isEmpty ? "لم يُسجّل" : r.evidence)")).font(.footnote).foregroundStyle(.secondary)
+                Text(rtl("حاولي استرجاع الصحيح قبل المراجعة. الدليل: \(r.evidence.isEmpty ? "لم يُسجّل" : r.evidence)")).font(.app(.footnote)).foregroundStyle(.secondary)
             }
             HStack {
                 Button("تمكّنت") { store.mutate { p, e, _ in e.resolveError(r.id, &p) } }.buttonStyle(SoftButtonStyle())
@@ -334,14 +334,14 @@ struct DueReviewsCard: View {
 
     private func phraseView(_ ph: Phrase, step: Int) -> some View {
         VStack(alignment: .leading, spacing: 6) {
-            Text(rtl("مراجعة عبارة (+\(ar(step)))")).font(.caption.weight(.bold)).foregroundStyle(.secondary)
+            Text(rtl("مراجعة عبارة (+\(ar(step)))")).font(.app(.caption, bold: true)).foregroundStyle(.secondary)
             EnglishText(text: ph.text, font: .headline)
             if revealed.contains(ph.id) {
-                if !ph.meaning.isEmpty { Text(rtl(ph.meaning)).font(.subheadline) }
+                if !ph.meaning.isEmpty { Text(rtl(ph.meaning)).font(.app(.subheadline)) }
                 if !ph.example.isEmpty { EnglishText(text: ph.example, font: .subheadline) }
                 Button("راجعتها") { store.mutate { p, e, _ in e.confirmPhrase(ph.id, step: step, &p) } }.buttonStyle(SoftButtonStyle())
             } else {
-                Text("تذكّري المعنى قبل الكشف").font(.footnote).foregroundStyle(.secondary)
+                Text("تذكّري المعنى قبل الكشف").font(.app(.footnote)).foregroundStyle(.secondary)
                 Button("اكشفي") { revealed.insert(ph.id) }.buttonStyle(SoftButtonStyle())
             }
         }
@@ -354,7 +354,7 @@ struct MonthSummaryCard: View {
     @EnvironmentObject var store: AppStore
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Label("أنهيتِ الجلسات الثلاثين", systemImage: "flag.checkered").font(.title3.bold()).foregroundStyle(Theme.mint)
+            Label("أنهيتِ الجلسات الثلاثين", systemImage: "flag.checkered").font(.app(.title3, bold: true)).foregroundStyle(Theme.mint)
             Text("هذا ملخص الشهر. يمكنك الرجوع لأي يوم من تبويب الخطة، وبياناتك كلها في سجلي.").foregroundStyle(.secondary)
             MonthSummaryBody()
         }
@@ -374,8 +374,8 @@ struct MonthSummaryBody: View {
             ForEach(Array(e.topReasons(p, limit: 3).enumerated()), id: \.offset) { _, r in
                 Text(rtl("خطأ متكرر: \(r.reason.arabicName) (\(ar(r.count)))"))
             }
-            Text("الهدف: ٦٫٥ إجمالًا. هذه معلومات تدريب وليست تنبؤًا بنتيجتك.").font(.footnote).foregroundStyle(.secondary)
+            Text("الهدف: ٦٫٥ إجمالًا. هذه معلومات تدريب وليست تنبؤًا بنتيجتك.").font(.app(.footnote)).foregroundStyle(.secondary)
         }
-        .font(.subheadline)
+        .font(.app(.subheadline))
     }
 }

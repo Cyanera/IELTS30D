@@ -17,7 +17,7 @@ struct WritingSection: View {
                                   writingTask: kind == .report ? 1 : (kind == .essay ? 2 : nil))
             }
             Text("أحصل على التقييم خارج التطبيق: انسخي نصك للمدرّب من زر «انسخي للمدرّب»، ثم أدخلي الدرجة أو ملاحظاتك هنا يدويًا. لا يوجد تصحيح آلي.")
-                .font(.footnote).foregroundStyle(.secondary).padding(.horizontal, 4)
+                .font(.app(.footnote)).foregroundStyle(.secondary).padding(.horizontal, 4)
         }
     }
 
@@ -66,15 +66,15 @@ struct WritingPartEditor: View {
         let words = NumberParsing.wordCount(d.text)
         VStack(alignment: .leading, spacing: 12) {
             HStack {
-                Text(title).font(.headline)
+                Text(title).font(.app(.headline, bold: true))
                 Spacer()
                 Text("\(ar(words)) كلمة").font(.subheadline.monospacedDigit()).foregroundStyle(.secondary)
             }
             if let min = minimum, words > 0, words < min {
                 Label("أقل من الحد الأدنى (\(ar(min)) كلمة). هذا تنبيه فقط ولا يمنع الحفظ.", systemImage: "exclamationmark.circle")
-                    .font(.footnote).foregroundStyle(.orange)
+                    .font(.app(.footnote)).foregroundStyle(.orange)
             } else if minimum != nil {
-                Text(rtl("الحد الأدنى \(ar(minimum ?? 0)) كلمة في \(ar(plannedMinutes)) دقيقة")).font(.footnote).foregroundStyle(.secondary)
+                Text(rtl("الحد الأدنى \(ar(minimum ?? 0)) كلمة في \(ar(plannedMinutes)) دقيقة")).font(.app(.footnote)).foregroundStyle(.secondary)
             }
             Picker("العرض", selection: $mode) {
                 ForEach(ViewMode.allCases, id: \.self) { Text($0.rawValue).tag($0) }
@@ -98,7 +98,7 @@ struct WritingPartEditor: View {
                 labeled("الوقت الفعلي (دقائق)") { TextField("لم يُسجّل", text: part(\.minutes)).keyboardType(.numbersAndPunctuation).fieldBackground().englishField() }
                 labeled("الدرجة من التقييم الخارجي") { TextField("مثل 6.5", text: part(\.bandText)).keyboardType(.numbersAndPunctuation).fieldBackground().englishField() }
             }
-            if let m = message { Text(m).font(.footnote).foregroundStyle(.orange) }
+            if let m = message { Text(m).font(.app(.footnote)).foregroundStyle(.orange) }
             Button("احفظي \(title)") { save() }.buttonStyle(SoftButtonStyle())
             savedInfo
         }
@@ -120,7 +120,7 @@ struct WritingPartEditor: View {
 
     private func editor(_ title: String, _ text: Binding<String>, min: CGFloat) -> some View {
         VStack(alignment: .leading, spacing: 4) {
-            Text(title).font(.caption).foregroundStyle(.secondary)
+            Text(title).font(.app(.caption)).foregroundStyle(.secondary)
             TextEditor(text: text)
                 .scrollContentBackground(.hidden)
                 .frame(minHeight: min)
@@ -136,7 +136,7 @@ struct WritingPartEditor: View {
 
     private func labeled<C: View>(_ title: String, @ViewBuilder _ content: () -> C) -> some View {
         VStack(alignment: .leading, spacing: 4) {
-            Text(title).font(.caption).foregroundStyle(.secondary)
+            Text(title).font(.app(.caption)).foregroundStyle(.secondary)
             content()
         }
     }
@@ -145,7 +145,7 @@ struct WritingPartEditor: View {
         let saved = store.engine.attempts(forTask: task.id, store.progress).first { $0.writingTask == writingTask && $0.skill == .W }
         return Group {
             if let s = saved {
-                Label("آخر حفظ: \(dateText(s.date, time: true)) · \(ar(s.wordCount ?? 0)) كلمة", systemImage: "checkmark.circle").font(.caption).foregroundStyle(.secondary)
+                Label("آخر حفظ: \(dateText(s.date, time: true)) · \(ar(s.wordCount ?? 0)) كلمة", systemImage: "checkmark.circle").font(.app(.caption)).foregroundStyle(.secondary)
             }
         }
     }

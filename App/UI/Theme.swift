@@ -63,7 +63,7 @@ struct PrimaryButtonStyle: ButtonStyle {
     var mint = false
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(.headline)
+            .font(.app(.headline, bold: true))
             .foregroundStyle(.white)
             .frame(maxWidth: .infinity, minHeight: 52)
             .background((mint ? Theme.mint.opacity(0.95) : Theme.fill), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
@@ -74,7 +74,7 @@ struct PrimaryButtonStyle: ButtonStyle {
 struct SoftButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(.subheadline.weight(.semibold))
+            .font(.app(.subheadline, bold: true))
             .foregroundStyle(Theme.accent)
             .padding(.horizontal, 14)
             .frame(minHeight: 44)
@@ -87,7 +87,7 @@ struct SkillBadge: View {
     let skill: Skill
     var body: some View {
         Label(skill.arabicName, systemImage: skill.symbol)
-            .font(.caption.weight(.semibold))
+            .font(.app(.caption, bold: true))
             .foregroundStyle(Theme.accent)
             .padding(.horizontal, 10).padding(.vertical, 5)
             .background(Theme.accent.opacity(0.10), in: Capsule())
@@ -112,7 +112,7 @@ struct Toast: ViewModifier {
         content.overlay(alignment: .bottom) {
             if let t = text {
                 Text(t)
-                    .font(.subheadline.weight(.semibold))
+                    .font(.app(.subheadline, bold: true))
                     .padding(.horizontal, 16).padding(.vertical, 10)
                     .background(.regularMaterial, in: Capsule())
                     .padding(.bottom, 24)

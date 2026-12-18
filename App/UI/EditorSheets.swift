@@ -47,11 +47,11 @@ struct ErrorEditorSheet: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
-                    Text("السبب (يكفي لحفظ سريع)").font(.headline)
+                    Text("السبب (يكفي لحفظ سريع)").font(.app(.headline, bold: true))
                     LazyVGrid(columns: [GridItem(.adaptive(minimum: 130), spacing: 8)], spacing: 8) {
                         ForEach(ErrorReason.allCases, id: \.self) { r in
                             Button { reason = r } label: {
-                                Text(r.arabicName).font(.subheadline).multilineTextAlignment(.center)
+                                Text(r.arabicName).font(.app(.subheadline)).multilineTextAlignment(.center)
                                     .frame(maxWidth: .infinity, minHeight: 44)
                                     .background(reason == r ? Theme.fill : Theme.field, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
                                     .foregroundStyle(reason == r ? Color.white : Color.primary)
@@ -101,7 +101,7 @@ struct ErrorEditorSheet: View {
     }
 
     private func field<C: View>(_ title: String, @ViewBuilder _ content: () -> C) -> some View {
-        VStack(alignment: .leading, spacing: 4) { Text(title).font(.caption).foregroundStyle(.secondary); content() }
+        VStack(alignment: .leading, spacing: 4) { Text(title).font(.app(.caption)).foregroundStyle(.secondary); content() }
     }
 
     private func save() {
@@ -139,13 +139,13 @@ struct PhraseEditorSheet: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
-                    Text("عبارة مفيدة من أخطائك أو من النص، مع معناها وجملة من عندك.").font(.subheadline).foregroundStyle(.secondary)
+                    Text("عبارة مفيدة من أخطائك أو من النص، مع معناها وجملة من عندك.").font(.app(.subheadline)).foregroundStyle(.secondary)
                     TextField("العبارة بالإنجليزية", text: $text).fieldBackground().englishField()
                     TextField("المعنى بالعربية", text: $meaning).fieldBackground()
                     TextField("جملة من عندك", text: $example, axis: .vertical).lineLimit(1...4).fieldBackground().englishField()
-                    if let m = message { Text(m).font(.footnote).foregroundStyle(.orange) }
+                    if let m = message { Text(m).font(.app(.footnote)).foregroundStyle(.orange) }
                     Button("احفظي العبارة") { save() }.buttonStyle(PrimaryButtonStyle())
-                    Text("ستظهر لك مراجعة بعد جلسة وبعد ثلاث جلسات، داخل وقت الجلسة.").font(.caption).foregroundStyle(.secondary)
+                    Text("ستظهر لك مراجعة بعد جلسة وبعد ثلاث جلسات، داخل وقت الجلسة.").font(.app(.caption)).foregroundStyle(.secondary)
                 }.padding(16)
             }
             .background(Theme.background)
@@ -183,7 +183,7 @@ struct NoteEditorBody: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             if let id = taskID ?? existingTaskID, let t = store.catalog.task(id) {
-                Label(general ? "ملاحظة عامة" : rtl("مرتبطة بـ «\(t.title)»"), systemImage: general ? "note.text" : "link").font(.footnote).foregroundStyle(.secondary)
+                Label(general ? "ملاحظة عامة" : rtl("مرتبطة بـ «\(t.title)»"), systemImage: general ? "note.text" : "link").font(.app(.footnote)).foregroundStyle(.secondary)
             }
             TextEditor(text: $text)
                 .focused($focused)
@@ -198,7 +198,7 @@ struct NoteEditorBody: View {
             if currentID != nil {
                 Button("احذفي الملاحظة", role: .destructive) { confirmDelete = true }.frame(minHeight: 44)
             }
-            Text("تُحفظ تلقائيًا أثناء الكتابة.").font(.caption).foregroundStyle(.secondary)
+            Text("تُحفظ تلقائيًا أثناء الكتابة.").font(.app(.caption)).foregroundStyle(.secondary)
             Spacer()
         }
         .padding(16)
@@ -276,10 +276,10 @@ struct PasteCoachSheet: View {
     var body: some View {
         NavigationStack {
             VStack(alignment: .leading, spacing: 12) {
-                Text("انسخي ردّ المدرّب في ChatGPT ثم الصقيه هنا. تبقى درجات محاولتك الأصلية كما هي، ولا يوجد اتصال آلي.").font(.subheadline).foregroundStyle(.secondary)
+                Text("انسخي ردّ المدرّب في ChatGPT ثم الصقيه هنا. تبقى درجات محاولتك الأصلية كما هي، ولا يوجد اتصال آلي.").font(.app(.subheadline)).foregroundStyle(.secondary)
                 Button { if let s = UIPasteboard.general.string { text = s } } label: { Label("الصقي من الحافظة", systemImage: "doc.on.clipboard") }
                     .buttonStyle(SoftButtonStyle())
-                Text("معاينة").font(.caption).foregroundStyle(.secondary)
+                Text("معاينة").font(.app(.caption)).foregroundStyle(.secondary)
                 TextEditor(text: $text).scrollContentBackground(.hidden).padding(10).frame(minHeight: 240)
                     .background(Theme.card, in: RoundedRectangle(cornerRadius: 14, style: .continuous)).englishField()
                 Button("احفظي كملاحظة مرتبطة بالمهمة") {

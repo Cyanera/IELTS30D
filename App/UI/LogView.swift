@@ -55,15 +55,15 @@ struct LogView: View {
         let reasons = e.topReasons(p, limit: 2)
         return VStack(alignment: .leading, spacing: 10) {
             HStack(alignment: .firstTextBaseline) {
-                Text("\(ar(e.completedSessionCount(p))) من ٣٠").font(.title2.bold())
-                Text("جلسة مكتملة").font(.subheadline).foregroundStyle(.secondary)
+                Text("\(ar(e.completedSessionCount(p))) من ٣٠").font(.app(.title2, bold: true))
+                Text("جلسة مكتملة").font(.app(.subheadline)).foregroundStyle(.secondary)
             }
             Text("الوقت الفعلي: \(p.timeLogs.isEmpty && p.activeTimer == nil ? "لم يُسجّل" : ArabicFormat.hoursMinutes(seconds: e.totalActualSeconds(p, now: Date())))")
-                .font(.subheadline)
+                .font(.app(.subheadline))
             if reasons.isEmpty {
-                Text("أكثر أسباب الأخطاء: لم تُسجّل").font(.subheadline).foregroundStyle(.secondary)
+                Text("أكثر أسباب الأخطاء: لم تُسجّل").font(.app(.subheadline)).foregroundStyle(.secondary)
             } else {
-                Text(rtl("أكثر أسباب الأخطاء: " + reasons.map { "\($0.reason.arabicName) (\(ar($0.count)))" }.joined(separator: "، "))).font(.subheadline)
+                Text(rtl("أكثر أسباب الأخطاء: " + reasons.map { "\($0.reason.arabicName) (\(ar($0.count)))" }.joined(separator: "، "))).font(.app(.subheadline))
             }
             Button { store.tab = .today } label: { Label("كمّلي من مكانك", systemImage: "arrow.uturn.left") }
                 .buttonStyle(SoftButtonStyle())
@@ -75,14 +75,14 @@ struct LogView: View {
         let b = store.catalog.plan.baseline
         let g = store.catalog.plan.goal
         return VStack(alignment: .leading, spacing: 8) {
-            Text("درجتي السابقة").font(.headline)
+            Text("درجتي السابقة").font(.app(.headline, bold: true))
             HStack {
                 Text("الإجمالي \(Band.text(b.overall))")
                 Spacer()
                 Text("L \(Band.text(b.L)) · R \(Band.text(b.R)) · W \(Band.text(b.W)) · S \(Band.text(b.S))").environment(\.layoutDirection, .leftToRight)
-            }.font(.subheadline)
+            }.font(.app(.subheadline))
             Text("الهدف: \(Band.text(g.overall)) إجمالًا. مسار تدريبي مستهدف L \(Band.text(g.L)) · R \(Band.text(g.R)) · W \(Band.text(g.W)) · S \(Band.text(g.S)). مثال يحقق المتوسط المطلوب، وليس شرط قبول جامعة ولا تنبؤًا بنتيجتك.")
-                .font(.caption).foregroundStyle(.secondary)
+                .font(.app(.caption)).foregroundStyle(.secondary)
         }.padding(.vertical, 4)
     }
 }
@@ -123,7 +123,7 @@ struct FilterBar: View {
     }
 
     private func chip(_ t: String, active: Bool) -> some View {
-        Text(t).font(.subheadline.weight(.semibold))
+        Text(t).font(.app(.subheadline, bold: true))
             .padding(.horizontal, 14).frame(minHeight: 44)
             .foregroundStyle(active ? Color.white : Theme.accent)
             .background(active ? Theme.fill : Theme.accent.opacity(0.10), in: Capsule())
@@ -149,7 +149,7 @@ struct ResultsView: View {
             Section("القياسات الكاملة الأولى (من ٤٠)") {
                 measurementRows(skill: .L)
                 measurementRows(skill: .R)
-                Text("لا تدخل هنا الإعادة ولا التدريب المتقطّع ولا المراجعة، ولا يُخلط بين نماذج أو أيام مختلفة لصنع إجمالي.").font(.caption).foregroundStyle(.secondary)
+                Text("لا تدخل هنا الإعادة ولا التدريب المتقطّع ولا المراجعة، ولا يُخلط بين نماذج أو أيام مختلفة لصنع إجمالي.").font(.app(.caption)).foregroundStyle(.secondary)
             }
             Section("درجات Band للنماذج (يدوية)") {
                 ForEach(1...4, id: \.self) { n in
@@ -157,7 +157,7 @@ struct ResultsView: View {
                         HStack {
                             Text("النموذج \(ar(n))")
                             Spacer()
-                            Text(e.overallForModel(n, p).map { "\(Band.text($0)) · تقدير تدريب" } ?? "لم تُسجّل").font(.footnote).foregroundStyle(.secondary)
+                            Text(e.overallForModel(n, p).map { "\(Band.text($0)) · تقدير تدريب" } ?? "لم تُسجّل").font(.app(.footnote)).foregroundStyle(.secondary)
                         }.frame(minHeight: 44)
                     }
                 }
@@ -183,12 +183,12 @@ struct ResultsView: View {
             ForEach(list) { a in
                 VStack(alignment: .leading, spacing: 6) {
                     HStack {
-                        Text("\(skill.arabicName) · \(rtl(a.source))").font(.subheadline)
+                        Text("\(skill.arabicName) · \(rtl(a.source))").font(.app(.subheadline))
                         Spacer()
                         Text("\(a.score ?? 0)/40").font(.subheadline.weight(.semibold).monospacedDigit()).environment(\.layoutDirection, .leftToRight)
                     }
                     ProgressView(value: Double(a.score ?? 0), total: 40).tint(Theme.accent)
-                    Text(dateText(a.date) + (a.familiar ? " · سبق حلّه" : "")).font(.caption).foregroundStyle(.secondary)
+                    Text(dateText(a.date) + (a.familiar ? " · سبق حلّه" : "")).font(.app(.caption)).foregroundStyle(.secondary)
                 }.padding(.vertical, 4)
             }
         }
@@ -197,14 +197,14 @@ struct ResultsView: View {
     private func attemptRow(_ a: Attempt) -> some View {
         HStack {
             VStack(alignment: .leading, spacing: 2) {
-                Text(rtl(a.source)).font(.subheadline)
-                Text("\(a.skill.arabicName) · \(a.kind.arabicName) · \(dateText(a.date))").font(.caption).foregroundStyle(.secondary)
+                Text(rtl(a.source)).font(.app(.subheadline))
+                Text("\(a.skill.arabicName) · \(a.kind.arabicName) · \(dateText(a.date))").font(.app(.caption)).foregroundStyle(.secondary)
             }
             Spacer()
             if let s = a.score, let t = a.total { Text("\(s)/\(t)").font(.subheadline.monospacedDigit()).environment(\.layoutDirection, .leftToRight) }
-            else if let b = a.bandManual { Text(Band.text(b)).font(.subheadline) }
-            else if let w = a.wordCount { Text("\(ar(w)) كلمة").font(.caption).foregroundStyle(.secondary) }
-            else { Text("لم تُسجّل").font(.caption).foregroundStyle(.secondary) }
+            else if let b = a.bandManual { Text(Band.text(b)).font(.app(.subheadline)) }
+            else if let w = a.wordCount { Text("\(ar(w)) كلمة").font(.app(.caption)).foregroundStyle(.secondary) }
+            else { Text("لم تُسجّل").font(.app(.caption)).foregroundStyle(.secondary) }
         }.frame(minHeight: 48)
     }
 }
@@ -272,7 +272,7 @@ struct ErrorsListView: View {
             FilterBar(filter: $filter, showStatus: true)
             if let d = store.engine.drillSuggestion(store.progress) {
                 Section("تدريب مقترح") {
-                    Text(rtl("تكرّر «\(d.reason.arabicName)» في \(d.skill.arabicName) (\(ar(d.count)) مرات). \(d.text)")).font(.subheadline)
+                    Text(rtl("تكرّر «\(d.reason.arabicName)» في \(d.skill.arabicName) (\(ar(d.count)) مرات). \(d.text)")).font(.app(.subheadline))
                 }
             }
             Section {
@@ -281,16 +281,16 @@ struct ErrorsListView: View {
                   if let wid = e.vocabWordID {
                     NavigationLink { VocabWordDetailView(wordID: wid) } label: {
                         VStack(alignment: .leading, spacing: 3) {
-                            Text(rtl(e.questionType)).font(.subheadline)
-                            Text(rtl("اخترتِ «\(e.firstAnswer)» والصحيح «\(e.correctAnswer)»")).font(.caption).foregroundStyle(.secondary)
-                            Text("الجلسة \(ar(e.day)) · \(e.status.arabicName)").font(.caption).foregroundStyle(.secondary)
+                            Text(rtl(e.questionType)).font(.app(.subheadline))
+                            Text(rtl("اخترتِ «\(e.firstAnswer)» والصحيح «\(e.correctAnswer)»")).font(.app(.caption)).foregroundStyle(.secondary)
+                            Text("الجلسة \(ar(e.day)) · \(e.status.arabicName)").font(.app(.caption)).foregroundStyle(.secondary)
                         }.frame(minHeight: 48, alignment: .leading)
                     }
                   } else {
                     Button { edit = (e.taskID, ErrorEditTarget(existing: e)) } label: {
                         VStack(alignment: .leading, spacing: 3) {
-                            Text(rtl("\(e.skill.arabicName) · سؤال \(e.questionNumber.isEmpty ? "—" : e.questionNumber) · \(e.reason.arabicName)")).font(.subheadline).foregroundStyle(.primary)
-                            Text("الجلسة \(ar(e.day)) · \(e.status.arabicName)\(e.guessedCorrect ? " · صحيح بتخمين" : "")").font(.caption).foregroundStyle(.secondary)
+                            Text(rtl("\(e.skill.arabicName) · سؤال \(e.questionNumber.isEmpty ? "—" : e.questionNumber) · \(e.reason.arabicName)")).font(.app(.subheadline)).foregroundStyle(.primary)
+                            Text("الجلسة \(ar(e.day)) · \(e.status.arabicName)\(e.guessedCorrect ? " · صحيح بتخمين" : "")").font(.app(.caption)).foregroundStyle(.secondary)
                         }.frame(minHeight: 48, alignment: .leading)
                     }
                   }
@@ -337,7 +337,7 @@ struct NotesListView: View {
                                 Text(n.day.map { "الجلسة \(ar($0))" } ?? "عامة")
                                 if let s = n.skill { Text("· \(s.arabicName)") }
                                 Text("· \(dateText(n.date))")
-                            }.font(.caption).foregroundStyle(.secondary)
+                            }.font(.app(.caption)).foregroundStyle(.secondary)
                         }.frame(minHeight: 48, alignment: .leading)
                     }
                     .swipeActions {
@@ -381,13 +381,13 @@ struct PhrasesListView: View {
             ForEach(list) { ph in
                 VStack(alignment: .leading, spacing: 4) {
                     EnglishText(text: ph.text, font: .headline)
-                    if !ph.meaning.isEmpty { Text(rtl(ph.meaning)).font(.subheadline) }
+                    if !ph.meaning.isEmpty { Text(rtl(ph.meaning)).font(.app(.subheadline)) }
                     if !ph.example.isEmpty { EnglishText(text: ph.example, font: .subheadline) }
                     HStack(spacing: 6) {
                         Text("الجلسة \(ar(ph.day))")
                         if due.contains(ph.id) { Text("· مراجعة مستحقة").foregroundStyle(.orange) }
                         else if ph.doneSteps.contains(1) && ph.doneSteps.contains(3) { Text("· تمت المراجعتان").foregroundStyle(Theme.mint) }
-                    }.font(.caption).foregroundStyle(.secondary)
+                    }.font(.app(.caption)).foregroundStyle(.secondary)
                 }
                 .padding(.vertical, 4)
                 .swipeActions { Button("احذفي", role: .destructive) { deleteID = ph.id } }

@@ -17,18 +17,18 @@ struct VocabTodayCard: View {
         } label: {
             VStack(alignment: .leading, spacing: 10) {
                 HStack {
-                    Label("مفردات اليوم", systemImage: "character.book.closed").font(.headline).foregroundStyle(Theme.accent)
+                    Label("مفردات اليوم", systemImage: "character.book.closed").font(.app(.headline, bold: true)).foregroundStyle(Theme.accent)
                     Spacer()
-                    if done { Label("مكتملة", systemImage: "checkmark.circle.fill").font(.footnote.weight(.semibold)).foregroundStyle(Theme.mint) }
-                    else { Text(ArabicFormat.minutes(VocabCatalog.minutesPerDay)).font(.footnote).foregroundStyle(.secondary) }
+                    if done { Label("مكتملة", systemImage: "checkmark.circle.fill").font(.app(.footnote, bold: true)).foregroundStyle(Theme.mint) }
+                    else { Text(ArabicFormat.minutes(VocabCatalog.minutesPerDay)).font(.app(.footnote)).foregroundStyle(.secondary) }
                 }
-                Text(rtl("\(theme) · ١٠ كلمات")).font(.subheadline).foregroundStyle(.secondary)
+                Text(rtl("\(theme) · ١٠ كلمات")).font(.app(.subheadline)).foregroundStyle(.secondary)
                 ProgressView(value: Double(rated), total: Double(VocabCatalog.wordsPerDay)).tint(done ? Theme.mint : Theme.accent)
                 HStack {
-                    Text("\(ar(rated)) من ١٠").font(.caption).foregroundStyle(.secondary)
+                    Text("\(ar(rated)) من ١٠").font(.app(.caption)).foregroundStyle(.secondary)
                     Spacer()
-                    Text(done ? "راجعي الكلمات" : (rated == 0 ? "ابدئي" : "كمّلي")).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.accent)
-                    Image(systemName: "chevron.backward").font(.footnote).foregroundStyle(Theme.accent)
+                    Text(done ? "راجعي الكلمات" : (rated == 0 ? "ابدئي" : "كمّلي")).font(.app(.subheadline, bold: true)).foregroundStyle(Theme.accent)
+                    Image(systemName: "chevron.backward").font(.app(.footnote)).foregroundStyle(Theme.accent)
                 }
             }
             .card()
@@ -51,11 +51,11 @@ struct VocabReviewCard: View {
                 HStack(spacing: 12) {
                     Image(systemName: "arrow.triangle.2.circlepath").foregroundStyle(Theme.accent)
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("مراجعة اليوم").font(.headline)
-                        Text("\(ar(due)) كلمة حان موعد مراجعتها").font(.subheadline).foregroundStyle(.secondary)
+                        Text("مراجعة اليوم").font(.app(.headline, bold: true))
+                        Text("\(ar(due)) كلمة حان موعد مراجعتها").font(.app(.subheadline)).foregroundStyle(.secondary)
                     }
                     Spacer()
-                    Image(systemName: "chevron.backward").font(.footnote).foregroundStyle(.secondary)
+                    Image(systemName: "chevron.backward").font(.app(.footnote)).foregroundStyle(.secondary)
                 }
                 .card()
             }
@@ -95,7 +95,7 @@ struct VocabDayView: View {
                         Button { move(-1, count: words.count) } label: { Label("السابقة", systemImage: "chevron.forward") }
                             .buttonStyle(SoftButtonStyle()).disabled(index == 0)
                         Spacer()
-                        Text("\(ar(index + 1)) / \(ar(words.count))").font(.footnote).foregroundStyle(.secondary)
+                        Text("\(ar(index + 1)) / \(ar(words.count))").font(.app(.footnote)).foregroundStyle(.secondary)
                         Spacer()
                         Button { move(1, count: words.count) } label: { Label("التالية", systemImage: "chevron.backward") }
                             .buttonStyle(SoftButtonStyle()).disabled(index == words.count - 1)
@@ -125,14 +125,14 @@ struct VocabDayView: View {
     private func header(_ d: VocabDay?, rated: Int) -> some View {
         VStack(alignment: .leading, spacing: 8) {
             HStack(alignment: .firstTextBaseline) {
-                Text(rtl(d?.themeAr ?? "")).font(.title3.bold())
-                Text(verbatim: d?.theme ?? "").font(.subheadline).foregroundStyle(.secondary)
+                Text(rtl(d?.themeAr ?? "")).font(.app(.title3, bold: true))
+                Text(verbatim: d?.theme ?? "").font(.app(.subheadline)).foregroundStyle(.secondary)
                     .environment(\.layoutDirection, .leftToRight)
                 Spacer()
             }
             ProgressView(value: Double(rated), total: Double(VocabCatalog.wordsPerDay)).tint(Theme.accent)
             Text("قيّمتِ \(ar(rated)) من ١٠ كلمات · \(ArabicFormat.minutes(VocabCatalog.minutesPerDay))")
-                .font(.caption).foregroundStyle(.secondary)
+                .font(.app(.caption)).foregroundStyle(.secondary)
         }
         .card()
     }
@@ -147,8 +147,8 @@ struct VocabDayView: View {
                     HStack(spacing: 10) {
                         Image(systemName: icon(st.knowledge)).foregroundStyle(color(st.knowledge)).frame(width: 24)
                         VStack(alignment: .leading, spacing: 2) {
-                            Text(verbatim: w.en).font(.body.weight(.semibold)).environment(\.layoutDirection, .leftToRight)
-                            Text(rtl(w.ar)).font(.footnote).foregroundStyle(.secondary)
+                            Text(verbatim: w.en).font(.app(.body, bold: true)).environment(\.layoutDirection, .leftToRight)
+                            Text(rtl(w.ar)).font(.app(.footnote)).foregroundStyle(.secondary)
                         }
                         Spacer()
                         if st.favorite { Image(systemName: "star.fill").foregroundStyle(.yellow) }
@@ -187,7 +187,7 @@ struct VocabDayView: View {
         VStack(alignment: .leading, spacing: 12) {
             if let f = first {
                 Label("نتيجة محاولتك الأولى: \(ar(f.score)) من \(ar(f.total))", systemImage: "checkmark.seal.fill")
-                    .font(.subheadline.weight(.semibold)).foregroundStyle(Theme.mint)
+                    .font(.app(.subheadline, bold: true)).foregroundStyle(Theme.mint)
             }
             if rated == VocabCatalog.wordsPerDay {
                 NavigationLink { VocabQuizView(day: day) } label: {
@@ -195,8 +195,8 @@ struct VocabDayView: View {
                 }
                 .buttonStyle(PrimaryButtonStyle(mint: first == nil))
             } else {
-                Text("بعد تقييم الكلمات العشر يُفتح اختبار اليوم (\(ar(rated)) من ١٠).").font(.footnote).foregroundStyle(.secondary)
-                Text("ابدئي اختبار اليوم").font(.headline).foregroundStyle(.white)
+                Text("بعد تقييم الكلمات العشر يُفتح اختبار اليوم (\(ar(rated)) من ١٠).").font(.app(.footnote)).foregroundStyle(.secondary)
+                Text("ابدئي اختبار اليوم").font(.app(.headline, bold: true)).foregroundStyle(.white)
                     .frame(maxWidth: .infinity, minHeight: 52)
                     .background(Color.gray.opacity(0.45), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
                     .accessibilityHint("غير متاح قبل تقييم الكلمات العشر")
@@ -227,15 +227,15 @@ struct FlashcardView: View {
             VStack(spacing: 10) {
                 HStack {
                     Button { store.mutateVocab { p, ve, _ in ve.toggleFavorite(word.id, &p) } } label: {
-                        Image(systemName: st.favorite ? "star.fill" : "star").font(.title3).foregroundStyle(st.favorite ? Color.yellow : Color.secondary)
+                        Image(systemName: st.favorite ? "star.fill" : "star").font(.app(.title3)).foregroundStyle(st.favorite ? Color.yellow : Color.secondary)
                     }
                     .frame(minWidth: 44, minHeight: 44)
                     .accessibilityLabel(st.favorite ? "إزالة من المفضلة" : "إضافة إلى المفضلة")
                     Spacer()
-                    Text(word.posArabic).font(.caption.weight(.semibold)).foregroundStyle(Theme.accent)
+                    Text(word.posArabic).font(.app(.caption, bold: true)).foregroundStyle(Theme.accent)
                         .padding(.horizontal, 10).padding(.vertical, 5).background(Theme.accent.opacity(0.10), in: Capsule())
                     Spacer()
-                    Button { SpeechService.shared.speak(word.en) } label: { Image(systemName: "speaker.wave.2.fill").font(.title3) }
+                    Button { SpeechService.shared.speak(word.en) } label: { Image(systemName: "speaker.wave.2.fill").font(.app(.title3)) }
                         .frame(minWidth: 44, minHeight: 44)
                         .accessibilityLabel("نطق الكلمة بالإنجليزية البريطانية")
                 }
@@ -244,7 +244,7 @@ struct FlashcardView: View {
                     .multilineTextAlignment(.center).minimumScaleFactor(0.6).lineLimit(2)
                     .environment(\.layoutDirection, .leftToRight)
                 if !revealed {
-                    Text("اضغطي على البطاقة لإظهار التفاصيل").font(.footnote).foregroundStyle(.secondary).padding(.bottom, 6)
+                    Text("اضغطي على البطاقة لإظهار التفاصيل").font(.app(.footnote)).foregroundStyle(.secondary).padding(.bottom, 6)
                 }
             }
             .padding(.horizontal, 12).padding(.top, 4).padding(.bottom, 8)
@@ -263,12 +263,12 @@ struct FlashcardView: View {
         VStack(alignment: .leading, spacing: 14) {
             VocabWordBody(word: word)
             VStack(alignment: .leading, spacing: 6) {
-                Text("جملتي بالكلمة").font(.caption).foregroundStyle(.secondary)
+                Text("جملتي بالكلمة").font(.app(.caption)).foregroundStyle(.secondary)
                 TextField("اكتبي جملة من إنشائك…", text: sentenceBinding, axis: .vertical)
                     .lineLimit(2...5).fieldBackground().englishField()
             }
             VStack(alignment: .leading, spacing: 6) {
-                Text("ما مستوى معرفتك بها؟").font(.caption).foregroundStyle(.secondary)
+                Text("ما مستوى معرفتك بها؟").font(.app(.caption)).foregroundStyle(.secondary)
                 HStack(spacing: 8) {
                     ForEach(VocabKnowledge.allCases, id: \.self) { k in knowledgeButton(k, selected: st.knowledge == k) }
                 }
@@ -280,7 +280,7 @@ struct FlashcardView: View {
     private func knowledgeButton(_ k: VocabKnowledge, selected: Bool) -> some View {
         let tint: Color = k == .know ? Theme.mint : (k == .review ? .orange : Theme.accent)
         return Button { store.mutateVocab { p, ve, now in ve.rate(word.id, k, now: now, &p) } } label: {
-            Text(k.arabic).font(.footnote.weight(.semibold)).multilineTextAlignment(.center)
+            Text(k.arabic).font(.app(.footnote, bold: true)).multilineTextAlignment(.center)
                 .frame(maxWidth: .infinity, minHeight: 48)
                 .foregroundStyle(selected ? tint : Color.primary)
                 .background(selected ? tint.opacity(0.16) : Theme.field, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
@@ -302,10 +302,10 @@ struct VocabWordBody: View {
                     Button { SpeechService.shared.speak(word.example) } label: { Image(systemName: "speaker.wave.2") }
                         .frame(minWidth: 44, minHeight: 44).accessibilityLabel("نطق المثال")
                 }
-                Text(rtl(word.exampleAr)).font(.subheadline).foregroundStyle(.secondary)
+                Text(rtl(word.exampleAr)).font(.app(.subheadline)).foregroundStyle(.secondary)
             }
             VStack(alignment: .leading, spacing: 4) {
-                Text("تراكيب شائعة (Collocations)").font(.caption).foregroundStyle(.secondary)
+                Text("تراكيب شائعة (Collocations)").font(.app(.caption)).foregroundStyle(.secondary)
                 ForEach(word.collocations, id: \.self) { c in
                     EnglishText(text: "• " + c, font: .subheadline)
                 }
@@ -350,9 +350,9 @@ struct VocabQuizView: View {
         let q = item.question
         return VStack(alignment: .leading, spacing: 14) {
             ProgressView(value: Double(index + 1), total: Double(items.count)).tint(Theme.accent)
-            Text("سؤال \(ar(index + 1)) من \(ar(items.count))").font(.caption).foregroundStyle(.secondary)
+            Text("سؤال \(ar(index + 1)) من \(ar(items.count))").font(.app(.caption)).foregroundStyle(.secondary)
             VStack(alignment: .leading, spacing: 10) {
-                Text(q.kind == .meaning ? "ما معنى هذه الكلمة؟" : "اختاري الكلمة المناسبة للفراغ").font(.subheadline).foregroundStyle(.secondary)
+                Text(q.kind == .meaning ? "ما معنى هذه الكلمة؟" : "اختاري الكلمة المناسبة للفراغ").font(.app(.subheadline)).foregroundStyle(.secondary)
                 HStack(alignment: .top) {
                     EnglishText(text: item.prompt, font: .vocab(q.kind == .meaning ? 28 : 20, relativeTo: .title2, bold: q.kind == .meaning))
                     if q.kind == .meaning {
@@ -369,8 +369,8 @@ struct VocabQuizView: View {
                 VStack(alignment: .leading, spacing: 8) {
                     Label(c == q.wordID ? "إجابة صحيحة" : "إجابة خاطئة",
                           systemImage: c == q.wordID ? "checkmark.circle.fill" : "xmark.circle.fill")
-                        .font(.headline).foregroundStyle(c == q.wordID ? Theme.mint : Color.red)
-                    Text(rtl(store.vocab.explanation(for: q, chosen: c))).font(.subheadline)
+                        .font(.app(.headline, bold: true)).foregroundStyle(c == q.wordID ? Theme.mint : Color.red)
+                    Text(rtl(store.vocab.explanation(for: q, chosen: c))).font(.app(.subheadline))
                 }
                 .card()
                 Button(index == items.count - 1 ? "أنهي الاختبار" : "السؤال التالي") { next() }
@@ -392,7 +392,7 @@ struct VocabQuizView: View {
                 if locked && isCorrect { Image(systemName: "checkmark.circle.fill").foregroundStyle(Theme.mint) }
                 if locked && isChosen && !isCorrect { Image(systemName: "xmark.circle.fill").foregroundStyle(Color.red) }
             }
-            .font(.body)
+            .font(.app(.body))
             .padding(.horizontal, 14)
             .frame(maxWidth: .infinity, minHeight: 54, alignment: .leading)
             .background(Theme.card, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
@@ -424,18 +424,18 @@ struct VocabQuizView: View {
             VStack(spacing: 6) {
                 Text("\(ar(r.score)) / \(ar(r.total))").font(.system(size: 44, weight: .bold)).foregroundStyle(r.score >= 8 ? Theme.mint : Theme.accent)
                 Text(r.isFirst ? "هذه محاولتك الأولى وقد حُفظت نتيجتها." : "محاولة إضافية. تبقى نتيجة محاولتك الأولى هي المحفوظة في الإحصائيات.")
-                    .font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
+                    .font(.app(.footnote)).foregroundStyle(.secondary).multilineTextAlignment(.center)
             }
             .frame(maxWidth: .infinity).card()
             if !r.wrongWordIDs.isEmpty {
                 VStack(alignment: .leading, spacing: 10) {
-                    Text(r.isFirst ? "انتقلت هذه الكلمات إلى المراجعة وسجل الأخطاء" : "كلمات أخطأتِ فيها").font(.headline)
+                    Text(r.isFirst ? "انتقلت هذه الكلمات إلى المراجعة وسجل الأخطاء" : "كلمات أخطأتِ فيها").font(.app(.headline, bold: true))
                     ForEach(r.wrongWordIDs, id: \.self) { id in
                         if let w = store.vocab.word(id) {
                             HStack {
-                                Text(verbatim: w.en).font(.body.weight(.semibold)).environment(\.layoutDirection, .leftToRight)
+                                Text(verbatim: w.en).font(.app(.body, bold: true)).environment(\.layoutDirection, .leftToRight)
                                 Spacer()
-                                Text(rtl(w.ar)).font(.footnote).foregroundStyle(.secondary)
+                                Text(rtl(w.ar)).font(.app(.footnote)).foregroundStyle(.secondary)
                             }.frame(minHeight: 36)
                         }
                     }
@@ -482,17 +482,17 @@ struct VocabReviewView: View {
     private var emptyState: some View {
         let next = store.vocabEngine.reviewQueue(store.progress).first.flatMap { store.vocabEngine.state($0.id, store.progress).dueDate }
         return VStack(spacing: 10) {
-            Image(systemName: "checkmark.seal").font(.largeTitle).foregroundStyle(Theme.mint)
-            Text("لا مراجعة مستحقة الآن").font(.headline)
-            if let n = next { Text("أقرب موعد: \(n)").font(.footnote).foregroundStyle(.secondary).environment(\.layoutDirection, .leftToRight) }
+            Image(systemName: "checkmark.seal").font(.app(.largeTitle)).foregroundStyle(Theme.mint)
+            Text("لا مراجعة مستحقة الآن").font(.app(.headline, bold: true))
+            if let n = next { Text("أقرب موعد: \(n)").font(.app(.footnote)).foregroundStyle(.secondary).environment(\.layoutDirection, .leftToRight) }
         }.frame(maxWidth: .infinity).card()
     }
 
     private var doneState: some View {
         VStack(spacing: 12) {
-            Image(systemName: "checkmark.seal.fill").font(.largeTitle).foregroundStyle(Theme.mint)
-            Text("أنهيتِ مراجعة اليوم").font(.headline)
-            Text("تذكّرتِ \(ar(remembered)) من \(ar(queue.count)). الكلمات التي نسيتِها تعود غدًا.").font(.subheadline).foregroundStyle(.secondary).multilineTextAlignment(.center)
+            Image(systemName: "checkmark.seal.fill").font(.app(.largeTitle)).foregroundStyle(Theme.mint)
+            Text("أنهيتِ مراجعة اليوم").font(.app(.headline, bold: true))
+            Text("تذكّرتِ \(ar(remembered)) من \(ar(queue.count)). الكلمات التي نسيتِها تعود غدًا.").font(.app(.subheadline)).foregroundStyle(.secondary).multilineTextAlignment(.center)
             Button("تم") { dismiss() }.buttonStyle(PrimaryButtonStyle(mint: true))
         }.frame(maxWidth: .infinity).card()
     }
@@ -501,17 +501,17 @@ struct VocabReviewView: View {
         let st = store.vocabEngine.state(w.id, store.progress)
         return VStack(spacing: 14) {
             ProgressView(value: Double(index), total: Double(queue.count)).tint(Theme.accent)
-            Text("\(ar(index + 1)) من \(ar(queue.count)) · المرحلة \(ar(st.stage + 1)) من ٤").font(.caption).foregroundStyle(.secondary)
+            Text("\(ar(index + 1)) من \(ar(queue.count)) · المرحلة \(ar(st.stage + 1)) من ٤").font(.app(.caption)).foregroundStyle(.secondary)
             VStack(spacing: 10) {
                 HStack {
                     Spacer()
-                    Button { SpeechService.shared.speak(w.en) } label: { Image(systemName: "speaker.wave.2.fill").font(.title3) }
+                    Button { SpeechService.shared.speak(w.en) } label: { Image(systemName: "speaker.wave.2.fill").font(.app(.title3)) }
                         .frame(minWidth: 44, minHeight: 44).accessibilityLabel("نطق الكلمة")
                 }
                 Text(verbatim: w.en).font(.vocab(34, relativeTo: .largeTitle, bold: true)).multilineTextAlignment(.center)
                     .minimumScaleFactor(0.6).environment(\.layoutDirection, .leftToRight)
                 if !revealed {
-                    Text("تذكّري المعنى أولًا، ثم اضغطي لإظهار الجواب").font(.footnote).foregroundStyle(.secondary).padding(.bottom, 8)
+                    Text("تذكّري المعنى أولًا، ثم اضغطي لإظهار الجواب").font(.app(.footnote)).foregroundStyle(.secondary).padding(.bottom, 8)
                 }
             }
             .padding(12).frame(maxWidth: .infinity)
@@ -595,8 +595,8 @@ struct VocabHomeView: View {
 
     private func tile(_ title: String, _ value: String) -> some View {
         VStack(alignment: .leading, spacing: 4) {
-            Text(title).font(.caption).foregroundStyle(.secondary)
-            Text(value).font(.title3.bold()).foregroundStyle(Theme.accent).minimumScaleFactor(0.7).lineLimit(1)
+            Text(title).font(.app(.caption)).foregroundStyle(.secondary)
+            Text(value).font(.app(.title3, bold: true)).foregroundStyle(Theme.accent).minimumScaleFactor(0.7).lineLimit(1)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(12)
@@ -608,13 +608,13 @@ struct VocabHomeView: View {
         let rated = ve.ratedCount(day: d.day, p)
         let first = ve.firstAttempt(day: d.day, p)
         return HStack(spacing: 10) {
-            Text(ar(d.day)).font(.footnote.bold()).foregroundStyle(.secondary).frame(width: 24)
+            Text(ar(d.day)).font(.app(.footnote, bold: true)).foregroundStyle(.secondary).frame(width: 24)
             VStack(alignment: .leading, spacing: 2) {
-                Text(rtl(d.themeAr)).font(.subheadline)
-                Text("\(ar(rated)) من ١٠ كلمات").font(.caption).foregroundStyle(.secondary)
+                Text(rtl(d.themeAr)).font(.app(.subheadline))
+                Text("\(ar(rated)) من ١٠ كلمات").font(.app(.caption)).foregroundStyle(.secondary)
             }
             Spacer()
-            if let f = first { Text("\(ar(f.score))/\(ar(f.total))").font(.footnote.weight(.semibold)).foregroundStyle(Theme.mint) }
+            if let f = first { Text("\(ar(f.score))/\(ar(f.total))").font(.app(.footnote, bold: true)).foregroundStyle(Theme.mint) }
             else if ve.isCompleted(day: d.day, p) { Image(systemName: "checkmark.circle.fill").foregroundStyle(Theme.mint) }
         }.frame(minHeight: 48)
     }
@@ -633,12 +633,12 @@ struct VocabWordListView: View {
                 NavigationLink { VocabWordDetailView(wordID: w.id) } label: {
                     HStack {
                         VStack(alignment: .leading, spacing: 2) {
-                            Text(verbatim: w.en).font(.body.weight(.semibold)).environment(\.layoutDirection, .leftToRight)
-                            Text(rtl(w.ar)).font(.footnote).foregroundStyle(.secondary)
+                            Text(verbatim: w.en).font(.app(.body, bold: true)).environment(\.layoutDirection, .leftToRight)
+                            Text(rtl(w.ar)).font(.app(.footnote)).foregroundStyle(.secondary)
                         }
                         Spacer()
                         if showDue, let d = store.vocabEngine.state(w.id, store.progress).dueDate {
-                            Text(d).font(.caption).foregroundStyle(.secondary).environment(\.layoutDirection, .leftToRight)
+                            Text(d).font(.app(.caption)).foregroundStyle(.secondary).environment(\.layoutDirection, .leftToRight)
                         }
                     }.frame(minHeight: 48)
                 }
@@ -660,7 +660,7 @@ struct VocabWordDetailView: View {
                 VStack(alignment: .leading, spacing: 14) {
                     HStack {
                         Text(verbatim: w.en).font(.vocab(32, relativeTo: .largeTitle, bold: true)).environment(\.layoutDirection, .leftToRight)
-                        Text(w.posArabic).font(.caption).foregroundStyle(.secondary)
+                        Text(w.posArabic).font(.app(.caption)).foregroundStyle(.secondary)
                         Spacer()
                         Button { SpeechService.shared.speak(w.en) } label: { Image(systemName: "speaker.wave.2.fill") }
                             .frame(minWidth: 44, minHeight: 44).accessibilityLabel("نطق الكلمة")
@@ -672,7 +672,7 @@ struct VocabWordDetailView: View {
                     VocabWordBody(word: w).card()
                     if !st.sentence.isEmpty {
                         VStack(alignment: .leading, spacing: 4) {
-                            Text("جملتي").font(.caption).foregroundStyle(.secondary)
+                            Text("جملتي").font(.app(.caption)).foregroundStyle(.secondary)
                             EnglishText(text: st.sentence)
                         }.card()
                     }
@@ -700,8 +700,8 @@ struct VocabCoachSheet: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     Text("تُنسخ إلى الحافظة فقط، وتلصقينها بنفسك في ChatGPT. لا إرسال تلقائي، ولا تدخل ملاحظاتك الخاصة.")
-                        .font(.subheadline).foregroundStyle(.secondary)
-                    Text("معاينة قابلة للتحرير").font(.caption).foregroundStyle(.secondary)
+                        .font(.app(.subheadline)).foregroundStyle(.secondary)
+                    Text("معاينة قابلة للتحرير").font(.app(.caption)).foregroundStyle(.secondary)
                     TextEditor(text: $text)
                         .scrollContentBackground(.hidden)
                         .padding(10).frame(minHeight: 340)

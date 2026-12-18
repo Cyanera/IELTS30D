@@ -58,3 +58,27 @@ extension Font {
         return .system(size: size, weight: bold ? .bold : .regular)
     }
 }
+
+extension Font {
+    /// خط التطبيق كله: «ثمانية» إن وُجد، وإلا خط النظام بالمظهر نفسه. يتبع Dynamic Type.
+    static func app(_ style: Font.TextStyle, bold: Bool = false) -> Font {
+        if let n = bold ? AppFont.boldName : AppFont.regularName {
+            let size: CGFloat
+            switch style {
+            case .largeTitle: size = 34
+            case .title: size = 28
+            case .title2: size = 22
+            case .title3: size = 20
+            case .headline, .body: size = 17
+            case .callout: size = 16
+            case .subheadline: size = 15
+            case .footnote: size = 13
+            case .caption: size = 12
+            case .caption2: size = 11
+            @unknown default: size = 17
+            }
+            return .custom(n, size: size, relativeTo: style)
+        }
+        return .system(style, design: nil, weight: bold ? .semibold : nil)
+    }
+}

@@ -40,15 +40,15 @@ struct ListeningReadingSection: View {
 
     private var answersCard: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text("إجاباتي").font(.headline)
-            Text("اختيارية. اكتبي ما سمعتِه وضعي «خمّنت» بجانب ما خمّنتِه، دون حاجة لفتح الموقع داخل التطبيق.").font(.footnote).foregroundStyle(.secondary)
+            Text("إجاباتي").font(.app(.headline, bold: true))
+            Text("اختيارية. اكتبي ما سمعتِه وضعي «خمّنت» بجانب ما خمّنتِه، دون حاجة لفتح الموقع داخل التطبيق.").font(.app(.footnote)).foregroundStyle(.secondary)
             ForEach(0..<slots, id: \.self) { i in
                 HStack(spacing: 8) {
-                    Text(ar(i + 1)).font(.footnote.weight(.bold)).frame(width: 24).foregroundStyle(.secondary)
+                    Text(ar(i + 1)).font(.app(.footnote, bold: true)).frame(width: 24).foregroundStyle(.secondary)
                     TextField("الإجابة", text: answerBinding(i)).fieldBackground().englishField()
                     Button { toggleGuess(i) } label: {
                         Label("خمّنت", systemImage: guessBinding(i) ? "questionmark.circle.fill" : "questionmark.circle")
-                            .font(.caption.weight(.semibold))
+                            .font(.app(.caption, bold: true))
                             .foregroundStyle(guessBinding(i) ? .orange : .secondary)
                             .frame(minWidth: 64, minHeight: 44)
                     }
@@ -56,7 +56,7 @@ struct ListeningReadingSection: View {
                     .accessibilityValue(guessBinding(i) ? "مفعّل" : "غير مفعّل")
                 }
             }
-            Text("أو الصقي الأجوبة كسطور:").font(.footnote).foregroundStyle(.secondary).padding(.top, 4)
+            Text("أو الصقي الأجوبة كسطور:").font(.app(.footnote)).foregroundStyle(.secondary).padding(.top, 4)
             TextField("سطر لكل إجابة", text: store.draftBinding(task.id, \.pastedAnswers), axis: .vertical)
                 .lineLimit(3...8).fieldBackground().englishField()
             Button("وزّعي السطور على الحقول") { distributePasted() }.buttonStyle(SoftButtonStyle())
@@ -105,20 +105,20 @@ struct ListeningReadingSection: View {
 
     private var attemptCard: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text(editingID == nil ? "سجّلي المحاولة" : "تعديل محاولة").font(.headline)
+            Text(editingID == nil ? "سجّلي المحاولة" : "تعديل محاولة").font(.app(.headline, bold: true))
             labeled("المصدر أو النموذج") { TextField("مثلًا Listening Practice 2", text: $source).fieldBackground().englishField() }
             Picker("النوع", selection: $kind) {
                 ForEach(AttemptKind.allCases, id: \.self) { Text($0.arabicName).tag($0) }
             }.pickerStyle(.menu).frame(minHeight: 44)
             if kind == .interrupted {
-                Text("التدريب المتقطّع يُحفظ لكن لا يدخل في قياساتك المتصلة.").font(.footnote).foregroundStyle(.secondary)
+                Text("التدريب المتقطّع يُحفظ لكن لا يدخل في قياساتك المتصلة.").font(.app(.footnote)).foregroundStyle(.secondary)
             }
             if isFullListening {
-                Text("درجة كل جزء من ١٠").font(.subheadline.weight(.semibold))
+                Text("درجة كل جزء من ١٠").font(.app(.subheadline, bold: true))
                 HStack(spacing: 8) {
                     ForEach(0..<4, id: \.self) { i in
                         VStack(spacing: 4) {
-                            Text("جزء \(ar(i + 1))").font(.caption2).foregroundStyle(.secondary)
+                            Text("جزء \(ar(i + 1))").font(.app(.caption2)).foregroundStyle(.secondary)
                             TextField("—", text: $parts[i]).keyboardType(.numbersAndPunctuation).multilineTextAlignment(.center)
                                 .fieldBackground().englishField()
                         }
@@ -126,9 +126,9 @@ struct ListeningReadingSection: View {
                 }
                 let ints = parts.map { NumberParsing.int($0) }
                 if let t = Scoring.listeningTotal(ints) {
-                    Label("المجموع: \(t) / 40", systemImage: "sum").font(.subheadline.weight(.semibold)).foregroundStyle(Theme.accent)
+                    Label("المجموع: \(t) / 40", systemImage: "sum").font(.app(.subheadline, bold: true)).foregroundStyle(Theme.accent)
                 } else {
-                    Text("المجموع: لم يُحسب (يلزم إدخال الأجزاء الأربعة)").font(.footnote).foregroundStyle(.secondary)
+                    Text("المجموع: لم يُحسب (يلزم إدخال الأجزاء الأربعة)").font(.app(.footnote)).foregroundStyle(.secondary)
                 }
             } else {
                 HStack(spacing: 12) {
@@ -137,7 +137,7 @@ struct ListeningReadingSection: View {
                 }
             }
             if isFullReading {
-                Text("وقت كل قطعة (دقائق، اختياري)").font(.subheadline.weight(.semibold))
+                Text("وقت كل قطعة (دقائق، اختياري)").font(.app(.subheadline, bold: true))
                 HStack(spacing: 8) {
                     ForEach(0..<3, id: \.self) { i in
                         TextField("قطعة \(ar(i + 1))", text: $passageTimes[i]).keyboardType(.numbersAndPunctuation)
@@ -151,7 +151,7 @@ struct ListeningReadingSection: View {
                 Toggle("سبق لي حلّ هذا النموذج", isOn: $familiar).frame(minHeight: 44)
             }
             labeled("مقتطف الدليل (اختياري)") { TextField("الجملة الدالة نصًّا", text: $evidence, axis: .vertical).lineLimit(1...4).fieldBackground().englishField() }
-            if let m = message { Text(m).font(.footnote).foregroundStyle(.orange) }
+            if let m = message { Text(m).font(.app(.footnote)).foregroundStyle(.orange) }
             HStack {
                 Button(editingID == nil ? "احفظي المحاولة" : "احفظي التعديل") { save() }.buttonStyle(PrimaryButtonStyle())
             }
@@ -174,7 +174,7 @@ struct ListeningReadingSection: View {
 
     private func labeled<C: View>(_ title: String, @ViewBuilder _ content: () -> C) -> some View {
         VStack(alignment: .leading, spacing: 4) {
-            Text(title).font(.caption).foregroundStyle(.secondary)
+            Text(title).font(.app(.caption)).foregroundStyle(.secondary)
             content()
         }
     }
@@ -184,13 +184,13 @@ struct ListeningReadingSection: View {
         return Group {
             if !list.isEmpty {
                 VStack(alignment: .leading, spacing: 8) {
-                    Text("محاولات محفوظة").font(.headline)
+                    Text("محاولات محفوظة").font(.app(.headline, bold: true))
                     ForEach(list) { a in
                         Button { load(a) } label: {
                             HStack {
                                 VStack(alignment: .leading, spacing: 2) {
-                                    Text(rtl(a.source)).font(.subheadline).foregroundStyle(.primary)
-                                    Text("\(a.kind.arabicName) · \(dateText(a.date))").font(.caption).foregroundStyle(.secondary)
+                                    Text(rtl(a.source)).font(.app(.subheadline)).foregroundStyle(.primary)
+                                    Text("\(a.kind.arabicName) · \(dateText(a.date))").font(.app(.caption)).foregroundStyle(.secondary)
                                 }
                                 Spacer()
                                 Text(scoreLabel(a)).font(.subheadline.weight(.semibold).monospacedDigit()).foregroundStyle(Theme.accent)

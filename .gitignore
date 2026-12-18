@@ -2,3 +2,6 @@
 *.xcuserstate
 xcuserdata/
 .DS_Store
+*.otf
+*.ttf
+IELTS30D-with-font.zip

@@ -14,7 +14,7 @@ struct PlanView: View {
                             NavigationLink { SessionDetailView(day: d.day) } label: { SessionRow(day: d.day) }
                         }
                     } header: {
-                        Text(rtl(name)).font(.subheadline.weight(.semibold)).textCase(nil)
+                        Text(rtl(name)).font(.app(.subheadline, bold: true)).textCase(nil)
                     }
                 }
                 Section {
@@ -44,9 +44,9 @@ struct PlanView: View {
         let done = e.completedSessionCount(store.progress)
         return Section {
             VStack(alignment: .leading, spacing: 8) {
-                Text("أنهيتِ \(ar(done)) من ٣٠ جلسة").font(.headline)
+                Text("أنهيتِ \(ar(done)) من ٣٠ جلسة").font(.app(.headline, bold: true))
                 ProgressView(value: Double(done), total: 30).tint(Theme.mint).accessibilityLabel("تقدّم الخطة")
-                Text("الرقم هو ما يحكم تقدّمك، حتى لو تجاوز التدريب ثلاثين يومًا تقويميًا.").font(.caption).foregroundStyle(.secondary)
+                Text("الرقم هو ما يحكم تقدّمك، حتى لو تجاوز التدريب ثلاثين يومًا تقويميًا.").font(.app(.caption)).foregroundStyle(.secondary)
                 if done == 30 {
                     NavigationLink { ScrollView { MonthSummaryCard().padding() }.background(Theme.background).navigationTitle("ملخص الشهر") } label: {
                         Label("ملخص الشهر", systemImage: "flag.checkered")
@@ -71,17 +71,17 @@ struct SessionRow: View {
         HStack(spacing: 12) {
             ZStack {
                 Circle().fill(closed ? Theme.mintSoft : Theme.accent.opacity(0.08))
-                if closed { Image(systemName: "checkmark").font(.footnote.bold()).foregroundStyle(Theme.mint) }
-                else { Text(ar(day)).font(.footnote.weight(.bold)).foregroundStyle(Theme.accent) }
+                if closed { Image(systemName: "checkmark").font(.app(.footnote, bold: true)).foregroundStyle(Theme.mint) }
+                else { Text(ar(day)).font(.app(.footnote, bold: true)).foregroundStyle(Theme.accent) }
             }.frame(width: 34, height: 34)
             VStack(alignment: .leading, spacing: 3) {
-                Text(rtl(d.title)).font(.subheadline.weight(.semibold)).multilineTextAlignment(.leading)
+                Text(rtl(d.title)).font(.app(.subheadline, bold: true)).multilineTextAlignment(.leading)
                 HStack(spacing: 6) {
                     Text(ArabicFormat.minutes(e.plannedMinutes(day: day, p)))
                     Text("· \(ar(done))/\(ar(total))")
                     if let n = d.bookTest { Text("· نموذج \(ar(n))").foregroundStyle(Theme.accent) }
                     if current { Text("· الحالية").foregroundStyle(Theme.mint).fontWeight(.semibold) }
-                }.font(.caption).foregroundStyle(.secondary)
+                }.font(.app(.caption)).foregroundStyle(.secondary)
             }
         }
         .frame(minHeight: 52)
@@ -97,7 +97,7 @@ struct ResourceRow: View {
     let resource: PlanResource
     var body: some View {
         HStack {
-            Text(rtl(resource.label)).font(.subheadline)
+            Text(rtl(resource.label)).font(.app(.subheadline))
             Spacer()
             Button { copyToPasteboard(resource.url); store.toast = "تم نسخ الرابط" } label: { Image(systemName: "doc.on.doc").frame(width: 44, height: 44) }
                 .accessibilityLabel("انسخي الرابط")
@@ -124,12 +124,12 @@ struct SessionDetailView: View {
         List {
             Section {
                 VStack(alignment: .leading, spacing: 8) {
-                    Text(rtl(d.title)).font(.title3.bold())
-                    Text(sessionSubtitle(d, e, p)).font(.subheadline).foregroundStyle(.secondary)
-                    if let s = p.sessionStarted[DayKey.key(day)] { Text("بدأتِ في \(dateText(s))").font(.caption).foregroundStyle(.secondary) }
-                    if let c = p.sessionClosed[DayKey.key(day)] { Text("أُنهيت في \(dateText(c))").font(.caption).foregroundStyle(Theme.mint) }
-                    if p.shortCloseDays.contains(day) { Text("ختام مختصر").font(.caption).foregroundStyle(.orange) }
-                    Text("فتح الجلسة للقراءة لا يغيّر موضع استئنافك.").font(.caption).foregroundStyle(.secondary)
+                    Text(rtl(d.title)).font(.app(.title3, bold: true))
+                    Text(sessionSubtitle(d, e, p)).font(.app(.subheadline)).foregroundStyle(.secondary)
+                    if let s = p.sessionStarted[DayKey.key(day)] { Text("بدأتِ في \(dateText(s))").font(.app(.caption)).foregroundStyle(.secondary) }
+                    if let c = p.sessionClosed[DayKey.key(day)] { Text("أُنهيت في \(dateText(c))").font(.app(.caption)).foregroundStyle(Theme.mint) }
+                    if p.shortCloseDays.contains(day) { Text("ختام مختصر").font(.app(.caption)).foregroundStyle(.orange) }
+                    Text("فتح الجلسة للقراءة لا يغيّر موضع استئنافك.").font(.app(.caption)).foregroundStyle(.secondary)
                 }
             }
             Section {
@@ -137,8 +137,8 @@ struct SessionDetailView: View {
                     HStack(spacing: 10) {
                         Image(systemName: "character.book.closed").foregroundStyle(Theme.accent).frame(width: 22)
                         VStack(alignment: .leading, spacing: 2) {
-                            Text("مفردات اليوم").font(.subheadline)
-                            Text("١٠ كلمات · \(ArabicFormat.minutes(VocabCatalog.minutesPerDay))").font(.caption).foregroundStyle(.secondary)
+                            Text("مفردات اليوم").font(.app(.subheadline))
+                            Text("١٠ كلمات · \(ArabicFormat.minutes(VocabCatalog.minutesPerDay))").font(.app(.caption)).foregroundStyle(.secondary)
                         }
                         Spacer()
                         if store.vocabEngine.isCompleted(day: day, p) { Image(systemName: "checkmark.circle.fill").foregroundStyle(Theme.mint) }
@@ -149,10 +149,10 @@ struct SessionDetailView: View {
                 ForEach(Array(tasks.enumerated()), id: \.element.id) { i, t in
                     NavigationLink { TaskWorkView(taskID: t.id) } label: {
                         HStack(spacing: 10) {
-                            Text(ar(i + 1)).font(.footnote.bold()).foregroundStyle(.secondary).frame(width: 22)
+                            Text(ar(i + 1)).font(.app(.footnote, bold: true)).foregroundStyle(.secondary).frame(width: 22)
                             VStack(alignment: .leading, spacing: 2) {
-                                Text(rtl(t.title)).font(.subheadline)
-                                Text("\(t.skill.arabicName) · \(ArabicFormat.minutes(t.minutes)) · \(t.mode.arabicName)").font(.caption).foregroundStyle(.secondary)
+                                Text(rtl(t.title)).font(.app(.subheadline))
+                                Text("\(t.skill.arabicName) · \(ArabicFormat.minutes(t.minutes)) · \(t.mode.arabicName)").font(.app(.caption)).foregroundStyle(.secondary)
                             }
                             Spacer()
                             StatusMark(status: e.record(t.id, p).status).labelStyle(.iconOnly)

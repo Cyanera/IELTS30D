@@ -60,11 +60,11 @@ struct TaskWorkView: View {
         VStack(alignment: .leading, spacing: 12) {
             HStack {
                 SkillBadge(skill: task.skill)
-                Text(task.mode.arabicName).font(.caption.weight(.semibold)).foregroundStyle(.secondary)
+                Text(task.mode.arabicName).font(.app(.caption, bold: true)).foregroundStyle(.secondary)
                 Spacer()
-                StatusMark(status: rec.status).font(.caption)
+                StatusMark(status: rec.status).font(.app(.caption))
             }
-            Text(rtl(task.instruction)).font(.body).lineSpacing(4).fixedSize(horizontal: false, vertical: true).textSelection(.enabled)
+            Text(rtl(task.instruction)).font(.app(.body)).lineSpacing(4).fixedSize(horizontal: false, vertical: true).textSelection(.enabled)
             BookTestChip(task: task)
             LinksSection(task: task)
         }
@@ -89,23 +89,23 @@ struct TaskWorkView: View {
         let list = store.progress.errors.filter { $0.taskID == taskID }.sorted { $0.date < $1.date }
         return VStack(alignment: .leading, spacing: 10) {
             HStack {
-                Text("الأخطاء").font(.headline)
+                Text("الأخطاء").font(.app(.headline, bold: true))
                 Spacer()
                 Button { errorEdit = ErrorEditTarget(existing: nil) } label: { Label("سجّلي خطأ", systemImage: "plus") }
                     .buttonStyle(SoftButtonStyle())
             }
             if list.isEmpty {
-                Text("لا أخطاء مسجّلة لهذه المهمة. يكفي اختيار السبب لحفظ سريع.").font(.footnote).foregroundStyle(.secondary)
+                Text("لا أخطاء مسجّلة لهذه المهمة. يكفي اختيار السبب لحفظ سريع.").font(.app(.footnote)).foregroundStyle(.secondary)
             }
             ForEach(list) { e in
                 Button { errorEdit = ErrorEditTarget(existing: e) } label: {
                     HStack {
                         VStack(alignment: .leading, spacing: 2) {
-                            Text(rtl("سؤال \(e.questionNumber.isEmpty ? "—" : e.questionNumber) · \(e.reason.arabicName)\(e.guessedCorrect ? " · صحيح بتخمين" : "")")).font(.subheadline).foregroundStyle(.primary)
-                            Text(e.status.arabicName).font(.caption).foregroundStyle(.secondary)
+                            Text(rtl("سؤال \(e.questionNumber.isEmpty ? "—" : e.questionNumber) · \(e.reason.arabicName)\(e.guessedCorrect ? " · صحيح بتخمين" : "")")).font(.app(.subheadline)).foregroundStyle(.primary)
+                            Text(e.status.arabicName).font(.app(.caption)).foregroundStyle(.secondary)
                         }
                         Spacer()
-                        Image(systemName: "chevron.left").font(.footnote).foregroundStyle(.tertiary)
+                        Image(systemName: "chevron.left").font(.app(.footnote)).foregroundStyle(.tertiary)
                     }.frame(minHeight: 44)
                 }.buttonStyle(.plain)
             }
@@ -119,16 +119,16 @@ struct TaskWorkView: View {
         let left = max(0, 3 - store.progress.phrases.filter { $0.day == day }.count)
         return VStack(alignment: .leading, spacing: 10) {
             HStack {
-                Text("عباراتي").font(.headline)
+                Text("عباراتي").font(.app(.headline, bold: true))
                 Spacer()
                 Button { phraseSheet = true } label: { Label("أضيفي عبارة", systemImage: "plus") }
                     .buttonStyle(SoftButtonStyle()).disabled(left == 0)
             }
-            Text("في آخر ٥ دقائق من التصحيح: حتى ثلاث عبارات مفيدة اليوم. المتاح: \(ar(left)).").font(.footnote).foregroundStyle(.secondary)
+            Text("في آخر ٥ دقائق من التصحيح: حتى ثلاث عبارات مفيدة اليوم. المتاح: \(ar(left)).").font(.app(.footnote)).foregroundStyle(.secondary)
             ForEach(list) { ph in
                 VStack(alignment: .leading, spacing: 2) {
                     EnglishText(text: ph.text, font: .subheadline.weight(.semibold))
-                    if !ph.meaning.isEmpty { Text(rtl(ph.meaning)).font(.caption).foregroundStyle(.secondary) }
+                    if !ph.meaning.isEmpty { Text(rtl(ph.meaning)).font(.app(.caption)).foregroundStyle(.secondary) }
                 }
             }
         }
@@ -141,7 +141,7 @@ struct TaskWorkView: View {
         let list = store.progress.notes.filter { $0.taskID == taskID }.sorted { $0.date > $1.date }
         return VStack(alignment: .leading, spacing: 10) {
             HStack {
-                Text("ملاحظاتي").font(.headline)
+                Text("ملاحظاتي").font(.app(.headline, bold: true))
                 Spacer()
                 Button { showNote = true } label: { Label("ملاحظة", systemImage: "plus") }.buttonStyle(SoftButtonStyle())
             }
@@ -205,17 +205,17 @@ struct ReviewScoresSection: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text("درجتا النموذج").font(.headline)
+            Text("درجتا النموذج").font(.app(.headline, bold: true))
             if let m = model {
-                Text("تُحفظ الدرجتان على محاولة النموذج \(ar(m)) نفسها دون تكرارها.").font(.footnote).foregroundStyle(.secondary)
+                Text("تُحفظ الدرجتان على محاولة النموذج \(ar(m)) نفسها دون تكرارها.").font(.app(.footnote)).foregroundStyle(.secondary)
                 HStack(spacing: 12) {
                     scoreField("الاستماع / ٤٠", $lText)
                     scoreField("القراءة / ٤٠", $rText)
                 }
                 Button("احفظي الدرجتين") { save(m) }.buttonStyle(SoftButtonStyle())
-                if let msg = message { Text(msg).font(.footnote).foregroundStyle(.orange) }
+                if let msg = message { Text(msg).font(.app(.footnote)).foregroundStyle(.orange) }
             } else {
-                Text("لا يرتبط هذا التصحيح بنموذج من الكتاب. استعملي الأخطاء والملاحظات.").font(.footnote).foregroundStyle(.secondary)
+                Text("لا يرتبط هذا التصحيح بنموذج من الكتاب. استعملي الأخطاء والملاحظات.").font(.app(.footnote)).foregroundStyle(.secondary)
             }
         }
         .card()
@@ -229,7 +229,7 @@ struct ReviewScoresSection: View {
 
     private func scoreField(_ title: String, _ text: Binding<String>) -> some View {
         VStack(alignment: .leading, spacing: 4) {
-            Text(title).font(.caption).foregroundStyle(.secondary)
+            Text(title).font(.app(.caption)).foregroundStyle(.secondary)
             TextField("لم تُسجّل", text: text).keyboardType(.numbersAndPunctuation).fieldBackground().englishField()
         }
     }
@@ -262,8 +262,8 @@ struct ModelBandsCard: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text("درجات النموذج \(ar(model)) (Band)").font(.headline)
-            Text("أدخلي الدرجات التي حصلتِ عليها من تقييم خارجي. لا نخمّن Band من مدة التدريب أو من نتيجة جزئية.").font(.footnote).foregroundStyle(.secondary)
+            Text("درجات النموذج \(ar(model)) (Band)").font(.app(.headline, bold: true))
+            Text("أدخلي الدرجات التي حصلتِ عليها من تقييم خارجي. لا نخمّن Band من مدة التدريب أو من نتيجة جزئية.").font(.app(.footnote)).foregroundStyle(.secondary)
             LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 10) {
                 bandField("الاستماع", \.L)
                 bandField("القراءة", \.R)
@@ -271,9 +271,9 @@ struct ModelBandsCard: View {
                 bandField("المحادثة", \.S)
             }
             if let o = store.engine.overallForModel(model, store.progress) {
-                Label("المتوسط: \(Band.text(o)) (تقدير تدريب)", systemImage: "equal.circle").font(.subheadline.weight(.semibold)).foregroundStyle(Theme.accent)
+                Label("المتوسط: \(Band.text(o)) (تقدير تدريب)", systemImage: "equal.circle").font(.app(.subheadline, bold: true)).foregroundStyle(Theme.accent)
             } else {
-                Text("المتوسط: لم يُحسب (يلزم إدخال الدرجات الأربع).").font(.footnote).foregroundStyle(.secondary)
+                Text("المتوسط: لم يُحسب (يلزم إدخال الدرجات الأربع).").font(.app(.footnote)).foregroundStyle(.secondary)
             }
         }
         .card()
@@ -296,7 +296,7 @@ struct ModelBandsCard: View {
                 }
             })
         return VStack(alignment: .leading, spacing: 4) {
-            Text(title).font(.caption).foregroundStyle(.secondary)
+            Text(title).font(.app(.caption)).foregroundStyle(.secondary)
             BandTextField(binding: binding)
         }
     }

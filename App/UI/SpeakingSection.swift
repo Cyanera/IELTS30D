@@ -101,7 +101,7 @@ struct StageTimerView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text(rtl("المرحلة \(ar(index + 1)) من \(ar(stages.count)): \(stages[index].name)")).font(.subheadline.weight(.semibold))
+            Text(rtl("المرحلة \(ar(index + 1)) من \(ar(stages.count)): \(stages[index].name)")).font(.app(.subheadline, bold: true))
             Text(ArabicFormat.clock(Double(remaining))).font(.system(.largeTitle, design: .rounded).monospacedDigit().weight(.semibold))
                 .environment(\.layoutDirection, .leftToRight)
                 .accessibilityLabel("المتبقي \(remaining) ثانية")
@@ -111,7 +111,7 @@ struct StageTimerView: View {
                 Button("إعادة") { reset() }.buttonStyle(SoftButtonStyle())
             }
             if stages.count > 1 {
-                Text(stages.map { "\($0.name) \(ar($0.seconds / 60)) د" }.joined(separator: " · ")).font(.caption).foregroundStyle(.secondary)
+                Text(stages.map { "\($0.name) \(ar($0.seconds / 60)) د" }.joined(separator: " · ")).font(.app(.caption)).foregroundStyle(.secondary)
             }
         }
         .onAppear { if !prepared { prepared = true; remaining = stages[0].seconds } }
@@ -149,29 +149,29 @@ struct SpeakingSection: View {
     var body: some View {
         VStack(spacing: 16) {
             VStack(alignment: .leading, spacing: 12) {
-                Text("التحضير والكلام").font(.headline)
+                Text("التحضير والكلام").font(.app(.headline, bold: true))
                 Text("الأسئلة غير الرسمية في الخطة أمثلة تدريبية. التدريب هنا على الطلاقة والترابط والمفردات والقواعد، أما النطق فيحتاج صوتًا مسموعًا.")
-                    .font(.footnote).foregroundStyle(.secondary)
+                    .font(.app(.footnote)).foregroundStyle(.secondary)
                 StageTimerView(stages: stages)
             }.card()
             VStack(alignment: .leading, spacing: 10) {
-                Text("أربع كلمات تحضيرية").font(.subheadline.weight(.semibold))
+                Text("أربع كلمات تحضيرية").font(.app(.subheadline, bold: true))
                 LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 8) {
                     ForEach(0..<4, id: \.self) { i in
                         TextField("كلمة \(ar(i + 1))", text: prepBinding(i)).fieldBackground().englishField()
                     }
                 }
-                Text("نص إجابتي أو ملاحظتي").font(.subheadline.weight(.semibold)).padding(.top, 4)
+                Text("نص إجابتي أو ملاحظتي").font(.app(.subheadline, bold: true)).padding(.top, 4)
                 TextField("اكتبي ما قلتِه أو ما تريدين تحسينه", text: store.draftBinding(task.id, \.transcript), axis: .vertical)
                     .lineLimit(3...10).fieldBackground().englishField()
             }.card()
             recorderCard
             VStack(alignment: .leading, spacing: 10) {
-                Text("درجة التقييم الخارجي (اختياري)").font(.caption).foregroundStyle(.secondary)
+                Text("درجة التقييم الخارجي (اختياري)").font(.app(.caption)).foregroundStyle(.secondary)
                 TextField("مثل 6", text: $bandText).keyboardType(.numbersAndPunctuation).fieldBackground().englishField()
-                if let m = message { Text(m).font(.footnote).foregroundStyle(.orange) }
+                if let m = message { Text(m).font(.app(.footnote)).foregroundStyle(.orange) }
                 Button("احفظي محاولة المحادثة") { save() }.buttonStyle(SoftButtonStyle())
-                Text("لا نقيّم المحادثة آليًا. قيّمي فقط ما تسمح به المادة المتاحة، وانسخي ما تريدين للمدرّب.").font(.caption).foregroundStyle(.secondary)
+                Text("لا نقيّم المحادثة آليًا. قيّمي فقط ما تسمح به المادة المتاحة، وانسخي ما تريدين للمدرّب.").font(.app(.caption)).foregroundStyle(.secondary)
             }.card()
         }
         .onDisappear { stopRecordingAndAttach() ; audio.stopPlayback() }
@@ -195,8 +195,8 @@ struct SpeakingSection: View {
     private var recorderCard: some View {
         let recs = store.draft(task.id).recordings
         return VStack(alignment: .leading, spacing: 10) {
-            Text("تسجيل صوتي محلي (اختياري)").font(.headline)
-            Text("يُحفظ على هذا الجهاز فقط ولا يُرفع ولا يدخل في النسخة النصية. يُطلب إذن الميكروفون عند أول ضغطة على «سجّلي».").font(.footnote).foregroundStyle(.secondary)
+            Text("تسجيل صوتي محلي (اختياري)").font(.app(.headline, bold: true))
+            Text("يُحفظ على هذا الجهاز فقط ولا يُرفع ولا يدخل في النسخة النصية. يُطلب إذن الميكروفون عند أول ضغطة على «سجّلي».").font(.app(.footnote)).foregroundStyle(.secondary)
             HStack {
                 if audio.isRecording {
                     Button { stopRecordingAndAttach() } label: { Label("أوقفي التسجيل", systemImage: "stop.circle.fill") }
@@ -206,7 +206,7 @@ struct SpeakingSection: View {
                         .buttonStyle(PrimaryButtonStyle())
                 }
             }
-            if let m = audio.message { Text(m).font(.footnote).foregroundStyle(.orange) }
+            if let m = audio.message { Text(m).font(.app(.footnote)).foregroundStyle(.orange) }
             if audio.permissionDenied {
                 Button("افتحي إعدادات التطبيق") {
                     if let u = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(u) }
@@ -215,7 +215,7 @@ struct SpeakingSection: View {
             ForEach(recs, id: \.self) { name in
                 HStack {
                     Image(systemName: "waveform")
-                    Text(name.replacingOccurrences(of: ".m4a", with: "")).font(.caption).lineLimit(1).environment(\.layoutDirection, .leftToRight)
+                    Text(name.replacingOccurrences(of: ".m4a", with: "")).font(.app(.caption)).lineLimit(1).environment(\.layoutDirection, .leftToRight)
                     Spacer()
                     Button { togglePlay(name) } label: {
                         Image(systemName: audio.playingFile == name ? "stop.fill" : "play.fill").frame(width: 44, height: 44)
@@ -226,7 +226,7 @@ struct SpeakingSection: View {
                 }
             }
             Toggle("سجّلت في تطبيق المذكرات الصوتية", isOn: store.draftBinding(task.id, \.voiceMemoNote)).frame(minHeight: 44)
-            Text("إن تعذّر التسجيل هنا، سجّلي في المذكرات الصوتية وفعّلي هذا الخيار. لن يصل الصوت إلى التطبيق.").font(.caption).foregroundStyle(.secondary)
+            Text("إن تعذّر التسجيل هنا، سجّلي في المذكرات الصوتية وفعّلي هذا الخيار. لن يصل الصوت إلى التطبيق.").font(.app(.caption)).foregroundStyle(.secondary)
         }
         .card()
         .alert("حذف التسجيل؟", isPresented: Binding(get: { deleteTarget != nil }, set: { if !$0 { deleteTarget = nil } })) {
