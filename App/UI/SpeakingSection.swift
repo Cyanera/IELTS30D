@@ -97,7 +97,7 @@ struct StageTimerView: View {
     @State private var remaining = 0
     @State private var running = false
     @State private var prepared = false
-    private let ticker = Timer.publish(every: 1, on: .main, in: .common).autoconnect()
+    @State private var ticker = Timer.publish(every: 1, on: .main, in: .common).autoconnect()
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
