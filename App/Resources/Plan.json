@@ -1,0 +1,1970 @@
+{
+  "version": 1,
+  "id": "ahad-ielts-30",
+  "language": "ar",
+  "exam": "IELTS Academic · Computer",
+  "baseline": {
+    "overall": 6,
+    "L": 5,
+    "R": 6,
+    "W": 6,
+    "S": 6
+  },
+  "goal": {
+    "overall": 6.5,
+    "L": 6.5,
+    "R": 6.5,
+    "W": 6,
+    "S": 6
+  },
+  "groups": [
+    "الأسبوع الأول · كيف تضيع الدرجة؟",
+    "الأسبوع الثاني · فهم المعنى والمشتّتات",
+    "الأسبوع الثالث · السرعة تحت ضغط الوقت",
+    "الأسبوع الرابع · سدّ الفجوات والقياس الأخير",
+    "ختام الشهر · مدى ثبات المهارات"
+  ],
+  "resources": [
+    {
+      "label": "بحسب طريقة حساب IELTS",
+      "url": "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail"
+    },
+    {
+      "label": "معايير الكتابة",
+      "url": "https://cdn.ielts.org/Guides/ielts-writing-band-descriptors.pdf#page=7"
+    },
+    {
+      "label": "معايير المحادثة",
+      "url": "https://cdn.ielts.org/ielts-guides/ielts-speaking-band-descriptors.pdf#page=1"
+    },
+    {
+      "label": "نماذج الاستماع مع النص والحل",
+      "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic/listening"
+    },
+    {
+      "label": "نماذج Barron’s الأكاديمية الأربعة",
+      "url": "https://www.simonandschuster.com/books/IELTS-Premium-6-Practice-Tests-%2B-Comprehensive-Review-%2B-Online-Audio-Seventh-Edition/Lin-Lougheed/Barrons-Test-Prep/9781506288291"
+    },
+    {
+      "label": "ملفات الصوت",
+      "url": "https://www.barronseduc.com/booksonline?search=IELTS"
+    },
+    {
+      "label": "النماذج الرسمية",
+      "url": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test"
+    },
+    {
+      "label": "اختبار الكتابة",
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing"
+    },
+    {
+      "label": "الجزء الثاني من المحادثة",
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking"
+    },
+    {
+      "label": "التجربة المحوسبة · IDP",
+      "url": "https://ielts.idp.com/saudiarabia/prepare/ielts-familiarisation-tests"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "week": 1,
+      "title": "التمييز بين ما سمعتِه وما خمّنتِه",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "قال المتحدث ما يلي.\n“We originally chose Thursday, but the hall is booked, so the session will take place on Tuesday.”\nSession day _____ (ONE WORD ONLY)",
+        "answer": "Tuesday",
+        "why": "Thursday هو الموعد الأول. ما بعد but يوضح لماذا تغيّر، والموعد المعتمد يأتي بعد will take place on."
+      },
+      "tasks": [
+        {
+          "id": "d01-t1",
+          "skill": "L",
+          "title": "التقاط بيانات الحجز",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "Listening Practice 2 · اختاري Academic إذا ظهر الإعداد، ثم Test Mode وStart. محاولة واحدة للأسئلة 1–10. صوّري إجاباتك قبل التصحيح أو اكتبيها، وضعي ؟ بجانب التخمين.",
+          "links": [
+            {
+              "label": "Listening Practice 2",
+              "url": "https://www.bestmytest.com/ielts/ielts-listening/1"
+            }
+          ]
+        },
+        {
+          "id": "d01-t2",
+          "skill": "L",
+          "title": "فحص التخمينات",
+          "minutes": 25,
+          "mode": "review",
+          "instruction": "راجعي مع مدرّبك أول خطأ وأول إجابة صحيحة بالتخمين إن وُجدا، وإلا اختاري أصعب سؤالين. قبل كشف النص، أعيدي سماع الجملة واكتبي ما التقطتِه. قارنيه بالعبارة الأصلية لتفصلي خطأ السماع عن الإملاء وفهم المعنى.",
+          "links": []
+        },
+        {
+          "id": "d01-t3",
+          "skill": "L",
+          "title": "حجز دورة صيفية",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "في حجز الدورة الصيفية اكتبي نوع المعلومة المطلوبة فوق كل فراغ ثم حلّي الأسئلة الثمانية. قارني إجابتين بالنص بعد الحل. إذا تعذّر التمرين الأول، ابدئي بهذا وسنستخدم حجز الفندق للتطبيق.",
+          "links": [
+            {
+              "label": "حجز الدورة الصيفية",
+              "url": "https://ieltsliz.com/form-completion-ielts-listening-practice/"
+            },
+            {
+              "label": "حجز الفندق",
+              "url": "https://www.ieltsbuddy.com/ielts-listening-test-part-1-practice.html"
+            }
+          ]
+        },
+        {
+          "id": "d01-t4",
+          "skill": "R",
+          "title": "دليل النفي والمعلومة الناقصة",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "حلّي أول ثمانية أسئلة فقط في The Thames Tunnel. لكل False حدّدي عبارة تناقض السؤال، ولكل Not Given حدّدي المعلومة الناقصة.",
+          "links": [
+            {
+              "label": "The Thames Tunnel",
+              "url": "https://ieltsliz.com/true-false-not-given-ielts-reading-practice/"
+            }
+          ]
+        },
+        {
+          "id": "d01-t5",
+          "skill": "W",
+          "title": "فقرة عن المشاريع الجامعية",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "Should universities replace some lectures with practical projects? اكتبي موقفك في جملة، ثم فقرة من 80–100 كلمة تشرح أثرًا واحدًا بمثال من مقرر جامعي.",
+          "links": []
+        },
+        {
+          "id": "d01-t6",
+          "skill": "S",
+          "title": "ما الذي تستمتعين به في التدريس؟",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "What do you enjoy most about teaching? سجّلي إجابة قصيرة ثم أعيديها مرة واحدة بمثال محدد من المحاضرة.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "title": "أيّ جزء من الاستماع يكلّفك أكثر؟",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "بعد الاختبار فقط. نتائج الأجزاء بالترتيب 9 و8 و5 و7 من 10. ما المجموع من 40؟ وأي جزء خسر أكبر عدد من الإجابات؟",
+        "answer": "29/40 · Part 3",
+        "why": "نجمع الصحيح مرة واحدة. الخسائر 1 و2 و5 و3. افحصي سبب كل خطأ في الجزء الثالث قبل اختيار التمرين."
+      },
+      "tasks": [
+        {
+          "id": "d02-t1",
+          "skill": "L",
+          "title": "تشخيص IDP على الكمبيوتر",
+          "minutes": 60,
+          "mode": "diagnostic",
+          "instruction": "على الكمبيوتر افتحي اختبار IDP التجريبي واختاري Listening ثم Start the test. خصّصي 35 دقيقة للتجهيز والتشغيل مرة واحدة للأسئلة الأربعين، واضبطي الوقت بنفسك. في 25 دقيقة صحّحي من ملف Listening answers أسفل الصفحة. سجّلي كل جزء من 10 ومجموعك من 40 وأرقام التخمينات. حدّدي أين بدأت خسارة الإجابات. إن تعذّر الدخول فاختاري IELTS Listening sample test من المجلس الثقافي البريطاني.",
+          "links": [
+            {
+              "label": "اختبار IDP التجريبي",
+              "url": "https://ielts.idp.com/saudiarabia/prepare/ielts-familiarisation-tests"
+            },
+            {
+              "label": "IELTS Listening sample test",
+              "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic/listening"
+            }
+          ]
+        },
+        {
+          "id": "d02-t2",
+          "skill": "R",
+          "title": "تطابق المعنى",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "حلّي تمرين إعادة الصياغة الأول. اكتبي أزواجًا من السؤال والنص لها المعنى نفسه، ثم استخدمي ثلاثة منها في جمل جديدة.",
+          "links": [
+            {
+              "label": "تمرين إعادة الصياغة الأول",
+              "url": "https://ieltsliz.com/reading-skills-for-ielts-paraphrasing/"
+            }
+          ]
+        },
+        {
+          "id": "d02-t3",
+          "skill": "W",
+          "title": "مقدمة ونظرة عامة",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "من الرسم الخطي الأول اكتبي مقدمة ونظرة عامة من جملتين. قارني اختيارك لأكبر تغير وأبرز استثناء بالنموذج.",
+          "links": [
+            {
+              "label": "الرسم الخطي الأول",
+              "url": "https://ieltsliz.com/ielts-writing-task-1-line-graph-model-score-9/"
+            }
+          ]
+        },
+        {
+          "id": "d02-t4",
+          "skill": "S",
+          "title": "تخطيط اليوم",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "Do you usually plan your day? اذكري سببًا ثم موقفًا تغيّرت فيه خطتك.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "title": "تغيّر رأي المتحدث",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "قرّري أي رقم تكتبينه.\n“The fee was £50 last year. This year it’s £15 for students.”\nCurrent student fee £_____ (ONE NUMBER ONLY)",
+        "answer": "15",
+        "why": "حدّدي السنة والفئة. الرقم 50 للعام الماضي. علامة العملة مطبوعة مسبقًا."
+      },
+      "tasks": [
+        {
+          "id": "d03-t1",
+          "skill": "L",
+          "title": "رصد القرار النهائي",
+          "minutes": 60,
+          "mode": "practice",
+          "instruction": "راجعي أصعب خطأ من الجلسة 2 خلال أول 15 دقيقة. لو كان في نقل البيانات استخدمي الأرقام أو الأسماء حسب السبب. خلال 45 دقيقة حلّي حجز الفندق ثم تدريب العناوين. حدّدي ما تم اقتراحه وما تم اعتماده. إذا استُخدم الحجز سابقًا، فالتسجيل الجديد هو حجز دورة خبز.",
+          "links": [
+            {
+              "label": "الأرقام",
+              "url": "https://ieltsliz.com/listening-practice-for-numbers/"
+            },
+            {
+              "label": "الأسماء",
+              "url": "https://ieltsliz.com/listening-practice-for-english-names/"
+            },
+            {
+              "label": "حجز الفندق",
+              "url": "https://www.ieltsbuddy.com/ielts-listening-test-part-1-practice.html"
+            },
+            {
+              "label": "تدريب العناوين",
+              "url": "https://ieltsliz.com/listening-practice-for-addresses/"
+            },
+            {
+              "label": "حجز دورة خبز",
+              "url": "https://www.ieltsbuddy.com/ielts-listening-section-1-practice.html"
+            }
+          ]
+        },
+        {
+          "id": "d03-t2",
+          "skill": "R",
+          "title": "البديل الدقيق",
+          "minutes": 15,
+          "mode": "practice",
+          "instruction": "حلّي تمرين إعادة الصياغة الثاني. اكتبي كلمتين بديلتين ثم قارني دقة المعنى.",
+          "links": [
+            {
+              "label": "تمرين إعادة الصياغة الثاني",
+              "url": "https://ieltsliz.com/reading-skills-ielts-paraphrasing-2/"
+            }
+          ]
+        },
+        {
+          "id": "d03-t3",
+          "skill": "W",
+          "title": "مقدمة وفقرة رأي",
+          "minutes": 35,
+          "mode": "practice",
+          "instruction": "اقرئي المثال الأول في مقال الرأي. Some universities require all students to do community service. To what extent do you agree or disagree? اكتبي مقدمة وفقرة واحدة ثم احذفي أي جملة لا تدعم موقفك.",
+          "links": [
+            {
+              "label": "مقال الرأي",
+              "url": "https://www.bestmytest.com/ielts/lesson/ielts-writing/ielts-writing-task-2-lesson-5--opinion-essays"
+            }
+          ]
+        },
+        {
+          "id": "d03-t4",
+          "skill": "S",
+          "title": "قرار غيّرتِه",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "Describe a time you changed your mind. لخّصي السبب والقرار والنتيجة في دقيقتين.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "title": "اتباع الاتجاهات",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "“Walk past the lab. The first room on the right is the office and the next one on the right is the studio.”\nWhich room is second on your right?",
+        "answer": "the studio",
+        "why": "كلمة past تعني تجاوزي المختبر. بعد ذلك يأتي المكتب أولًا والاستوديو ثانيًا."
+      },
+      "tasks": [
+        {
+          "id": "d04-t1",
+          "skill": "L",
+          "title": "تتبّع الخريطة",
+          "minutes": 60,
+          "mode": "practice",
+          "instruction": "ارسمي مسارًا بالقلم أثناء تدريب الخريطة الأول. أعيدي المسار ببطء بعد التصحيح، ثم اختبري فهم الاتجاهات على مخطط العيادة.",
+          "links": [
+            {
+              "label": "تدريب الخريطة الأول",
+              "url": "https://ieltsliz.com/ielts-map-listening-practice/"
+            },
+            {
+              "label": "مخطط العيادة",
+              "url": "https://ieltsliz.com/map-completion-question-ielts-listening/"
+            }
+          ]
+        },
+        {
+          "id": "d04-t2",
+          "skill": "R",
+          "title": "عنوان لكل فقرة",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "حلّي مطابقة العناوين، التدريب الأول. لخّصي كل فقرة في خمس كلمات قبل اختيار العنوان. استبعدي عنوانًا يصف تفصيلة فقط.",
+          "links": [
+            {
+              "label": "مطابقة العناوين، التدريب الأول",
+              "url": "https://ieltsliz.com/ielts-reading-matching-headings/"
+            }
+          ]
+        },
+        {
+          "id": "d04-t3",
+          "skill": "W",
+          "title": "مقارنة موقعين",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "في سؤال الخريطة اكتبي نظرة عامة وثلاث مقارنات مكانية دقيقة. راجعي زمن الأفعال مع النموذج.",
+          "links": [
+            {
+              "label": "سؤال الخريطة",
+              "url": "https://ieltsliz.com/ielts-map-model-answer/"
+            }
+          ]
+        },
+        {
+          "id": "d04-t4",
+          "skill": "S",
+          "title": "تغيّر مدينتك",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "How has your town changed in recent years? قارني مكانًا بعينه قبل التغيير وبعده.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "title": "الانتباه إلى المشتتات",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "“I liked the idea of a survey, but we couldn’t recruit enough people. We ended up using interviews.”\nWhich method did they actually use? A. Surveys   B. Interviews",
+        "answer": "B. Interviews",
+        "why": "الإعجاب بالفكرة لا يساوي اختيارها. العبارة ended up using تحسم القرار."
+      },
+      "tasks": [
+        {
+          "id": "d05-t1",
+          "skill": "L",
+          "title": "خيار مذكور ثم مرفوض",
+          "minutes": 50,
+          "mode": "practice",
+          "instruction": "راجعي مثالًا من الاختيار من متعدد. طبّقي التدريبين 1 و2. بعد التصحيح حدّدي لكل خيار خادع هل ذُكر ثم رُفض، أم كان صحيحًا في وقت آخر؟",
+          "links": [
+            {
+              "label": "الاختيار من متعدد",
+              "url": "https://www.bestmytest.com/ielts/lesson/ielts-listening/ielts-listening--multiple-choice"
+            },
+            {
+              "label": "التدريبين 1 و2",
+              "url": "https://ieltsliz.com/ielts-listening-multiple-choice-essential-tips/"
+            }
+          ]
+        },
+        {
+          "id": "d05-t2",
+          "skill": "R",
+          "title": "دليل الاستبعاد",
+          "minutes": 15,
+          "mode": "practice",
+          "instruction": "حلّي الاختيار من متعدد، التدريب الأول. استخرجي دليل اختيارك ودليل استبعاد أقرب منافس.",
+          "links": [
+            {
+              "label": "الاختيار من متعدد، التدريب الأول",
+              "url": "https://ieltsliz.com/ielts-reading-multiple-choice/"
+            }
+          ]
+        },
+        {
+          "id": "d05-t3",
+          "skill": "W",
+          "title": "مقال رأي كامل",
+          "minutes": 45,
+          "mode": "practice",
+          "instruction": "Online courses should replace most face-to-face university classes. To what extent do you agree or disagree? اكتبي 250 كلمة على الأقل في 40 دقيقة وراجعي تطابق المقدمة والخاتمة في 5 دقائق.",
+          "links": []
+        },
+        {
+          "id": "d05-t4",
+          "skill": "S",
+          "title": "مهارات يصعب تعلمها عن بعد",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "What kinds of skills are difficult to learn online? اشرحي مهارة واحدة، ثم اذكري استثناءً.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "week": 1,
+      "title": "قياس الأسبوع الأول",
+      "minutes": 120,
+      "bookTest": 1,
+      "quickPractice": {
+        "question": "بعد القياس فقط. سجّلتِ 26 إجابة صحيحة من 40، منها 3 تخمينات صائبة. صحّحتِ 4 أخطاء بعد سماع التسجيل مرة أخرى. بأي نتيجة تقارنين الأسبوع المقبل؟",
+        "answer": "26/40",
+        "why": "نسجّل الدرجة الأولى بما فيها التخمينات الصحيحة. نحتفظ بالتخمينات للمراجعة، ونتيجة الإعادة منفصلة."
+      },
+      "tasks": [
+        {
+          "id": "d06-t1",
+          "skill": "L",
+          "title": "النموذج 1 · الاستماع",
+          "minutes": 35,
+          "mode": "mock",
+          "instruction": "Barron’s Academic، النموذج الأول. شغّلي الأجزاء الأربعة مرة واحدة من مركز الكتاب الصوتي. دوّني عدد الإجابات الصحيحة في كل جزء من 10.",
+          "links": [
+            {
+              "label": "مركز الكتاب الصوتي",
+              "url": "https://www.barronseduc.com/booksonline?search=IELTS"
+            }
+          ]
+        },
+        {
+          "id": "d06-t2",
+          "skill": "R",
+          "title": "النموذج 1 · القراءة",
+          "minutes": 60,
+          "mode": "mock",
+          "instruction": "النموذج الأكاديمي الأول كاملًا. سجّلي زمن كل قطعة وعدد الأسئلة التي اضطررتِ لتخمينها.",
+          "links": []
+        },
+        {
+          "id": "d06-t3",
+          "skill": "LR",
+          "title": "تحليل المحاولة الأولى",
+          "minutes": 25,
+          "mode": "review",
+          "instruction": "سجّلي الاستماع والقراءة كلًّا من 40. اختاري ثلاثة أخطاء قابلة للتصحيح، واحتفظي بأرقامها وإجاباتك الأولى.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "week": 1,
+      "title": "الكتابة والمحادثة ومراجعة القياس",
+      "minutes": 120,
+      "bookTest": 1,
+      "quickPractice": {
+        "question": "بعد المحاكاة. ارتفعت الزيارات في المدن الثلاث، وكانت الزيادة الأكبر في جدة. اختاري النظرة العامة الأفضل.\nA. Jeddah had 50,000 visits in May.\nB. Visits rose in all three cities, most sharply in Jeddah.",
+        "answer": "B",
+        "why": "الجملة الثانية تجمع الاتجاه المشترك وأبرز فرق. الجملة الأولى تصف رقمًا واحدًا يصلح للتفاصيل."
+      },
+      "tasks": [
+        {
+          "id": "d07-t1",
+          "skill": "L",
+          "title": "مراجعة التسجيل والنص",
+          "minutes": 45,
+          "mode": "review",
+          "instruction": "من النموذج الأول أعيدي الأسئلة الخاطئة والمخمّنة قبل فتح النص. اكتبي الجملة الدالة في ثلاثة مواضع، ثم جرّبي أسئلة تتغيّر فيها حدود الكلمات.",
+          "links": [
+            {
+              "label": "صوت Barron’s · الطبعة السابعة",
+              "url": "https://www.barronseduc.com/booksonline?search=IELTS"
+            },
+            {
+              "label": "أسئلة تتغيّر فيها حدود الكلمات",
+              "url": "https://ieltsliz.com/ielts-listening-practice-nadiya-hussain/"
+            }
+          ]
+        },
+        {
+          "id": "d07-t2",
+          "skill": "W",
+          "title": "النموذج 1 · مهمتا الكتابة",
+          "minutes": 60,
+          "mode": "mock",
+          "instruction": "مهمتا النموذج الأكاديمي الأول. 20 دقيقة للتقرير و40 للمقال. أرسلي النصين مع السؤالين، وأرفقي الرسم عند تقييم التقرير.",
+          "links": []
+        },
+        {
+          "id": "d07-t3",
+          "skill": "S",
+          "title": "النموذج 1 · مقابلة",
+          "minutes": 15,
+          "mode": "mock",
+          "instruction": "محاكاة الأجزاء الثلاثة من النموذج الأول. احتفظي بتسجيلك وحددي جملة توقفتِ فيها بحثًا عن كلمة.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "week": 2,
+      "title": "المعنى نفسه بصياغة مختلفة",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "“No fee is charged for borrowing books, but printing costs extra.”\nWhich service is free? A. Printing   B. Borrowing books",
+        "answer": "B. Borrowing books",
+        "why": "No fee is charged تعيد صياغة free. كلمة extra تستبعد الطباعة."
+      },
+      "tasks": [
+        {
+          "id": "d08-t1",
+          "skill": "L",
+          "title": "الجداول وإعادة الصياغة",
+          "minutes": 60,
+          "mode": "practice",
+          "instruction": "استرجعي أصعب ثلاث عبارات من الأسبوع الأول. طبّقي درس حديث المتكلم الواحد على الجدولين 1 و2. حدّدي أين أعاد المتحدث صياغة كل عنوان.",
+          "links": [
+            {
+              "label": "درس حديث المتكلم الواحد",
+              "url": "https://www.bestmytest.com/ielts/lesson/ielts-listening/ielts-listening--completion-part-2"
+            },
+            {
+              "label": "الجدولين 1 و2",
+              "url": "https://ieltsliz.com/ielts-listening-practice-tables/"
+            }
+          ]
+        },
+        {
+          "id": "d08-t2",
+          "skill": "R",
+          "title": "إكمال الجمل",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "حلّي إكمال الجمل، التدريب الأول. صنّفي الفراغات حسب نوع الكلمة وراجعي التطابق مع النص.",
+          "links": [
+            {
+              "label": "إكمال الجمل، التدريب الأول",
+              "url": "https://ieltsliz.com/sentence-completion-questions-in-ielts-reading/"
+            }
+          ]
+        },
+        {
+          "id": "d08-t3",
+          "skill": "W",
+          "title": "تحسين فقرة من مقالك",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "راجعي مقال الجلسة 7. اختاري أضعف فقرة، وأعيدي كتابتها وفق أمثلة تطوير الفكرة. أرسلي النسختين.",
+          "links": [
+            {
+              "label": "أمثلة تطوير الفكرة",
+              "url": "https://ieltsliz.com/ielts-opinion-essay-body-paragraphs/"
+            }
+          ]
+        },
+        {
+          "id": "d08-t4",
+          "skill": "S",
+          "title": "وصف كلمة منسية",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "What do you do when you forget a word in English? صفي أداة تستخدمينها في التدريس من دون ذكر اسمها.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "week": 2,
+      "title": "من صاحب الرأي؟",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "Student — I’d prefer to work alone.\nTutor — For this project, you’ll need a partner.\nHow must the project be done? A. Individually   B. In pairs",
+        "answer": "B. In pairs",
+        "why": "السؤال عن الشرط must. رغبة الطالبة مختلفة عن توجيه المشرف."
+      },
+      "tasks": [
+        {
+          "id": "d09-t1",
+          "skill": "L",
+          "title": "رأي الطالبة وقرار المشرف",
+          "minutes": 60,
+          "mode": "practice",
+          "instruction": "اقرئي أول مثال من نقاشات الطلاب. حلّي نقاش مقرر الإعلام. ميّزي بين ما تسأل عنه الطالبة وما يقرّره المرشد. أعيدي مقطعين غامضين واكتبي جملة الدليل.",
+          "links": [
+            {
+              "label": "نقاشات الطلاب",
+              "url": "https://www.bestmytest.com/ielts/lesson/ielts-listening/ielts-listening--completion-part-3"
+            },
+            {
+              "label": "نقاش مقرر الإعلام",
+              "url": "https://www.ieltsbuddy.com/ielts-listening-test-part-3-practice.html"
+            }
+          ]
+        },
+        {
+          "id": "d09-t2",
+          "skill": "R",
+          "title": "رأي الكاتب",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "حلّي أول تمرين Yes / No / Not Given. ميّزي رأي الكاتب عن المعلومات التي ينقلها عن الآخرين.",
+          "links": [
+            {
+              "label": "أول تمرين Yes / No / Not Given",
+              "url": "https://ieltsliz.com/ielts-yes-no-not-given-practice/"
+            }
+          ]
+        },
+        {
+          "id": "d09-t3",
+          "skill": "W",
+          "title": "تقرير جدول",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "من الجدول الأول اكتبي تقريرًا في 20 دقيقة. خلال خمس دقائق قارني طريقة تجميع الأرقام بالنموذج.",
+          "links": [
+            {
+              "label": "الجدول الأول",
+              "url": "https://ieltsliz.com/ielts-table-band-9-model-answer/"
+            }
+          ]
+        },
+        {
+          "id": "d09-t4",
+          "skill": "S",
+          "title": "حرية اختيار المقررات",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "Should students be allowed to choose all their courses? اشرحي رأيك ومتى قد تغيّرينه.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "week": 2,
+      "title": "تتبّع المحاضرة",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "“We’ve covered the costs. I’ll now turn to the environmental impact.”\nWhat comes next? A. Financial costs   B. Environmental impact",
+        "answer": "B. Environmental impact",
+        "why": "لدينا نهاية محور بإشارة covered ثم بداية محور جديد بإشارة turn to."
+      },
+      "tasks": [
+        {
+          "id": "d10-t1",
+          "skill": "L",
+          "title": "إشارات الانتقال",
+          "minutes": 50,
+          "mode": "practice",
+          "instruction": "في شرح الجزء الرابع قارني المثال الأول بما تتوقعينه قبل الفراغ. حلّي محاضرة السكك الحديدية ثم اكتبي ثلاث إشارات تدل على انتقال المتحدث بين الأفكار.",
+          "links": [
+            {
+              "label": "شرح الجزء الرابع",
+              "url": "https://www.bestmytest.com/ielts/lesson/ielts-listening/ielts-listening--completion-part-4"
+            },
+            {
+              "label": "محاضرة السكك الحديدية",
+              "url": "https://www.ieltsbuddy.com/ielts-listening-test-part-4-practice.html"
+            }
+          ]
+        },
+        {
+          "id": "d10-t2",
+          "skill": "R",
+          "title": "ملخص النوم",
+          "minutes": 15,
+          "mode": "practice",
+          "instruction": "حلّي ملخص النوم، وحدّدي كلمتي دليل لكل إجابة لم تكوني واثقة منها.",
+          "links": [
+            {
+              "label": "ملخص النوم",
+              "url": "https://ieltsliz.com/ielts-reading-summary/"
+            }
+          ]
+        },
+        {
+          "id": "d10-t3",
+          "skill": "W",
+          "title": "مقال مناقشة",
+          "minutes": 45,
+          "mode": "practice",
+          "instruction": "افتحي سؤال مناقشة وجهتي نظر فقط. اكتبي المقال في 40 دقيقة. قارني بالنموذج بعد الانتهاء وحدّدي أين ظهر رأيك بوضوح.",
+          "links": [
+            {
+              "label": "مناقشة وجهتي نظر",
+              "url": "https://ieltsliz.com/ielts-discussion-essay-model-answer/"
+            }
+          ]
+        },
+        {
+          "id": "d10-t4",
+          "skill": "S",
+          "title": "محاضرة عالقة في الذاكرة",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "Describe a lecture you still remember. خصّصي دقيقة لأربع كلمات مفتاحية وتحدثي دقيقتين، ثم أعيدي الجزء الأقل وضوحًا.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "week": 2,
+      "title": "التفريق بين الخيارات المتقاربة",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "“The course includes online notes and two workshops. The textbook is available for an extra charge.”\nSelect TWO included items. A. Book   B. Workshops   C. Online notes",
+        "answer": "B and C",
+        "why": "اختاري ميزتين مشمولتين في السعر. توفر الكتاب لا يعني أن ثمنه داخل الرسوم."
+      },
+      "tasks": [
+        {
+          "id": "d11-t1",
+          "skill": "L",
+          "title": "اختيار عدة إجابات",
+          "minutes": 60,
+          "mode": "practice",
+          "instruction": "راجعي أول مثال من اختيار أكثر من إجابة. حلّي هجرة الكفاءات وزيارة المتحف. بجانب كل خيار مستبعد اكتبي السبب الذي سمعته.",
+          "links": [
+            {
+              "label": "اختيار أكثر من إجابة",
+              "url": "https://www.bestmytest.com/ielts/lesson/ielts-listening/ielts-listening--multiple-selection"
+            },
+            {
+              "label": "هجرة الكفاءات",
+              "url": "https://ieltsliz.com/brain-drain-listening/"
+            },
+            {
+              "label": "زيارة المتحف",
+              "url": "https://ieltsliz.com/ielts-listening-list-selection/"
+            }
+          ]
+        },
+        {
+          "id": "d11-t2",
+          "skill": "R",
+          "title": "موقع المعلومة",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "حلّي مطابقة المعلومات بالفقرات. حدّدي هل المطلوب سبب أم مثال أم نتيجة، ثم ابحثي عن العبارة الدالة.",
+          "links": [
+            {
+              "label": "مطابقة المعلومات بالفقرات",
+              "url": "https://ieltsliz.com/matching-paragraph-information-ielts-reading/"
+            }
+          ]
+        },
+        {
+          "id": "d11-t3",
+          "skill": "W",
+          "title": "الرسوم الدائرية",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "من المخططات الدائرية اختاري أكبر فئتين وأصغر فئة. اكتبي نظرة عامة وفقرة مقارنات، وتحققي من وحدات القياس.",
+          "links": [
+            {
+              "label": "المخططات الدائرية",
+              "url": "https://ieltsliz.com/ielts-pie-chart-task-1-model-score-9/"
+            }
+          ]
+        },
+        {
+          "id": "d11-t4",
+          "skill": "S",
+          "title": "هجرة الكفاءات",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "Why do skilled workers move abroad? اذكري سببين وخصّصي مثالًا لأحدهما.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "week": 2,
+      "title": "استعادة التركيز بعد فوات إجابة",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "“The first study ran for … [missed]. The second study lasted nine weeks.”\nYou missed Q1. Complete Q2. Second study _____ weeks (ONE NUMBER ONLY)",
+        "answer": "9",
+        "why": "علامة second study تنقلك للسؤال التالي. دوّني إجابة الثاني أولًا ولا تضعي رقمًا سمعته متأخرًا في فراغ الأول."
+      },
+      "tasks": [
+        {
+          "id": "d12-t1",
+          "skill": "L",
+          "title": "استعادة موضعك",
+          "minutes": 55,
+          "mode": "practice",
+          "instruction": "حلّي تدريبي إكمال الملخص. إذا فاتك فراغ، علّميه وانتقلي فورًا للتالي. بعد التصحيح حدّدي أول إشارة رجّعتك للتسجيل واكتبيها من السمع.",
+          "links": [
+            {
+              "label": "تدريبي إكمال الملخص",
+              "url": "https://ieltsliz.com/listening-practice-summary-completion-questions/"
+            }
+          ]
+        },
+        {
+          "id": "d12-t2",
+          "skill": "R",
+          "title": "مطابقة نهايات الجمل",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "حلّي مطابقة نهايات الجمل. توقعي معنى النهاية قبل قراءة الاختيارات، ثم تحققي من الفاعل والنتيجة.",
+          "links": [
+            {
+              "label": "مطابقة نهايات الجمل",
+              "url": "https://ieltsliz.com/matching-sentence-endings-ielts-reading-practice/"
+            }
+          ]
+        },
+        {
+          "id": "d12-t3",
+          "skill": "W",
+          "title": "تقرير عملية",
+          "minutes": 30,
+          "mode": "practice",
+          "instruction": "من مخطط تجميع مياه المطر اكتبي تقريرًا في 20 دقيقة. راجعي ترتيب المراحل واستخدام المبني للمجهول في 10 دقائق.",
+          "links": [
+            {
+              "label": "مخطط تجميع مياه المطر",
+              "url": "https://ieltsliz.com/ielts-diagram/"
+            }
+          ]
+        },
+        {
+          "id": "d12-t4",
+          "skill": "S",
+          "title": "شرح خطوات",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "Describe a process you teach someone to follow. اشرحي الخطوات وسبب أهمية إحداها.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "week": 2,
+      "title": "قياس الأسبوع الثاني",
+      "minutes": 120,
+      "bookTest": 2,
+      "quickPractice": {
+        "question": "بعد القياس. كتب طالب free parking عند فراغ مكتوب بعده parking وتعليماته ONE WORD ONLY. المسموع “We provide free parking.” ماذا يكتب؟",
+        "answer": "free",
+        "why": "الكلمة المطبوعة لا نكررها. الإضافة تتجاوز الحد وتنتج parking parking."
+      },
+      "tasks": [
+        {
+          "id": "d13-t1",
+          "skill": "L",
+          "title": "النموذج 2 · الاستماع",
+          "minutes": 35,
+          "mode": "mock",
+          "instruction": "Barron’s Academic، النموذج الثاني. محاولة واحدة ودرجة منفصلة لكل جزء من 10. سجّلي أين فقدتِ سؤالين متتاليين إن حصل ذلك.",
+          "links": [
+            {
+              "label": "صوت Barron’s · الطبعة السابعة",
+              "url": "https://www.barronseduc.com/booksonline?search=IELTS"
+            }
+          ]
+        },
+        {
+          "id": "d13-t2",
+          "skill": "R",
+          "title": "النموذج 2 · القراءة",
+          "minutes": 60,
+          "mode": "mock",
+          "instruction": "قراءة النموذج الثاني كاملًا مع توقيت كل قطعة. سجّلي عدد الإجابات التي استندت إلى تخمين.",
+          "links": []
+        },
+        {
+          "id": "d13-t3",
+          "skill": "LR",
+          "title": "مقارنة أول قياسين",
+          "minutes": 25,
+          "mode": "review",
+          "instruction": "صحّحي القسمين وقارني نتيجتيهما من 40 بالأسبوع الأول. حدّدي نمط خطأ تكرّر في اختبارين لنبدأ به المراجعة.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "week": 2,
+      "title": "معالجة الخطأ المتكرر",
+      "minutes": 120,
+      "bookTest": 2,
+      "quickPractice": {
+        "question": "بعد المحاكاة. أي صياغة تطوّر الفكرة؟\nA. Projects are useful because they are helpful.\nB. Projects let students test a solution, notice a failure and revise their design.",
+        "answer": "B",
+        "why": "الجملة الثانية تشرح آلية التعلم. الأولى تعيد useful بمرادف من دون توضيح."
+      },
+      "tasks": [
+        {
+          "id": "d14-t1",
+          "skill": "L",
+          "title": "أضعف جزء في القياس",
+          "minutes": 45,
+          "mode": "review",
+          "instruction": "أعيدي أضعف جزء من النموذج الثاني قبل قراءة النص، ثم قارني دليل كل إجابة بما سمعته أول مرة. اختبري نفسك في خمس كلمات التبست عليك.",
+          "links": [
+            {
+              "label": "صوت Barron’s · الطبعة السابعة",
+              "url": "https://www.barronseduc.com/booksonline?search=IELTS"
+            }
+          ]
+        },
+        {
+          "id": "d14-t2",
+          "skill": "W",
+          "title": "النموذج 2 · مهمتا الكتابة",
+          "minutes": 60,
+          "mode": "mock",
+          "instruction": "تقرير ومقال النموذج الثاني في 20 و40 دقيقة. ضعي علامة عند الجملة التي توضّح الاتجاه العام وعند رأيك الرئيسي.",
+          "links": []
+        },
+        {
+          "id": "d14-t3",
+          "skill": "S",
+          "title": "النموذج 2 · مقابلة",
+          "minutes": 15,
+          "mode": "mock",
+          "instruction": "محاكاة النموذج الثاني كاملة. راجعي إجابة واحدة من الجزء الثالث وأضيفي مثالًا سببيًا محددًا.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "week": 3,
+      "title": "سرعة القراءة ودقة التفاصيل",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "“The grant totalled one hundred and fifty thousand riyals.”\nGrant SAR _____ (ONE NUMBER ONLY)",
+        "answer": "150,000",
+        "why": "one hundred and fifty تعني 150، ثم نضرب في ألف. لا تضيفي العملة المطبوعة مسبقًا."
+      },
+      "tasks": [
+        {
+          "id": "d15-t1",
+          "skill": "L",
+          "title": "الأرقام الكبيرة",
+          "minutes": 55,
+          "mode": "practice",
+          "instruction": "حلّي طلب السكن مع عائلة ثم الأرقام الكبيرة. فرّقي عند التصحيح بين رقم سُمِع خطأ ورقم كُتب خطأ. أعيدي إملاء الحالات الصعبة من دون النظر إلى الحل.",
+          "links": [
+            {
+              "label": "طلب السكن مع عائلة",
+              "url": "https://www.ieltsbuddy.com/ielts-listening-practice-test-section-1.html"
+            },
+            {
+              "label": "الأرقام الكبيرة",
+              "url": "https://ieltsliz.com/listening-practice-big-numbers/"
+            }
+          ]
+        },
+        {
+          "id": "d15-t2",
+          "skill": "R",
+          "title": "طاقة الرياح",
+          "minutes": 30,
+          "mode": "practice",
+          "instruction": "حلّي Wind Power في 20 دقيقة. في العشر التالية سجّلي السؤال الأكثر استهلاكًا للوقت وأسرع دليل يكفي لحلّه.",
+          "links": [
+            {
+              "label": "Wind Power",
+              "url": "https://www.ieltsbuddy.com/ielts-sample-reading.html"
+            }
+          ]
+        },
+        {
+          "id": "d15-t3",
+          "skill": "W",
+          "title": "تحسين المقدمة",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "راجعي مقدمة مقال مع تعليق المدرّسة. اكتبي مقدمة جديدة لمقالك في الجلسة 14 ثم قارنيها بالأصل من حيث وضوح الموقف.",
+          "links": [
+            {
+              "label": "مقدمة مقال مع تعليق المدرّسة",
+              "url": "https://ieltsliz.com/opinion-essay-introduction-feedback/"
+            }
+          ]
+        },
+        {
+          "id": "d15-t4",
+          "skill": "S",
+          "title": "بطاقة عن تعلّم مهارة",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "Describe a skill you learned as an adult. What was it, why did you need it, how did you learn it, and where did you use it? ثم أجيبي عن سؤال النقاش. How should employers help staff learn new skills?",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "week": 3,
+      "title": "قراءة الرسم أثناء الاستماع",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "“Water flows from the tank into a filter before entering a storage chamber.”\nTank → _____ → storage chamber (ONE WORD ONLY)",
+        "answer": "filter",
+        "why": "كلمة before ترتّب المرحلتين. الماء يمر بالمرشح قبل حجرة التخزين."
+      },
+      "tasks": [
+        {
+          "id": "d16-t1",
+          "skill": "L",
+          "title": "وصف الرسم والخريطة",
+          "minutes": 60,
+          "mode": "practice",
+          "instruction": "راجعي مثالًا من تسمية أجزاء الرسم ثم حلّي تدريب الرسم الأول. أعيدي رسم العلاقات بين العناصر من الذاكرة. انتقلي إلى تدريب الخريطة الثاني.",
+          "links": [
+            {
+              "label": "تسمية أجزاء الرسم",
+              "url": "https://www.bestmytest.com/ielts/lesson/ielts-listening/ielts-listening--diagram-labelling"
+            },
+            {
+              "label": "تدريب الرسم الأول",
+              "url": "https://ieltsliz.com/ielts-listening-diagrams-practice-tips/"
+            },
+            {
+              "label": "تدريب الخريطة الثاني",
+              "url": "https://ieltsliz.com/ielts-map-listening-practice/"
+            }
+          ]
+        },
+        {
+          "id": "d16-t2",
+          "skill": "R",
+          "title": "تصنيف المعلومات",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "حلّي تمرين التصنيف. ضعي بجانب كل فئة كلمة تميّزها واختبري هذا التمييز على أصعب سؤال.",
+          "links": [
+            {
+              "label": "تمرين التصنيف",
+              "url": "https://ieltsliz.com/categorisation-practice-for-ielts-reading/"
+            }
+          ]
+        },
+        {
+          "id": "d16-t3",
+          "skill": "W",
+          "title": "تقرير أعمدة",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "اكتبي تقرير الأعمدة في 20 دقيقة. راجعي أكبر فئتين ووحدات القياس وصحة الأرقام خلال 5 دقائق.",
+          "links": [
+            {
+              "label": "الأعمدة",
+              "url": "https://ieltsliz.com/ielts-model-answer-bar-chart-october-2018/"
+            }
+          ]
+        },
+        {
+          "id": "d16-t4",
+          "skill": "S",
+          "title": "بطاقة عن رسم توضيحي",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "Describe a diagram that helped you understand something difficult. What did it show, where did you see it, what was confusing, and what became clear? ثم ناقشي السؤال. When might a diagram mislead students?",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "week": 3,
+      "title": "تحديد سبب رفض الخيار",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "“The online survey would have been cheaper. We ruled it out because the response rate was likely to be low.”\nWhy was it rejected? A. Cost   B. Low expected participation",
+        "answer": "B. Low expected participation",
+        "why": "الفعل ruled out يعني استبعادًا. الجملة التي تبدأ بـ because تحدّد السبب، وانخفاض الكلفة ميزة لم تحسم الاختيار."
+      },
+      "tasks": [
+        {
+          "id": "d17-t1",
+          "skill": "L",
+          "title": "تحديد سبب الرفض",
+          "minutes": 50,
+          "mode": "practice",
+          "instruction": "حلّي مناقشة دراسة الحالة. بعد التصحيح استخرجي عبارة قبول أو اعتراض، ثم انتقلي إلى التدريب الثالث في الاختيار من متعدد.",
+          "links": [
+            {
+              "label": "مناقشة دراسة الحالة",
+              "url": "https://www.ieltsbuddy.com/ielts-listening-practice-test-section-3.html"
+            },
+            {
+              "label": "التدريب الثالث في الاختيار من متعدد",
+              "url": "https://ieltsliz.com/ielts-listening-multiple-choice-essential-tips/"
+            }
+          ]
+        },
+        {
+          "id": "d17-t2",
+          "skill": "R",
+          "title": "اختيار دقيق",
+          "minutes": 15,
+          "mode": "practice",
+          "instruction": "حلّي التدريب الثاني من الاختيار المتعدد. ابحثي عن كلمة غيّرت معنى الإجابة المضللة.",
+          "links": [
+            {
+              "label": "التدريب الثاني من الاختيار المتعدد",
+              "url": "https://ieltsliz.com/ielts-reading-multiple-choice/"
+            }
+          ]
+        },
+        {
+          "id": "d17-t3",
+          "skill": "W",
+          "title": "مقال مشكلة وحل",
+          "minutes": 45,
+          "mode": "practice",
+          "instruction": "راجعي مثالًا من بناء مقال المشكلة والحل. Many graduates struggle to find work related to their degree. Why does this happen, and what can universities do about it? اكتبي مقالًا كاملًا، بحيث يعالج كل حل سببًا محددًا.",
+          "links": [
+            {
+              "label": "بناء مقال المشكلة والحل",
+              "url": "https://www.bestmytest.com/ielts/lesson/ielts-writing/ielts-writing-task-2-lesson-1--problem-and-solution-essays"
+            }
+          ]
+        },
+        {
+          "id": "d17-t4",
+          "skill": "S",
+          "title": "بطاقة عن قرار مهني",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "Describe someone who helped you make a career decision. Who were they, what were your options, what did they suggest, and what happened? ثم ناقشي السؤال. How can employers help new graduates?",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "week": 3,
+      "title": "التقاط الكلمات في الكلام المتصل",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "ارتفع العدد من 20 إلى 35. أكملي الفراغين.\nThe figure rose ___ 15, reaching 35.\nThe figure rose ___ 35.",
+        "answer": "by · to",
+        "why": "نستخدم by لمقدار التغيّر وهو 15، وto للقيمة النهائية وهي 35."
+      },
+      "tasks": [
+        {
+          "id": "d18-t1",
+          "skill": "L",
+          "title": "إملاء من محاضرة",
+          "minutes": 55,
+          "mode": "practice",
+          "instruction": "حلّي محاضرة المكتبة. أعيدي سماع مقطع قصير وفرّغي جملتين حرفيًا. راجعي ما فاتك، ثم اختبريه في تدريب إكمال الجمل الأول.",
+          "links": [
+            {
+              "label": "محاضرة المكتبة",
+              "url": "https://www.ieltsbuddy.com/ielts-listening-practice-test-section-4.html"
+            },
+            {
+              "label": "تدريب إكمال الجمل الأول",
+              "url": "https://ieltsliz.com/ielts-listening-practice-gap-fill-question/"
+            }
+          ]
+        },
+        {
+          "id": "d18-t2",
+          "skill": "R",
+          "title": "السلوك على متن الطائرة",
+          "minutes": 30,
+          "mode": "practice",
+          "instruction": "حلّي Air Rage خلال 20 دقيقة. راجعي في عشر دقائق الإجابات التي استندتِ فيها إلى تطابق كلمة فقط.",
+          "links": [
+            {
+              "label": "Air Rage",
+              "url": "https://www.ieltsbuddy.com/ielts-reading-sample.html"
+            }
+          ]
+        },
+        {
+          "id": "d18-t3",
+          "skill": "W",
+          "title": "مقدار التغيّر والقيمة النهائية",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "اكتبي تقريرًا عن الرسم الخطي الثاني ثم تحققي من دقة الفرق بين rose by وrose to في جملتين.",
+          "links": [
+            {
+              "label": "الرسم الخطي الثاني",
+              "url": "https://ieltsliz.com/ielts-writing-task-1-line-graph-model-score-9/"
+            }
+          ]
+        },
+        {
+          "id": "d18-t4",
+          "skill": "S",
+          "title": "بطاقة عن مكان هادئ",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "Describe a quiet place where you worked or studied. Where was it, when did you go, what did you do, and why did it suit you? ثم ناقشي السؤال. How have public libraries changed in recent years?",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "week": 3,
+      "title": "المقارنة بين حجتين",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "“I can see the appeal of working remotely, but overall I find office work more productive.”\nWhich arrangement does the speaker favour overall?",
+        "answer": "office work",
+        "why": "الجزء الأول يعترف بميزة، ثم يحدّد المتحدث تفضيله العام بعد but overall."
+      },
+      "tasks": [
+        {
+          "id": "d19-t1",
+          "skill": "L",
+          "title": "مناقشة البدائل",
+          "minutes": 50,
+          "mode": "practice",
+          "instruction": "حلّي نقاش معرض التصوير. سجّلي سبب رفض البديل الأقرب، وكرّري فقط المقطع الذي يحسم الاختيار.",
+          "links": [
+            {
+              "label": "نقاش معرض التصوير",
+              "url": "https://www.ieltsbuddy.com/ielts-listening-section-3-practice.html"
+            }
+          ]
+        },
+        {
+          "id": "d19-t2",
+          "skill": "R",
+          "title": "فكرة الفقرة",
+          "minutes": 15,
+          "mode": "practice",
+          "instruction": "حلّي تدريب عناوين الفقرات. ميّزي بين موضوع الفقرة والفكرة التي تريد إثباتها.",
+          "links": [
+            {
+              "label": "تدريب عناوين الفقرات",
+              "url": "https://ieltsliz.com/matching-headings-question-ielts-reading/"
+            }
+          ]
+        },
+        {
+          "id": "d19-t3",
+          "skill": "W",
+          "title": "مقال مزايا وعيوب",
+          "minutes": 45,
+          "mode": "practice",
+          "instruction": "راجعي بنية المزايا والعيوب. More employees are working from home. Do the advantages of this development outweigh the disadvantages? اكتبي المقال في 40 دقيقة مع تبرير سبب ترجيحك كفة على الأخرى.",
+          "links": [
+            {
+              "label": "المزايا والعيوب",
+              "url": "https://www.bestmytest.com/ielts/lesson/ielts-writing/ielts-writing-task-2-lesson-3--advantages-and-disadvantages-essays"
+            }
+          ]
+        },
+        {
+          "id": "d19-t4",
+          "skill": "S",
+          "title": "بطاقة عن تغيير الجدول",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "Describe a time you changed your schedule. What was your plan, what changed, how did you respond, and what did you learn? ثم ناقشي السؤال. Should all jobs offer flexible hours?",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "week": 3,
+      "title": "قياس الأسبوع الثالث",
+      "minutes": 120,
+      "bookTest": 3,
+      "quickPractice": {
+        "question": "بعد القياس. القراءة 27/40 في المحاولة الأولى و33/40 عند إعادة القطع نفسها. هل نسجّل تحسّنًا قدره 6 أسئلة على اختبار جديد؟",
+        "answer": "لا. نتيجة المقارنة 27/40.",
+        "why": "احتفظي بالـ33 كمقياس مراجعة. فحص الانتقال إلى مادة جديدة يحتاج قطعة غير مألوفة."
+      },
+      "tasks": [
+        {
+          "id": "d20-t1",
+          "skill": "L",
+          "title": "النموذج 3 · الاستماع",
+          "minutes": 35,
+          "mode": "mock",
+          "instruction": "Barron’s Academic، النموذج الثالث. تدربي بالسماعات ومن دون إيقاف التسجيل. احسبي كل جزء منفصلًا.",
+          "links": [
+            {
+              "label": "صوت Barron’s · الطبعة السابعة",
+              "url": "https://www.barronseduc.com/booksonline?search=IELTS"
+            }
+          ]
+        },
+        {
+          "id": "d20-t2",
+          "skill": "R",
+          "title": "النموذج 3 · القراءة",
+          "minutes": 60,
+          "mode": "mock",
+          "instruction": "قراءة النموذج الثالث. احسبي عدد الإجابات الصحيحة وعدد الأسئلة المتبقية عند الدقيقة 55.",
+          "links": []
+        },
+        {
+          "id": "d20-t3",
+          "skill": "LR",
+          "title": "ما الذي تغيّر؟",
+          "minutes": 25,
+          "mode": "review",
+          "instruction": "قارني أداء الاستماع والقراءة بالنموذجين السابقين. حدّدي خطأً اختفى وخطأً ما زال يتكرر، إن وُجدا.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "week": 3,
+      "title": "تقوية الدليل وتطوير الإجابة",
+      "minutes": 120,
+      "bookTest": 3,
+      "quickPractice": {
+        "question": "بعد المحاكاة. طوّري الإجابة التالية بإضافة سبب ومثال.\nDo deadlines help students? — Usually, yes.",
+        "answer": "Usually, yes. A deadline helps students break a large task into steps. For instance, my students submit a sketch before they build a prototype.",
+        "why": "إجابة ممكنة. السبب يوضح كيف يساعد الموعد، والمثال يبيّن خطوة ملموسة. استخدمي مثالك الشخصي."
+      },
+      "tasks": [
+        {
+          "id": "d21-t1",
+          "skill": "L",
+          "title": "النص والمقطع الأصعب",
+          "minutes": 45,
+          "mode": "review",
+          "instruction": "راجعي الخسائر في النموذج الثالث باستخدام النص. أعيدي أضعف خمس إجابات من السمع، ثم حلّي أسئلة المهرجان الرياضي دون إيقاف التسجيل.",
+          "links": [
+            {
+              "label": "صوت Barron’s · الطبعة السابعة",
+              "url": "https://www.barronseduc.com/booksonline?search=IELTS"
+            },
+            {
+              "label": "أسئلة المهرجان الرياضي",
+              "url": "https://ieltsliz.com/ielts-listening-practice-sports-festival/"
+            }
+          ]
+        },
+        {
+          "id": "d21-t2",
+          "skill": "W",
+          "title": "النموذج 3 · مهمتا الكتابة",
+          "minutes": 60,
+          "mode": "mock",
+          "instruction": "أكملي مهمتَي النموذج الثالث. راجعي بعد الإنجاز السؤال الأصلي أمام كل فقرة وحددي الجملة التي تجيب عنه.",
+          "links": []
+        },
+        {
+          "id": "d21-t3",
+          "skill": "S",
+          "title": "النموذج 3 · مقابلة",
+          "minutes": 15,
+          "mode": "mock",
+          "instruction": "محاكاة النموذج الثالث من البداية للنهاية. اختاري إجابة عامة من الجزء الثالث ثم حدّدي ما كان ينقصها من تفسير أو مثال.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "week": 4,
+      "title": "إتقان أضعف نوع سؤال",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "النص يقول “The pilot involved three schools in one city.” والعبارة “All three schools were public.” اختاري True أو False أو Not Given.",
+        "answer": "Not Given",
+        "why": "النص يحدد العدد والموقع. نوع المدرسة غير مذكور، ولا يوجد دليل يناقض كونها حكومية."
+      },
+      "tasks": [
+        {
+          "id": "d22-t1",
+          "skill": "L",
+          "title": "تغيّر التعليمات",
+          "minutes": 55,
+          "mode": "practice",
+          "instruction": "استرجعي أصعب ثلاثة أسئلة من القياس الثالث، وطبّقي التصحيح مع اجتماع النادي الرياضي. حدّدي موضع تغيّر تعليمات الإجابة قبل الاستماع.",
+          "links": [
+            {
+              "label": "اجتماع النادي الرياضي",
+              "url": "https://www.ieltsbuddy.com/ielts-listening-practice-test-section-2.html"
+            }
+          ]
+        },
+        {
+          "id": "d22-t2",
+          "skill": "R",
+          "title": "القيلولة",
+          "minutes": 30,
+          "mode": "practice",
+          "instruction": "أكملي قطعة القراءة عن القيلولة خلال 20 دقيقة وراجعي أصعب سؤالين خلال 10 دقائق.",
+          "links": [
+            {
+              "label": "قطعة القراءة عن القيلولة",
+              "url": "https://www.ieltsbuddy.com/ielts-reading-practice-test-academic-with-answers.html"
+            }
+          ]
+        },
+        {
+          "id": "d22-t3",
+          "skill": "W",
+          "title": "جدول ورسوم دائرية",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "اكتبي تقرير الجدول والرسوم الدائرية قبل فتح النموذج. تحققي من أن النظرة العامة تصف المصدرين معًا.",
+          "links": [
+            {
+              "label": "الجدول والرسوم الدائرية",
+              "url": "https://ieltsliz.com/ielts-table-three-pie-charts-model/"
+            }
+          ]
+        },
+        {
+          "id": "d22-t4",
+          "skill": "S",
+          "title": "وقت الطلاب",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "What can a university do to help students manage their time? قارني فائدة إجراءين مختلفين.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "week": 4,
+      "title": "الأسئلة القصيرة والكلمات الزائدة",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "“Bring a valid student card and a pencil.”\nBring a valid _____ and a pencil. NO MORE THAN TWO WORDS.",
+        "answer": "student card",
+        "why": "valid موجودة قبل الفراغ. اكتبي كلمتَي اسم البطاقة فقط."
+      },
+      "tasks": [
+        {
+          "id": "d23-t1",
+          "skill": "L",
+          "title": "حدود الكلمات",
+          "minutes": 55,
+          "mode": "practice",
+          "instruction": "راجعي أول مثال من الإجابة القصيرة. حلّي تدريبي الإجابة القصيرة وإكمال الجمل. افحصي إن كانت أي إجابة صحيحة المعنى تجاوزت حد الكلمات.",
+          "links": [
+            {
+              "label": "الإجابة القصيرة",
+              "url": "https://www.bestmytest.com/ielts/lesson/ielts-listening/ielts-listening--short-answer"
+            },
+            {
+              "label": "تدريبي الإجابة القصيرة وإكمال الجمل",
+              "url": "https://ieltsliz.com/ielts-listening-gap-fill-practice-lesson/"
+            }
+          ]
+        },
+        {
+          "id": "d23-t2",
+          "skill": "R",
+          "title": "الترجمة الآلية",
+          "minutes": 30,
+          "mode": "practice",
+          "instruction": "حلّي مطابقة المعلومات عن الترجمة الآلية. اكتبي المعنى البديل لجملتين، ثم طابقيهما مع الفقرتين الدالتين.",
+          "links": [
+            {
+              "label": "مطابقة المعلومات عن الترجمة الآلية",
+              "url": "https://ieltsliz.com/ielts-reading-using-online-translations-for-medical-purposes/"
+            }
+          ]
+        },
+        {
+          "id": "d23-t3",
+          "skill": "W",
+          "title": "خطة مقال نقاش",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "Some people think translators will be replaced by software. Others think human translators will remain necessary. Discuss both views and give your opinion. اكتبي خطة ومقدمة وجملة افتتاحية لكل فقرة، ثم قارنيها بـبنية مقال النقاش.",
+          "links": [
+            {
+              "label": "بنية مقال النقاش",
+              "url": "https://www.bestmytest.com/ielts/lesson/ielts-writing/ielts-writing-task-2-lesson-4--discussion-essays"
+            }
+          ]
+        },
+        {
+          "id": "d23-t4",
+          "skill": "S",
+          "title": "الثقة بالترجمة",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "When can people trust a translation app? اذكري موقفًا مناسبًا وآخر يستدعي تدخلًا بشريًا.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "week": 4,
+      "title": "الحفاظ على التركيز حتى نهاية التسجيل",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "“Earlier reports blamed transport. More recent evidence, however, points to storage conditions.”\nWhat does recent evidence identify? NO MORE THAN TWO WORDS.",
+        "answer": "storage conditions",
+        "why": "recent تغيّر الفترة المطلوبة. أما transport فتنتمي إلى التقارير الأقدم."
+      },
+      "tasks": [
+        {
+          "id": "d24-t1",
+          "skill": "L",
+          "title": "نهاية المحاضرة",
+          "minutes": 50,
+          "mode": "practice",
+          "instruction": "حلّي الجزء الرابع عن الطب البديل ثم التدريب الثاني لإكمال الجمل. اكتبي من السمع الجملة التي تسبق إجابة صعبة والجملة التي تحتويها.",
+          "links": [
+            {
+              "label": "الجزء الرابع عن الطب البديل",
+              "url": "https://www.ieltsbuddy.com/ielts-listening-section-4-practice.html"
+            },
+            {
+              "label": "التدريب الثاني لإكمال الجمل",
+              "url": "https://ieltsliz.com/ielts-listening-practice-gap-fill-question/"
+            }
+          ]
+        },
+        {
+          "id": "d24-t2",
+          "skill": "R",
+          "title": "الإجابة القصيرة",
+          "minutes": 15,
+          "mode": "practice",
+          "instruction": "حلّي الإجابات القصيرة. راجعي دقة النقل وحدود الكلمات.",
+          "links": [
+            {
+              "label": "الإجابات القصيرة",
+              "url": "https://ieltsliz.com/ielts-short-answer-questions-reading-practice/"
+            }
+          ]
+        },
+        {
+          "id": "d24-t3",
+          "skill": "W",
+          "title": "مقال بسؤالين",
+          "minutes": 45,
+          "mode": "practice",
+          "instruction": "Many people depend on technology for everyday tasks. Why has this become common? Is it a positive or negative development? اكتبي مقالًا كاملًا وخصّصي آخر خمس دقائق للتحقق من الإجابة عن السؤالين.",
+          "links": []
+        },
+        {
+          "id": "d24-t4",
+          "skill": "S",
+          "title": "تقنية جديدة",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "Describe a useful piece of technology you learned to use. استخدمي مثالًا مختلفًا عن مثال المقال.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "week": 4,
+      "title": "التعامل مع ضغط الوقت",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "بعد 39 دقيقة من اختبار قراءة مدته 60 دقيقة، بقي لديك نص كامل. تريدين دقيقتين للمراجعة الأخيرة. كم دقيقة متاحة للنص؟",
+        "answer": "19 دقيقة",
+        "why": "60 ناقص 39 يترك 21 دقيقة. اطرحي دقيقتي المراجعة. هذا تدريب على إدارة الوقت."
+      },
+      "tasks": [
+        {
+          "id": "d25-t1",
+          "skill": "L",
+          "title": "إملاء ومفردات",
+          "minutes": 55,
+          "mode": "practice",
+          "instruction": "أكملي تدريب الجزء الرابع ثم أعيدي سماع أصعب دقيقة على دفعات قصيرة ودوّني ما سمعتِه. راجعي خمس كلمات أخطأتِ فيها في الأسابيع السابقة.",
+          "links": [
+            {
+              "label": "تدريب الجزء الرابع",
+              "url": "https://ieltsliz.com/ielts-listening-section-4-practice/"
+            }
+          ]
+        },
+        {
+          "id": "d25-t2",
+          "skill": "R",
+          "title": "تجارة الحاويات",
+          "minutes": 30,
+          "mode": "practice",
+          "instruction": "حلّي قطعة تجارة الحاويات في 20 دقيقة. ارجعي للأسئلة التي تجاوزت دقيقتين وحدّدي ما الذي كان يستحق التأجيل.",
+          "links": [
+            {
+              "label": "قطعة تجارة الحاويات",
+              "url": "https://www.ieltsbuddy.com/ielts-reading-example.html"
+            }
+          ]
+        },
+        {
+          "id": "d25-t3",
+          "skill": "W",
+          "title": "اتجاهات الأعمدة",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "اكتبي تقريرًا عن الأعمدة المتغيرة بمرور الوقت. دققي في الأرقام وأزمنة الأفعال في آخر 5 دقائق.",
+          "links": [
+            {
+              "label": "الأعمدة المتغيرة بمرور الوقت",
+              "url": "https://ieltsliz.com/ielts-bar-chart-model-answer-2023/"
+            }
+          ]
+        },
+        {
+          "id": "d25-t4",
+          "skill": "S",
+          "title": "التسوق الإلكتروني",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "How has online shopping changed local businesses? قدّمي أثرين مختلفين مع مثال.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "week": 4,
+      "title": "تجربة ما قبل القياس الأخير",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "ارتفعت نسبة A من 20% إلى 30% وبقيت B عند 45%. اكتبي نظرة عامة تتضمن المجموعتين من دون تخمين السبب.",
+        "answer": "Overall, A increased, while B remained stable at a higher level.",
+        "why": "هذه إجابة ممكنة. تذكر اتجاه كل مجموعة وترتّبهما النسبي. لا يقدّم الرسم دليلًا على سبب التغيّر."
+      },
+      "tasks": [
+        {
+          "id": "d26-t1",
+          "skill": "L",
+          "title": "مطابقة الخيارات",
+          "minutes": 55,
+          "mode": "practice",
+          "instruction": "حلّي الجزء الثاني فقط من الاختبار الأول، الأسئلة 11–20. بعد المحاولة اقرئي مثالًا من درس المطابقة، ثم أعيدي تحديد العبارات التي فرّقت بين الخيارات المتشابهة.",
+          "links": [
+            {
+              "label": "الاختبار الأول، الأسئلة 11–20",
+              "url": "https://www.ieltsbuddy.com/ielts-listening-test.html"
+            },
+            {
+              "label": "درس المطابقة",
+              "url": "https://www.bestmytest.com/ielts/lesson/ielts-listening/ielts-listening--matching"
+            }
+          ]
+        },
+        {
+          "id": "d26-t2",
+          "skill": "R",
+          "title": "قطعة IDP محوسبة",
+          "minutes": 30,
+          "mode": "practice",
+          "instruction": "على الكمبيوتر افتحي Academic Reading في IDP واضبطي 20 دقيقة للقطعة الأولى. خلال 10 دقائق راجعيها من Academic Reading answers أسفل الصفحة وسجّلي الدقة والوقت. إن تعذّر الدخول، استخدمي مطابقة العناوين، التدريب الثاني ثم إكمال الجمل، التدريب الثاني.",
+          "links": [
+            {
+              "label": "Academic Reading في IDP",
+              "url": "https://ielts.idp.com/saudiarabia/prepare/ielts-familiarisation-tests"
+            },
+            {
+              "label": "مطابقة العناوين، التدريب الثاني",
+              "url": "https://ieltsliz.com/ielts-reading-matching-headings/"
+            },
+            {
+              "label": "إكمال الجمل، التدريب الثاني",
+              "url": "https://ieltsliz.com/sentence-completion-questions-in-ielts-reading/"
+            }
+          ]
+        },
+        {
+          "id": "d26-t3",
+          "skill": "W",
+          "title": "تقرير IDP محوسب",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "افتحي Academic Writing في IDP واكتبي تقرير المهمة الأولى في 20 دقيقة. راجعي النظرة العامة وأهم مقارنتين في 5 دقائق. إن تعذر فتح السؤال، أعيدي كتابة أضعف تقرير من هذا الشهر مع الرسم الأصلي.",
+          "links": [
+            {
+              "label": "Academic Writing في IDP",
+              "url": "https://ielts.idp.com/saudiarabia/prepare/ielts-familiarisation-tests"
+            }
+          ]
+        },
+        {
+          "id": "d26-t4",
+          "skill": "S",
+          "title": "الذكاء الاصطناعي في المدارس",
+          "minutes": 10,
+          "mode": "practice",
+          "instruction": "Should schools let students use AI for homework? أجيبي برأي وسبب ومثال ثم حددي حالة تستثنينها.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "week": 4,
+      "title": "القياس الأخير للاستماع والقراءة",
+      "minutes": 120,
+      "bookTest": 4,
+      "quickPractice": {
+        "question": "بعد القياس. يعطي تمرين الاستماع 8 و7 و6 و5 من 10، ثم 8 بدل 5 عند إعادة الجزء الأخير. ما مجموع المحاولة الأولى؟",
+        "answer": "26/40",
+        "why": "الدرجة الأولى للأجزاء الأربعة هي 26. احتفظي بإعادة الجزء الرابع في سجل منفصل."
+      },
+      "tasks": [
+        {
+          "id": "d27-t1",
+          "skill": "L",
+          "title": "النموذج 4 · الاستماع",
+          "minutes": 35,
+          "mode": "mock",
+          "instruction": "Barron’s Academic، النموذج الرابع. محاولة واحدة من دون نص أو إيقاف، مع تحديد ما كان تخمينًا.",
+          "links": [
+            {
+              "label": "صوت Barron’s · الطبعة السابعة",
+              "url": "https://www.barronseduc.com/booksonline?search=IELTS"
+            }
+          ]
+        },
+        {
+          "id": "d27-t2",
+          "skill": "R",
+          "title": "النموذج 4 · القراءة",
+          "minutes": 60,
+          "mode": "mock",
+          "instruction": "حلّي قراءة النموذج الرابع مع ضبط الوقت. اتركي التصحيح حتى انتهاء القسمين.",
+          "links": []
+        },
+        {
+          "id": "d27-t3",
+          "skill": "LR",
+          "title": "مقارنة القياس الأول والأخير",
+          "minutes": 25,
+          "mode": "review",
+          "instruction": "سجّلي درجتي الاستماع والقراءة من 40، وتوزيع الاستماع على الأجزاء الأربعة. قارني أعلى مصدرين لخسارة الدرجات بالنموذج الأول.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "week": 4,
+      "title": "القياس الأخير للكتابة والمحادثة",
+      "minutes": 120,
+      "bookTest": 4,
+      "quickPractice": {
+        "question": "بعد المحاكاة. السؤال يطلب Discuss both views and give your own opinion. المقال يشرح الرأيين بالتساوي دون ترجيح. ما العنصر الذي يحتاج تعديلًا؟",
+        "answer": "تحديد موقف الكاتبة وتبريره.",
+        "why": "يمكن ربط الرأي بسبب واضح. مثال توضيحي على العمل الهجين هو I favour a hybrid schedule because it protects time for focused work while keeping team meetings possible."
+      },
+      "tasks": [
+        {
+          "id": "d28-t1",
+          "skill": "L",
+          "title": "مراجعة النموذج الأخير",
+          "minutes": 45,
+          "mode": "review",
+          "instruction": "راجعي من النموذج الرابع الإجابات الخاطئة والمخمّنة. حدّدي هل أصل الخطأ السماع، التهجئة، المشتت، إعادة الصياغة أم فقدان التسلسل.",
+          "links": [
+            {
+              "label": "صوت Barron’s · الطبعة السابعة",
+              "url": "https://www.barronseduc.com/booksonline?search=IELTS"
+            }
+          ]
+        },
+        {
+          "id": "d28-t2",
+          "skill": "W",
+          "title": "النموذج 4 · مهمتا الكتابة",
+          "minutes": 60,
+          "mode": "mock",
+          "instruction": "أكملي تقرير النموذج الرابع ومقاله من دون الاستعانة بالنماذج. أرسلي السؤالين والنصين والرسم للتقييم التدريبي.",
+          "links": []
+        },
+        {
+          "id": "d28-t3",
+          "skill": "S",
+          "title": "النموذج 4 · مقابلة",
+          "minutes": 15,
+          "mode": "mock",
+          "instruction": "محاكاة النموذج الرابع في جلسة واحدة. قارني وضوح الشرح والتردد وتكرار الكلمات بأول محاكاة.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "week": 5,
+      "title": "اختبار قصير بعد التصحيح",
+      "minutes": 120,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "أصلحي الجملة من غير تغيير معناها.\nOne of the most important skills are managing time.",
+        "answer": "One of the most important skills is managing time.",
+        "why": "الفاعل الأساسي One مفرد حتى مع وجود skills بالجمع. ومن الصياغات الطبيعية Time management is one of the most important skills."
+      },
+      "tasks": [
+        {
+          "id": "d29-t1",
+          "skill": "L",
+          "title": "تمييز الجديد عن الإعادة",
+          "minutes": 50,
+          "mode": "practice",
+          "instruction": "اختبري نفسك مجددًا في خمس إجابات سابقة، ثم حلّي حجز الدورة إن كان جديدًا، وإلا فـتمرين الاتجاهات الأول للمراجعة. افصلي درجة الإعادة عن المحاولة الجديدة.",
+          "links": [
+            {
+              "label": "حجز الدورة",
+              "url": "https://www.ieltsbuddy.com/ielts-listening-section-1-practice.html"
+            },
+            {
+              "label": "تمرين الاتجاهات الأول",
+              "url": "https://ieltsliz.com/ielts-map-listening-practice/"
+            }
+          ]
+        },
+        {
+          "id": "d29-t2",
+          "skill": "R",
+          "title": "ملخص عن الطعام",
+          "minutes": 25,
+          "mode": "practice",
+          "instruction": "حلّي تدريب إكمال الملخص مع كتابة دليل نصّي لثلاث إجابات قبل فتح الحل.",
+          "links": [
+            {
+              "label": "تدريب إكمال الملخص",
+              "url": "https://ieltsliz.com/food-ielts-summary-reading-practice/"
+            }
+          ]
+        },
+        {
+          "id": "d29-t3",
+          "skill": "W",
+          "title": "إعادة فقرة اليوم الأول",
+          "minutes": 30,
+          "mode": "review",
+          "instruction": "أعيدي فقرة الجلسة الأولى عن المشاريع الجامعية من الذاكرة. قارني النسختين من حيث وضوح الفكرة والمثال والأخطاء المتكررة.",
+          "links": []
+        },
+        {
+          "id": "d29-t4",
+          "skill": "S",
+          "title": "مقارنة إجابتي التدريس",
+          "minutes": 15,
+          "mode": "review",
+          "instruction": "أعيدي سؤال التدريس من الجلسة الأولى، ثم أجيبي عن How should universities measure the quality of teaching? قارني التسجيلين.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "week": 5,
+      "title": "مراجعة خفيفة وقرار الجاهزية",
+      "minutes": 60,
+      "bookTest": null,
+      "quickPractice": {
+        "question": "بعد المراجعة، استرجعي من الذاكرة الفرق بين False وNot Given، ثم قولي ما الدليل الذي تبحثين عنه في كل حالة.",
+        "answer": "False يتطلب تناقضًا، وNot Given تعني أن المعلومات لا تكفي للحكم.",
+        "why": "إذا ورد أن المكتبة أغلقت في السادسة فادعاء أنها أغلقت في السابعة يناقضه. أمّا عدد الزوار فلا نعرفه من هذه الجملة."
+      },
+      "tasks": [
+        {
+          "id": "d30-t1",
+          "skill": "L",
+          "title": "إملاء من أصعب جزء",
+          "minutes": 20,
+          "mode": "review",
+          "instruction": "اسمعي مقطعًا قصيرًا من أكثر أجزاء النموذج الرابع صعوبة، ثم اكتبي خمس كلمات سبق أن أخطأتِ فيها من دون النظر للنص.",
+          "links": []
+        },
+        {
+          "id": "d30-t2",
+          "skill": "R",
+          "title": "ثلاثة أدلة",
+          "minutes": 15,
+          "mode": "review",
+          "instruction": "راجعي ثلاثة أسئلة أخطأتِ فيها لأسباب مختلفة وحدّدي سطر الدليل أو المعلومة غير المذكورة.",
+          "links": []
+        },
+        {
+          "id": "d30-t3",
+          "skill": "W",
+          "title": "خطة ونظرة عامة",
+          "minutes": 15,
+          "mode": "review",
+          "instruction": "اكتبي خطة قصيرة لسؤال اختيار المواد الدراسية ونظرة عامة جديدة لـالرسم الأول من الجلسة الثانية.",
+          "links": [
+            {
+              "label": "اختيار المواد الدراسية",
+              "url": "https://ieltsliz.com/ielts-essay-question-answer-june-2018/"
+            },
+            {
+              "label": "الرسم الأول من الجلسة الثانية",
+              "url": "https://ieltsliz.com/ielts-writing-task-1-line-graph-model-score-9/"
+            }
+          ]
+        },
+        {
+          "id": "d30-t4",
+          "skill": "S",
+          "title": "مراجعة آخر قياسين",
+          "minutes": 10,
+          "mode": "review",
+          "instruction": "What has changed in the way you learn English? اذكري مثالين ملموسين. لخّصي مع مدرّبك آخر قياسين وأهم ثلاثة أخطاء. نذكر ما تحسّن وما يحتاج تدريبًا، ونقارن بالهدف وأي حد لكل مهارة اشترطته الجهة إن وُجد.",
+          "links": []
+        }
+      ]
+    }
+  ]
+}
